@@ -1,0 +1,87 @@
+{
+  "id": "jdk",
+  "title": "JDK 与运行时",
+  "description": "JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架。",
+  "items": [
+    {
+      "name": "Eclipse Temurin",
+      "url": "https://adoptium.net/",
+      "description": "Adoptium 维护的 OpenJDK 构建，社区最常用的免费 LTS 发行版。"
+    },
+    {
+      "name": "Azul Zulu",
+      "url": "https://www.azul.com/downloads/",
+      "description": "Azul 的 OpenJDK 构建，覆盖主流平台与多个 JDK 版本。"
+    },
+    {
+      "name": "BellSoft Liberica JDK",
+      "url": "https://bell-sw.com/libericajdk/",
+      "description": "可选带 JavaFX 与精简运行时的 OpenJDK 发行版，适合桌面与容器。"
+    },
+    {
+      "name": "Amazon Corretto",
+      "url": "https://aws.amazon.com/corretto/",
+      "description": "AWS 提供的免费 OpenJDK 发行版，承诺长期免费更新。"
+    },
+    {
+      "name": "GraalVM",
+      "url": "https://www.graalvm.org/",
+      "description": "支持 Native Image 提前编译的 JDK 发行版，可显著缩短启动时间。"
+    },
+    {
+      "name": "OpenJDK CRaC",
+      "url": "https://openjdk.org/projects/crac/",
+      "description": "检查点与恢复运行时，让 JVM 从快照启动，接近瞬时。"
+    },
+    {
+      "name": "SDKMAN!",
+      "url": "https://sdkman.io/",
+      "description": "命令行管理多个 JDK 与 JVM 工具版本，切换只需一条命令。"
+    },
+    {
+      "name": "jenv",
+      "url": "https://www.jenv.be/",
+      "description": "按目录切换 JDK 版本，适合同机维护多个项目。"
+    },
+    {
+      "name": "Kotlin",
+      "url": "https://kotlinlang.org/",
+      "description": "与 Java 完全互操作的 JVM 语言，空安全与协程是代表特性。"
+    },
+    {
+      "name": "Scala",
+      "url": "https://www.scala-lang.org/",
+      "description": "融合函数式与面向对象的 JVM 语言，大数据生态使用广泛。"
+    },
+    {
+      "name": "Groovy",
+      "url": "https://groovy-lang.org/",
+      "description": "动态类型的 JVM 语言，Gradle 与脚本化场景常见。"
+    },
+    {
+      "name": "Clojure",
+      "url": "https://clojure.org/",
+      "description": "Lisp 方言的 JVM 语言，强调不可变数据与函数式编程。"
+    },
+    {
+      "name": "ASM",
+      "url": "https://asm.ow2.io/",
+      "description": "字节码操作与分析框架，许多代码生成和增强工具的地基。"
+    },
+    {
+      "name": "Byte Buddy",
+      "url": "https://bytebuddy.net/",
+      "description": "高层字节码生成库，运行时动态代理与 Mock 框架常用。"
+    },
+    {
+      "name": "Javassist",
+      "url": "https://www.javassist.org/",
+      "description": "以源码级 API 操作字节码，适合快速实现动态代理。"
+    },
+    {
+      "name": "Java 版本支持矩阵",
+      "url": "https://endoflife.date/java",
+      "description": "各 JDK 版本的发布与支持截止时间，选型前先看这张表。"
+    }
+  ]
+}

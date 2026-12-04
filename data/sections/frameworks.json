@@ -1,0 +1,67 @@
+{
+  "id": "frameworks",
+  "title": "应用框架",
+  "description": "一站式应用框架：Spring、Quarkus、Micronaut 与 Jakarta EE。",
+  "items": [
+    {
+      "name": "Spring Boot",
+      "url": "https://spring.io/projects/spring-boot",
+      "description": "约定优于配置的 Spring 应用骨架，生态与文档最完整。"
+    },
+    {
+      "name": "Spring Framework",
+      "url": "https://spring.io/projects/spring-framework",
+      "description": "IoC 容器与 AOP 基础，Spring 全家桶的核心。"
+    },
+    {
+      "name": "Spring Modulith",
+      "url": "https://spring.io/projects/spring-modulith",
+      "description": "在单体应用里划模块边界，支持模块事件与文档化。"
+    },
+    {
+      "name": "Quarkus",
+      "url": "https://quarkus.io/",
+      "description": "面向 GraalVM 与容器的云原生框架，启动快、内存低。"
+    },
+    {
+      "name": "Micronaut",
+      "url": "https://micronaut.io/",
+      "description": "编译期依赖注入，启动快，适合 Serverless 与微服务。"
+    },
+    {
+      "name": "Helidon",
+      "url": "https://helidon.io/",
+      "description": "Oracle 的云原生框架，提供 SE 与 MP 两种编程模型。"
+    },
+    {
+      "name": "Vert.x",
+      "url": "https://vertx.io/",
+      "description": "基于事件循环的响应式工具包，适合高并发 I/O。"
+    },
+    {
+      "name": "WildFly",
+      "url": "https://www.wildfly.org/",
+      "description": "红帽维护的 Jakarta EE 应用服务器。"
+    },
+    {
+      "name": "Azul Payara Server",
+      "url": "https://www.azul.com/products/payara-server/",
+      "description": "Jakarta EE 应用服务器，现由 Azul 维护，提供社区与商业版。"
+    },
+    {
+      "name": "Open Liberty",
+      "url": "https://openliberty.io/",
+      "description": "IBM 开源的应用服务器，启动快、可按需裁剪。"
+    },
+    {
+      "name": "Apache TomEE",
+      "url": "https://tomee.apache.org/",
+      "description": "构建在 Tomcat 之上的 Jakarta EE 实现，轻量。"
+    },
+    {
+      "name": "Dropwizard",
+      "url": "https://www.dropwizard.io/",
+      "description": "把 Jetty、Jackson、Metrics 拼成开箱即用的服务框架。"
+    }
+  ]
+}

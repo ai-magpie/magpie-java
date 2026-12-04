@@ -1,0 +1,82 @@
+{
+  "id": "security",
+  "title": "安全",
+  "description": "认证授权、令牌、加密与供应链安全，不含网关与 WAF。",
+  "items": [
+    {
+      "name": "Spring Security",
+      "url": "https://spring.io/projects/spring-security",
+      "description": "Spring 生态的认证授权框架，扩展点完整。"
+    },
+    {
+      "name": "Apache Shiro",
+      "url": "https://shiro.apache.org/",
+      "description": "轻量的认证、授权与会话框架。"
+    },
+    {
+      "name": "Sa-Token",
+      "url": "https://sa-token.com/",
+      "description": "国产轻量权限框架，登录、权限与单点登录开箱即用。"
+    },
+    {
+      "name": "Keycloak",
+      "url": "https://www.keycloak.org/",
+      "description": "开源身份与访问管理，支持 OIDC 与 SAML。"
+    },
+    {
+      "name": "pac4j",
+      "url": "https://www.pac4j.org/",
+      "description": "多协议认证引擎，支持 OAuth、OIDC、SAML 与 CAS。"
+    },
+    {
+      "name": "Spring Authorization Server",
+      "url": "https://docs.spring.io/spring-authorization-server/reference/",
+      "description": "Spring 的 OAuth2 与 OIDC 授权服务器实现。"
+    },
+    {
+      "name": "Nimbus JOSE+JWT",
+      "url": "https://connect2id.com/products/nimbus-jose-jwt",
+      "description": "JOSE 与 JWT 的标准 Java 实现。"
+    },
+    {
+      "name": "JJWT",
+      "url": "https://github.com/jwtk/jjwt",
+      "description": "简单直接的 JWT 创建与校验库。"
+    },
+    {
+      "name": "java-jwt",
+      "url": "https://github.com/auth0/java-jwt",
+      "description": "Auth0 的 JWT 库，API 简洁。"
+    },
+    {
+      "name": "Bouncy Castle",
+      "url": "https://www.bouncycastle.org/",
+      "description": "完整的密码学算法库，补齐 JDK 缺失的算法。"
+    },
+    {
+      "name": "Google Tink",
+      "url": "https://github.com/tink-crypto/tink-java",
+      "description": "易用且防误用的密码学库。"
+    },
+    {
+      "name": "Jasypt",
+      "url": "https://github.com/jasypt/jasypt",
+      "description": "配置加密与摘要工具，Spring Boot 集成常见。"
+    },
+    {
+      "name": "OWASP Dependency-Check",
+      "url": "https://owasp.org/www-project-dependency-check/",
+      "description": "扫描依赖中的已知漏洞并生成报告。"
+    },
+    {
+      "name": "CycloneDX",
+      "url": "https://cyclonedx.org/",
+      "description": "SBOM 标准，配套 Maven 与 Gradle 插件。"
+    },
+    {
+      "name": "Trivy",
+      "url": "https://trivy.dev/",
+      "description": "容器与依赖漏洞扫描，CI 里常用。"
+    }
+  ]
+}

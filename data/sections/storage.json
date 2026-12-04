@@ -1,0 +1,107 @@
+{
+  "id": "storage",
+  "title": "存储与检索",
+  "description": "数据库、缓存、搜索与对象存储的 Java 驱动和客户端。",
+  "items": [
+    {
+      "name": "PostgreSQL JDBC",
+      "url": "https://jdbc.postgresql.org/",
+      "description": "PostgreSQL 官方 JDBC 驱动。"
+    },
+    {
+      "name": "MySQL Connector/J",
+      "url": "https://dev.mysql.com/downloads/connector/j/",
+      "description": "MySQL 官方 JDBC 驱动。"
+    },
+    {
+      "name": "MariaDB Connector/J",
+      "url": "https://mariadb.com/kb/en/about-mariadb-connector-j/",
+      "description": "MariaDB 官方 JDBC 驱动。"
+    },
+    {
+      "name": "H2 Database",
+      "url": "https://h2database.com/",
+      "description": "嵌入式关系数据库，测试与本地开发常用。"
+    },
+    {
+      "name": "SQLite JDBC",
+      "url": "https://github.com/xerial/sqlite-jdbc",
+      "description": "SQLite 的 JDBC 驱动。"
+    },
+    {
+      "name": "MongoDB Java Driver",
+      "url": "https://www.mongodb.com/docs/drivers/java/",
+      "description": "MongoDB 官方 Java 驱动，支持同步与响应式。"
+    },
+    {
+      "name": "Cassandra Java Driver",
+      "url": "https://github.com/apache/cassandra-java-driver",
+      "description": "Cassandra 的官方 Java 驱动。"
+    },
+    {
+      "name": "HBase Client",
+      "url": "https://hbase.apache.org/",
+      "description": "HBase 的 Java 客户端 API。"
+    },
+    {
+      "name": "Lettuce",
+      "url": "https://redis.io/docs/latest/develop/clients/lettuce/",
+      "description": "线程安全的 Redis 客户端，支持响应式与集群。"
+    },
+    {
+      "name": "Jedis",
+      "url": "https://github.com/redis/jedis",
+      "description": "轻量的 Redis 客户端，API 直观。"
+    },
+    {
+      "name": "Redisson",
+      "url": "https://redisson.org/",
+      "description": "Redis 之上的分布式对象与服务，含锁与集合。"
+    },
+    {
+      "name": "Elasticsearch Java Client",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/client/java-api-client/current/index.html",
+      "description": "Elasticsearch 官方 Java 客户端。"
+    },
+    {
+      "name": "OpenSearch Java Client",
+      "url": "https://opensearch.org/docs/latest/clients/java/",
+      "description": "OpenSearch 官方 Java 客户端。"
+    },
+    {
+      "name": "SolrJ",
+      "url": "https://solr.apache.org/",
+      "description": "Solr 的 Java 客户端，检索与索引管理。"
+    },
+    {
+      "name": "MinIO Java SDK",
+      "url": "https://min.io/docs/minio/linux/developers/java/minio-java.html",
+      "description": "MinIO 对象存储的 Java SDK。"
+    },
+    {
+      "name": "Alibaba Cloud OSS SDK",
+      "url": "https://github.com/aliyun/aliyun-oss-java-sdk",
+      "description": "阿里云对象存储的 Java SDK。"
+    },
+    {
+      "name": "Milvus Java SDK",
+      "url": "https://github.com/milvus-io/milvus-sdk-java",
+      "description": "Milvus 向量数据库的 Java SDK。"
+    },
+    {
+      "name": "Qdrant Java Client",
+      "url": "https://github.com/qdrant/java-client",
+      "description": "Qdrant 向量数据库的 Java 客户端。"
+    },
+    {
+      "name": "Spring Data Redis",
+      "url": "https://spring.io/projects/spring-data-redis",
+      "description": "Spring 对 Redis 的 Repository 与模板封装。"
+    },
+    {
+      "name": "Hazelcast",
+      "url": "https://hazelcast.com/",
+      "description": "分布式内存数据网格，提供 Map、Queue 等结构。"
+    }
+  ]
+}

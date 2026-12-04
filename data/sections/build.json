@@ -1,0 +1,87 @@
+{
+  "id": "build",
+  "title": "构建与依赖",
+  "description": "构建、依赖与发布工具，含脚手架与代码生成，不含 CI。",
+  "items": [
+    {
+      "name": "Apache Maven",
+      "url": "https://maven.apache.org/",
+      "description": "约定优于配置的项目管理与构建工具，企业项目最常见。"
+    },
+    {
+      "name": "Gradle",
+      "url": "https://gradle.org/",
+      "description": "基于 Groovy/Kotlin DSL 的构建工具，增量构建与缓存强。"
+    },
+    {
+      "name": "Bazel",
+      "url": "https://bazel.build/",
+      "description": "Google 开源的跨语言构建系统，适合大型单体仓库。"
+    },
+    {
+      "name": "Mill",
+      "url": "https://mill-build.org/",
+      "description": "Scala 生态起家的构建工具，配置即代码、构建速度快。"
+    },
+    {
+      "name": "Maven Central",
+      "url": "https://central.sonatype.com/",
+      "description": "Java 依赖的中央仓库，发布与检索都从这里开始。"
+    },
+    {
+      "name": "Renovate",
+      "url": "https://docs.renovatebot.com/",
+      "description": "自动提交依赖升级 PR，可按包配置合并策略。"
+    },
+    {
+      "name": "Dependabot",
+      "url": "https://github.com/dependabot",
+      "description": "GitHub 原生依赖更新，支持 Maven 与 Gradle。"
+    },
+    {
+      "name": "JReleaser",
+      "url": "https://jreleaser.org/",
+      "description": "一条命令完成发布：制品、校验和、公告与包管理器。"
+    },
+    {
+      "name": "Spring Initializr",
+      "url": "https://start.spring.io/",
+      "description": "Spring 项目脚手架，勾选依赖即生成可运行工程。"
+    },
+    {
+      "name": "JHipster",
+      "url": "https://www.jhipster.tech/",
+      "description": "生成 Spring Boot 加前端的全栈应用骨架。"
+    },
+    {
+      "name": "Micronaut Launch",
+      "url": "https://micronaut.io/launch/",
+      "description": "Micronaut 项目的官方脚手架。"
+    },
+    {
+      "name": "MapStruct",
+      "url": "https://mapstruct.org/",
+      "description": "编译期生成 Bean 映射代码，无反射、类型安全。"
+    },
+    {
+      "name": "Lombok",
+      "url": "https://projectlombok.org/",
+      "description": "用注解消除样板代码，注意与 IDE 和编译器版本的兼容。"
+    },
+    {
+      "name": "Immutables",
+      "url": "https://immutables.org/",
+      "description": "编译期生成不可变值对象与 Builder。"
+    },
+    {
+      "name": "JavaPoet",
+      "url": "https://github.com/square/javapoet",
+      "description": "生成 Java 源码的 Java API，注解处理器常用。"
+    },
+    {
+      "name": "OpenAPI Generator",
+      "url": "https://openapi-generator.tech/",
+      "description": "从 OpenAPI 描述生成客户端、服务端与文档。"
+    }
+  ]
+}

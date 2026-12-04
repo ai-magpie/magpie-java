@@ -1,0 +1,102 @@
+{
+  "id": "testing",
+  "title": "测试",
+  "description": "单测、Mock、容器化集成、契约与端到端、测试数据。",
+  "items": [
+    {
+      "name": "JUnit",
+      "url": "https://junit.org/",
+      "description": "Java 测试标准框架，扩展模型现代。"
+    },
+    {
+      "name": "TestNG",
+      "url": "https://testng.org/",
+      "description": "受 JUnit 启发的测试框架，适合集成测试。"
+    },
+    {
+      "name": "AssertJ",
+      "url": "https://assertj.github.io/doc/",
+      "description": "流式断言库，错误信息友好。"
+    },
+    {
+      "name": "Hamcrest",
+      "url": "https://hamcrest.org/JavaHamcrest/",
+      "description": "匹配器风格断言，可与 JUnit 集成。"
+    },
+    {
+      "name": "Truth",
+      "url": "https://truth.dev/",
+      "description": "Google 的断言库，API 简洁。"
+    },
+    {
+      "name": "Mockito",
+      "url": "https://site.mockito.org/",
+      "description": "最常用的 Mock 框架。"
+    },
+    {
+      "name": "WireMock",
+      "url": "https://wiremock.org/docs/",
+      "description": "HTTP 服务模拟，支持契约测试与故障注入。"
+    },
+    {
+      "name": "MockServer",
+      "url": "https://www.mock-server.com/",
+      "description": "模拟 HTTP/HTTPS 依赖，支持录制与回放。"
+    },
+    {
+      "name": "Testcontainers",
+      "url": "https://testcontainers.com/",
+      "description": "用真实容器跑集成测试，数据库与中间件开箱即用。"
+    },
+    {
+      "name": "LocalStack",
+      "url": "https://localstack.cloud/",
+      "description": "本地模拟 AWS 服务，方便云依赖测试。"
+    },
+    {
+      "name": "REST Assured",
+      "url": "https://rest-assured.io/",
+      "description": "REST API 测试 DSL，断言与请求构造简洁。"
+    },
+    {
+      "name": "Pact",
+      "url": "https://pact.io/",
+      "description": "消费者驱动的契约测试。"
+    },
+    {
+      "name": "Selenium",
+      "url": "https://www.selenium.dev/",
+      "description": "浏览器自动化，Web 端到端测试标准。"
+    },
+    {
+      "name": "Playwright",
+      "url": "https://playwright.dev/java/",
+      "description": "现代浏览器自动化，提供 Java 绑定。"
+    },
+    {
+      "name": "Cucumber",
+      "url": "https://cucumber.io/",
+      "description": "BDD 场景测试，业务语言可读。"
+    },
+    {
+      "name": "Karate",
+      "url": "https://github.com/karatelabs/karate",
+      "description": "API 测试与 Mock 一体的 DSL。"
+    },
+    {
+      "name": "Instancio",
+      "url": "https://www.instancio.org/",
+      "description": "自动生成测试对象图，减少手工造数据。"
+    },
+    {
+      "name": "Datafaker",
+      "url": "https://www.datafaker.net/",
+      "description": "生成假数据，支持多语言与多种类型。"
+    },
+    {
+      "name": "jqwik",
+      "url": "https://jqwik.net/",
+      "description": "属性测试框架，用生成的数据找边界。"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "workflow",
+  "title": "调度与流程",
+  "description": "任务调度、工作流引擎、规则引擎与批处理。",
+  "items": [
+    {
+      "name": "Quartz",
+      "url": "https://www.quartz-scheduler.org/",
+      "description": "经典的 Java 任务调度框架，支持 Cron 与持久化。"
+    },
+    {
+      "name": "XXL-JOB",
+      "url": "https://www.xuxueli.com/xxl-job/",
+      "description": "分布式任务调度平台，自带管理界面。"
+    },
+    {
+      "name": "PowerJob",
+      "url": "https://github.com/PowerJob/PowerJob",
+      "description": "分布式调度与计算平台，支持工作流与容器。"
+    },
+    {
+      "name": "ElasticJob",
+      "url": "https://shardingsphere.apache.org/elasticjob/",
+      "description": "Apache 的分布式弹性调度，支持分片与失效转移。"
+    },
+    {
+      "name": "ShedLock",
+      "url": "https://github.com/lukas-krecan/ShedLock",
+      "description": "多实例部署下保证定时任务只执行一次。"
+    },
+    {
+      "name": "Flowable",
+      "url": "https://www.flowable.com/open-source",
+      "description": "BPMN 工作流引擎，支持流程设计器与表单。"
+    },
+    {
+      "name": "Camunda",
+      "url": "https://camunda.com/",
+      "description": "企业级流程自动化平台，BPMN 与 DMN 支持完整。"
+    },
+    {
+      "name": "Temporal Java SDK",
+      "url": "https://github.com/temporalio/sdk-java",
+      "description": "持久化工作流引擎的 Java SDK，用代码编排长流程。"
+    },
+    {
+      "name": "Apache KIE Drools",
+      "url": "https://kie.apache.org/drools/",
+      "description": "规则引擎与复杂事件处理。"
+    },
+    {
+      "name": "Easy Rules",
+      "url": "https://github.com/j-easy/easy-rules",
+      "description": "轻量规则引擎，用注解定义规则。"
+    },
+    {
+      "name": "QLExpress",
+      "url": "https://github.com/alibaba/QLExpress",
+      "description": "阿里开源的表达式与规则引擎。"
+    },
+    {
+      "name": "AviatorScript",
+      "url": "https://github.com/killme2008/aviatorscript",
+      "description": "高性能表达式脚本引擎，适合动态规则。"
+    },
+    {
+      "name": "Spring Batch",
+      "url": "https://spring.io/projects/spring-batch",
+      "description": "批处理框架，提供分片、重试与事务管理。"
+    },
+    {
+      "name": "JobRunr",
+      "url": "https://www.jobrunr.io/",
+      "description": "Java 后台任务队列，支持持久化与仪表盘。"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "docs",
+  "title": "文档与内容",
+  "description": "PDF、Office、邮件、图片与文本抽取等内容处理库。",
+  "items": [
+    {
+      "name": "Apache PDFBox",
+      "url": "https://pdfbox.apache.org/",
+      "description": "PDF 解析、生成与文本抽取的 Apache 库。"
+    },
+    {
+      "name": "iText",
+      "url": "https://itextpdf.com/",
+      "description": "商业 PDF 库，排版与表单能力强，提供 AGPL 版本。"
+    },
+    {
+      "name": "OpenPDF",
+      "url": "https://github.com/LibrePDF/OpenPDF",
+      "description": "iText 的 LGPL/MPL 分叉，免费可商用。"
+    },
+    {
+      "name": "Apache POI",
+      "url": "https://poi.apache.org/",
+      "description": "读写 Excel、Word、PPT 的 Java 标准库。"
+    },
+    {
+      "name": "EasyExcel",
+      "url": "https://easyexcel.opensource.alibaba.com/",
+      "description": "阿里开源的 Excel 读写库，低内存、注解式；已进入维护模式，仅修复缺陷。"
+    },
+    {
+      "name": "docx4j",
+      "url": "https://github.com/plutext/docx4j",
+      "description": "操作 docx 与 OpenXML 的库，适合复杂文档生成。"
+    },
+    {
+      "name": "Jakarta Mail",
+      "url": "https://github.com/eclipse-ee4j/mail",
+      "description": "收发邮件的标准 API，原 JavaMail。"
+    },
+    {
+      "name": "Simple Java Mail",
+      "url": "https://www.simplejavamail.org/",
+      "description": "更友好的邮件发送封装，支持附件与模板。"
+    },
+    {
+      "name": "Spring Mail",
+      "url": "https://docs.spring.io/spring-framework/reference/integration/email.html",
+      "description": "Spring 的邮件发送抽象，JavaMailSender 简单直接。"
+    },
+    {
+      "name": "Thumbnailator",
+      "url": "https://github.com/coobird/thumbnailator",
+      "description": "链式 API 生成缩略图与水印。"
+    },
+    {
+      "name": "ZXing",
+      "url": "https://github.com/zxing/zxing",
+      "description": "二维码与条形码的生成与识别。"
+    },
+    {
+      "name": "TwelveMonkeys ImageIO",
+      "url": "https://github.com/haraldk/TwelveMonkeys",
+      "description": "补充 ImageIO 的图片格式支持，如 TIFF 与 WebP。"
+    },
+    {
+      "name": "jsoup",
+      "url": "https://jsoup.org/",
+      "description": "HTML 解析、清洗与抓取。"
+    },
+    {
+      "name": "Apache Tika",
+      "url": "https://tika.apache.org/",
+      "description": "从各种文档中抽取文本与元数据。"
+    },
+    {
+      "name": "ICU4J",
+      "url": "https://unicode-org.github.io/icu/userguide/icu4j/",
+      "description": "国际化与 Unicode 处理的完整实现。"
+    },
+    {
+      "name": "JasperReports",
+      "url": "https://github.com/TIBCOSoftware/jasperreports",
+      "description": "报表设计与导出，支持 PDF、Excel 与 HTML。"
+    }
+  ]
+}

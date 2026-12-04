@@ -1,0 +1,87 @@
+{
+  "id": "observability",
+  "title": "可观测性",
+  "description": "日志、指标、链路追踪与健康检查，线上可观测三件套。",
+  "items": [
+    {
+      "name": "SLF4J",
+      "url": "https://www.slf4j.org/",
+      "description": "日志门面，几乎所有 Java 应用的日志入口。"
+    },
+    {
+      "name": "Logback",
+      "url": "https://logback.qos.ch/",
+      "description": "SLF4J 的原生实现，配置灵活。"
+    },
+    {
+      "name": "Apache Log4j 2",
+      "url": "https://logging.apache.org/log4j/2.x/",
+      "description": "高性能日志实现，支持异步日志。"
+    },
+    {
+      "name": "logstash-logback-encoder",
+      "url": "https://github.com/logfellow/logstash-logback-encoder",
+      "description": "输出结构化 JSON 日志，便于采集与检索。"
+    },
+    {
+      "name": "Micrometer",
+      "url": "https://micrometer.io/",
+      "description": "指标门面，兼容 Prometheus 等多种后端。"
+    },
+    {
+      "name": "Prometheus client_java",
+      "url": "https://github.com/prometheus/client_java",
+      "description": "Prometheus 的 Java 埋点库。"
+    },
+    {
+      "name": "Dropwizard Metrics",
+      "url": "https://metrics.dropwizard.io/",
+      "description": "老牌指标库，提供计数器、直方图与健康检查。"
+    },
+    {
+      "name": "OpenTelemetry Java",
+      "url": "https://opentelemetry.io/docs/languages/java/",
+      "description": "厂商中立的遥测标准，统一追踪与指标。"
+    },
+    {
+      "name": "Micrometer Tracing",
+      "url": "https://docs.micrometer.io/tracing/reference/",
+      "description": "Spring 生态的追踪门面。"
+    },
+    {
+      "name": "Apache SkyWalking",
+      "url": "https://skywalking.apache.org/",
+      "description": "APM 与分布式追踪平台，Java 探针成熟。"
+    },
+    {
+      "name": "Zipkin",
+      "url": "https://zipkin.io/",
+      "description": "分布式追踪系统，轻量易部署。"
+    },
+    {
+      "name": "Jaeger",
+      "url": "https://www.jaegertracing.io/",
+      "description": "CNCF 的分布式追踪平台。"
+    },
+    {
+      "name": "Spring Boot Actuator",
+      "url": "https://docs.spring.io/spring-boot/reference/actuator/index.html",
+      "description": "健康检查、指标与端点暴露。"
+    },
+    {
+      "name": "Spring Boot Admin",
+      "url": "https://github.com/codecentric/spring-boot-admin",
+      "description": "管理 Spring Boot 应用的可视化界面。"
+    },
+    {
+      "name": "Grafana",
+      "url": "https://grafana.com/",
+      "description": "可视化与告警面板，对接 Prometheus 与 Loki。"
+    },
+    {
+      "name": "Grafana Loki",
+      "url": "https://grafana.com/oss/loki/",
+      "description": "轻量日志聚合，与 Grafana 一体。"
+    }
+  ]
+}

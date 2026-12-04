@@ -1,0 +1,92 @@
+{
+  "id": "web",
+  "title": "Web 与 API",
+  "description": "HTTP 层：Web 框架、API 契约、模板引擎、校验与 HTTP 客户端。",
+  "items": [
+    {
+      "name": "Spring MVC",
+      "url": "https://docs.spring.io/spring-framework/reference/web/webmvc.html",
+      "description": "Spring 的 Servlet 栈 Web 框架，注解式控制器。"
+    },
+    {
+      "name": "Spring WebFlux",
+      "url": "https://docs.spring.io/spring-framework/reference/web/webflux.html",
+      "description": "Spring 的响应式 Web 栈，基于 Reactor 与 Netty。"
+    },
+    {
+      "name": "Javalin",
+      "url": "https://javalin.io/",
+      "description": "轻量的 Java/Kotlin Web 框架，路由与 WebSocket 简洁。"
+    },
+    {
+      "name": "Jooby",
+      "url": "https://jooby.io/",
+      "description": "模块化的 Java Web 框架，兼顾 Servlet 与 Netty。"
+    },
+    {
+      "name": "Ktor",
+      "url": "https://ktor.io/",
+      "description": "JetBrains 的 Kotlin 异步 Web 框架，协程优先。"
+    },
+    {
+      "name": "SpringDoc",
+      "url": "https://springdoc.org/",
+      "description": "为 Spring Boot 自动生成 OpenAPI 文档与 Swagger UI。"
+    },
+    {
+      "name": "Swagger Core",
+      "url": "https://github.com/swagger-api/swagger-core",
+      "description": "OpenAPI 规范的 Java 实现，提供注解与序列化。"
+    },
+    {
+      "name": "GraphQL Java",
+      "url": "https://www.graphql-java.com/",
+      "description": "GraphQL 的 Java 服务端实现。"
+    },
+    {
+      "name": "DGS Framework",
+      "url": "https://netflix.github.io/dgs/",
+      "description": "Netflix 的 GraphQL 服务框架，与 Spring Boot 集成。"
+    },
+    {
+      "name": "Thymeleaf",
+      "url": "https://www.thymeleaf.org/",
+      "description": "服务端模板引擎，Spring 官方推荐。"
+    },
+    {
+      "name": "FreeMarker",
+      "url": "https://freemarker.apache.org/",
+      "description": "成熟的模板引擎，常用于代码生成与页面渲染。"
+    },
+    {
+      "name": "Pebble",
+      "url": "https://pebbletemplates.io/",
+      "description": "受 Twig 启发的模板引擎，语法简洁。"
+    },
+    {
+      "name": "JTE",
+      "url": "https://jte.gg/",
+      "description": "编译期模板引擎，类型安全、运行时快。"
+    },
+    {
+      "name": "Hibernate Validator",
+      "url": "https://hibernate.org/validator/",
+      "description": "Bean Validation 的参考实现，注解式参数校验。"
+    },
+    {
+      "name": "OkHttp",
+      "url": "https://github.com/lysine-dev/okhttp",
+      "description": "高效的 HTTP 客户端，支持连接池与拦截器。"
+    },
+    {
+      "name": "Retrofit",
+      "url": "https://github.com/lysine-dev/retrofit",
+      "description": "把 HTTP API 声明成接口的客户端。"
+    },
+    {
+      "name": "Apache HttpClient 5",
+      "url": "https://hc.apache.org/",
+      "description": "Apache 的 HTTP 客户端，功能全、可定制。"
+    }
+  ]
+}

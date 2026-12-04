@@ -1,0 +1,87 @@
+{
+  "id": "libraries",
+  "title": "基础工具库",
+  "description": "与框架无关的通用库：集合、工具、日期、缓存与并发原语。",
+  "items": [
+    {
+      "name": "Guava",
+      "url": "https://github.com/google/guava",
+      "description": "Google 的 Java 核心库，集合、缓存、I/O 与并发工具齐全。"
+    },
+    {
+      "name": "Eclipse Collections",
+      "url": "https://eclipse.dev/collections/",
+      "description": "面向对象与原始类型的高性能集合框架。"
+    },
+    {
+      "name": "Vavr",
+      "url": "https://vavr.io/",
+      "description": "提供不可变集合与函数式数据类型的函数式库。"
+    },
+    {
+      "name": "fastutil",
+      "url": "https://fastutil.di.unimi.it/",
+      "description": "原始类型特化的集合库，大数据场景内存效率高。"
+    },
+    {
+      "name": "Apache Commons Lang",
+      "url": "https://commons.apache.org/proper/commons-lang/",
+      "description": "字符串、反射与对象操作的常用补充工具。"
+    },
+    {
+      "name": "Apache Commons IO",
+      "url": "https://commons.apache.org/proper/commons-io/",
+      "description": "文件与流操作的实用工具集合。"
+    },
+    {
+      "name": "Hutool",
+      "url": "https://hutool.cn/",
+      "description": "国产全能工具库，把常见零碎操作收进一套 API。"
+    },
+    {
+      "name": "Joda-Time",
+      "url": "https://www.joda.org/joda-time/",
+      "description": "Java 8 之前的事实标准日期库，老项目仍在用。"
+    },
+    {
+      "name": "ThreeTen-Extra",
+      "url": "https://www.threeten.org/threeten-extra/",
+      "description": "java.time 的扩展，补充区间、季度等缺失类型。"
+    },
+    {
+      "name": "Caffeine",
+      "url": "https://github.com/ben-manes/caffeine",
+      "description": "高性能本地缓存，命中率与并发表现优于 Guava Cache。"
+    },
+    {
+      "name": "Ehcache",
+      "url": "https://www.ehcache.org/",
+      "description": "成熟的进程内缓存，支持堆外存储与持久化。"
+    },
+    {
+      "name": "JCTools",
+      "url": "https://github.com/JCTools/JCTools",
+      "description": "并发队列的补充实现，面向低延迟场景。"
+    },
+    {
+      "name": "Agrona",
+      "url": "https://github.com/aeron-io/agrona",
+      "description": "低延迟系统的基础数据结构与缓冲工具。"
+    },
+    {
+      "name": "LMAX Disruptor",
+      "url": "https://lmax-exchange.github.io/disruptor/",
+      "description": "无锁环形队列，用于高吞吐的线程间消息传递。"
+    },
+    {
+      "name": "Apache Commons Codec",
+      "url": "https://commons.apache.org/proper/commons-codec/",
+      "description": "Base64、Hex 与摘要算法的常用封装。"
+    },
+    {
+      "name": "cron-utils",
+      "url": "https://github.com/jmrozanec/cron-utils",
+      "description": "Cron 表达式解析与人类可读描述，调度配置常用。"
+    }
+  ]
+}

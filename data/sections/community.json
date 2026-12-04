@@ -1,0 +1,92 @@
+{
+  "id": "community",
+  "title": "社区与资讯",
+  "description": "社区、资讯、博客与会议，追踪生态动向的固定入口。",
+  "items": [
+    {
+      "name": "InfoQ Java",
+      "url": "https://www.infoq.com/java/",
+      "description": "Java 生态新闻与深度文章。"
+    },
+    {
+      "name": "Foojay",
+      "url": "https://foojay.io/",
+      "description": "Java 社区内容聚合与教程。"
+    },
+    {
+      "name": "Inside Java",
+      "url": "https://inside.java/",
+      "description": "OpenJDK 团队的官方博客与播客。"
+    },
+    {
+      "name": "Java Weekly",
+      "url": "https://www.baeldung.com/java-weekly",
+      "description": "每周 Java 生态摘要。"
+    },
+    {
+      "name": "Aleksey Shipilëv",
+      "url": "https://shipilev.net/",
+      "description": "JVM 性能与并发的一手深度文章。"
+    },
+    {
+      "name": "Martin Fowler",
+      "url": "https://martinfowler.com/",
+      "description": "架构、重构与工程实践的经典博客。"
+    },
+    {
+      "name": "Vlad Mihalcea",
+      "url": "https://vladmihalcea.com/",
+      "description": "JPA 与 Hibernate 性能实践。"
+    },
+    {
+      "name": "Devoxx",
+      "url": "https://devoxx.com/",
+      "description": "全球系列社区技术大会，演讲视频在官方频道公开。"
+    },
+    {
+      "name": "Spring I/O",
+      "url": "https://springio.net/",
+      "description": "Spring 社区大会。"
+    },
+    {
+      "name": "QCon",
+      "url": "https://qconferences.com/",
+      "description": "架构与技术大会，覆盖大量 Java 实践。"
+    },
+    {
+      "name": "OpenJDK",
+      "url": "https://openjdk.org/",
+      "description": "JDK 源码、项目主页与社区协作入口。"
+    },
+    {
+      "name": "Apache Software Foundation",
+      "url": "https://www.apache.org/",
+      "description": "大量 Java 项目所在的基金会。"
+    },
+    {
+      "name": "Eclipse Foundation",
+      "url": "https://www.eclipse.org/",
+      "description": "Jakarta EE 与工具链的基金会。"
+    },
+    {
+      "name": "InfoQ 中文",
+      "url": "https://www.infoq.cn/",
+      "description": "中文技术资讯，Java 内容稳定。"
+    },
+    {
+      "name": "掘金",
+      "url": "https://juejin.cn/",
+      "description": "中文开发者社区，Java 实践文章多。"
+    },
+    {
+      "name": "美团技术团队",
+      "url": "https://tech.meituan.com/",
+      "description": "一线互联网公司的工程实践文章。"
+    },
+    {
+      "name": "开源中国",
+      "url": "https://www.oschina.net/",
+      "description": "中文开源资讯与项目库。"
+    }
+  ]
+}

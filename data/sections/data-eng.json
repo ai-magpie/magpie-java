@@ -1,0 +1,77 @@
+{
+  "id": "data-eng",
+  "title": "数据工程",
+  "description": "Spark、Flink 等计算引擎，CDC、OLAP 与数据湖格式。",
+  "items": [
+    {
+      "name": "Apache Spark",
+      "url": "https://spark.apache.org/",
+      "description": "通用分布式计算引擎，批处理与 SQL 生态成熟。"
+    },
+    {
+      "name": "Apache Flink",
+      "url": "https://flink.apache.org/",
+      "description": "流批一体的计算引擎，低延迟状态计算。"
+    },
+    {
+      "name": "Apache Beam",
+      "url": "https://beam.apache.org/",
+      "description": "统一的批流编程模型，可运行在多种执行引擎上。"
+    },
+    {
+      "name": "Debezium",
+      "url": "https://debezium.io/",
+      "description": "CDC 平台，把数据库变更实时流进 Kafka。"
+    },
+    {
+      "name": "Flink CDC",
+      "url": "https://github.com/apache/flink-cdc",
+      "description": "Flink 的 CDC 连接器，全增量一体化读取。"
+    },
+    {
+      "name": "Apache SeaTunnel",
+      "url": "https://seatunnel.apache.org/",
+      "description": "数据集成平台，支持海量数据源与目标端。"
+    },
+    {
+      "name": "DataX",
+      "url": "https://github.com/alibaba/DataX",
+      "description": "阿里开源的数据同步工具，离线场景常用。"
+    },
+    {
+      "name": "ClickHouse",
+      "url": "https://clickhouse.com/",
+      "description": "列式 OLAP 数据库，分析查询快。"
+    },
+    {
+      "name": "Apache Doris",
+      "url": "https://doris.apache.org/",
+      "description": "实时分析数据库，兼容 MySQL 协议。"
+    },
+    {
+      "name": "Trino",
+      "url": "https://trino.io/",
+      "description": "分布式 SQL 查询引擎，联邦查询多数据源。"
+    },
+    {
+      "name": "Apache Druid",
+      "url": "https://druid.apache.org/",
+      "description": "实时分析数据库，适合时序与事件数据。"
+    },
+    {
+      "name": "Apache Iceberg",
+      "url": "https://iceberg.apache.org/",
+      "description": "开放表格式，解决数据湖的表管理问题。"
+    },
+    {
+      "name": "Apache Hudi",
+      "url": "https://hudi.apache.org/",
+      "description": "支持增量与近实时写入的数据湖格式。"
+    },
+    {
+      "name": "Delta Lake",
+      "url": "https://delta.io/",
+      "description": "带事务日志的湖仓存储格式。"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "platform",
+  "title": "平台与领域",
+  "description": "桌面、游戏、IoT 与科学计算等平台方向。",
+  "items": [
+    {
+      "name": "OpenJFX",
+      "url": "https://openjfx.io/",
+      "description": "JavaFX 的官方站点，桌面 UI 与多媒体。"
+    },
+    {
+      "name": "Compose Multiplatform",
+      "url": "https://kotlinlang.org/compose-multiplatform/",
+      "description": "Kotlin 跨平台 UI，可共享桌面与移动代码。"
+    },
+    {
+      "name": "LibGDX",
+      "url": "https://libgdx.com/",
+      "description": "跨平台 Java 游戏开发框架。"
+    },
+    {
+      "name": "jMonkeyEngine",
+      "url": "https://jmonkeyengine.org/",
+      "description": "纯 Java 的 3D 游戏引擎。"
+    },
+    {
+      "name": "LWJGL",
+      "url": "https://www.lwjgl.org/",
+      "description": "OpenGL、Vulkan 等原生图形 API 的 Java 绑定。"
+    },
+    {
+      "name": "Pi4J",
+      "url": "https://pi4j.com/",
+      "description": "树莓派 GPIO 的 Java 封装。"
+    },
+    {
+      "name": "Eclipse Milo",
+      "url": "https://eclipse.dev/milo/",
+      "description": "OPC UA 的 Java 实现，工业 IoT 常用。"
+    },
+    {
+      "name": "JTS",
+      "url": "https://locationtech.github.io/jts/",
+      "description": "几何计算库，GIS 场景的基础组件。"
+    },
+    {
+      "name": "GeoTools",
+      "url": "https://geotools.org/",
+      "description": "地理空间数据处理库。"
+    },
+    {
+      "name": "finmath",
+      "url": "https://github.com/finmath/finmath-lib",
+      "description": "金融数学库，提供定价与风险模型。"
+    },
+    {
+      "name": "Scene Builder",
+      "url": "https://gluonhq.com/products/scene-builder/",
+      "description": "JavaFX 可视化布局工具，拖拽生成 FXML。"
+    }
+  ]
+}

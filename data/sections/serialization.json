@@ -1,0 +1,82 @@
+{
+  "id": "serialization",
+  "title": "序列化",
+  "description": "JSON、YAML、XML 与二进制协议的读写和映射库。",
+  "items": [
+    {
+      "name": "Jackson",
+      "url": "https://github.com/FasterXML/jackson",
+      "description": "JSON 序列化的事实标准，数据格式模块生态丰富。"
+    },
+    {
+      "name": "Gson",
+      "url": "https://github.com/google/gson",
+      "description": "Google 的 JSON 库，API 简单、依赖少。"
+    },
+    {
+      "name": "Moshi",
+      "url": "https://github.com/square/moshi",
+      "description": "Square 的 JSON 库，对 Kotlin 支持好。"
+    },
+    {
+      "name": "JSON-B",
+      "url": "https://github.com/eclipse-ee4j/jsonb-api",
+      "description": "Jakarta EE 的 JSON 绑定标准。"
+    },
+    {
+      "name": "SnakeYAML",
+      "url": "https://bitbucket.org/snakeyaml/snakeyaml",
+      "description": "YAML 解析与生成，Spring Boot 配置解析依赖它。"
+    },
+    {
+      "name": "Typesafe Config",
+      "url": "https://github.com/lightbend/config",
+      "description": "HOCON 配置格式的实现，Akka 与 Play 使用。"
+    },
+    {
+      "name": "Jackson YAML",
+      "url": "https://github.com/FasterXML/jackson-dataformats-text",
+      "description": "Jackson 的 YAML 数据格式模块。"
+    },
+    {
+      "name": "JAXB",
+      "url": "https://eclipse-ee4j.github.io/jaxb-ri/",
+      "description": "XML 与 Java 对象绑定的标准实现。"
+    },
+    {
+      "name": "Jackson XML",
+      "url": "https://github.com/FasterXML/jackson-dataformat-xml",
+      "description": "Jackson 的 XML 数据格式模块。"
+    },
+    {
+      "name": "XStream",
+      "url": "https://x-stream.github.io/",
+      "description": "XML 与对象互转，配置少、上手快。"
+    },
+    {
+      "name": "Protocol Buffers",
+      "url": "https://protobuf.dev/",
+      "description": "Google 的二进制序列化格式与 IDL，gRPC 的基础。"
+    },
+    {
+      "name": "Apache Avro",
+      "url": "https://avro.apache.org/",
+      "description": "带 Schema 的二进制格式，大数据管道常用。"
+    },
+    {
+      "name": "Apache Thrift",
+      "url": "https://thrift.apache.org/",
+      "description": "跨语言 RPC 与序列化框架。"
+    },
+    {
+      "name": "MessagePack",
+      "url": "https://msgpack.org/",
+      "description": "紧凑的二进制格式，可作 JSON 的轻量替代。"
+    },
+    {
+      "name": "Kryo",
+      "url": "https://github.com/EsotericSoftware/kryo",
+      "description": "快速的 Java 序列化库，Spark 等场景使用。"
+    }
+  ]
+}

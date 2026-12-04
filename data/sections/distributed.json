@@ -1,0 +1,107 @@
+{
+  "id": "distributed",
+  "title": "服务治理",
+  "description": "注册配置、RPC、网关、容错限流、分布式锁与事务。",
+  "items": [
+    {
+      "name": "Nacos",
+      "url": "https://nacos.io/",
+      "description": "注册中心与配置中心二合一，国内微服务常用。"
+    },
+    {
+      "name": "Consul",
+      "url": "https://developer.hashicorp.com/consul",
+      "description": "服务发现、配置与健康检查的平台。"
+    },
+    {
+      "name": "Eureka",
+      "url": "https://github.com/Netflix/eureka",
+      "description": "Netflix 的服务注册与发现组件。"
+    },
+    {
+      "name": "Apollo",
+      "url": "https://www.apolloconfig.com/",
+      "description": "携程开源的配置中心，灰度与权限完善。"
+    },
+    {
+      "name": "Apache ZooKeeper",
+      "url": "https://zookeeper.apache.org/",
+      "description": "分布式协调服务，用于选主与元数据存储。"
+    },
+    {
+      "name": "Apache Dubbo",
+      "url": "https://dubbo.apache.org/",
+      "description": "高性能 Java RPC 框架，服务治理能力完整。"
+    },
+    {
+      "name": "gRPC-Java",
+      "url": "https://grpc.io/docs/languages/java/",
+      "description": "Google 的 RPC 框架，基于 HTTP/2 与 Protobuf。"
+    },
+    {
+      "name": "RSocket",
+      "url": "https://rsocket.io/",
+      "description": "双向流式通信协议，支持响应式背压。"
+    },
+    {
+      "name": "OpenFeign",
+      "url": "https://github.com/OpenFeign/feign",
+      "description": "声明式 HTTP 客户端，Spring Cloud 集成常见。"
+    },
+    {
+      "name": "Spring Cloud Gateway",
+      "url": "https://spring.io/projects/spring-cloud-gateway",
+      "description": "Spring 生态的 API 网关，基于 WebFlux。"
+    },
+    {
+      "name": "Apache APISIX",
+      "url": "https://apisix.apache.org/",
+      "description": "云原生 API 网关，插件生态丰富。"
+    },
+    {
+      "name": "Kong",
+      "url": "https://konghq.com/",
+      "description": "成熟的 API 网关与服务网格入口。"
+    },
+    {
+      "name": "Apache ShenYu",
+      "url": "https://shenyu.apache.org/",
+      "description": "国产高性能微服务网关，支持多协议。"
+    },
+    {
+      "name": "Sentinel",
+      "url": "https://sentinelguard.io/",
+      "description": "流量控制、熔断降级与系统自适应保护。"
+    },
+    {
+      "name": "Resilience4j",
+      "url": "https://github.com/resilience4j/resilience4j",
+      "description": "函数式容错库，熔断、重试、限流与隔离。"
+    },
+    {
+      "name": "Failsafe",
+      "url": "https://failsafe.dev/",
+      "description": "轻量容错库，重试与熔断策略组合简单。"
+    },
+    {
+      "name": "Apache Curator",
+      "url": "https://curator.apache.org/",
+      "description": "ZooKeeper 的客户端封装，提供分布式锁与选主。"
+    },
+    {
+      "name": "jetcd",
+      "url": "https://github.com/etcd-io/jetcd",
+      "description": "etcd 的 Java 客户端。"
+    },
+    {
+      "name": "Apache Seata",
+      "url": "https://seata.apache.org/",
+      "description": "分布式事务框架，支持 AT、TCC 与 SAGA 模式。"
+    },
+    {
+      "name": "Spring Cloud",
+      "url": "https://spring.io/projects/spring-cloud",
+      "description": "Spring 的微服务全家桶，配置、网关与负载均衡。"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "cli",
+  "title": "命令行与终端",
+  "description": "命令行解析、终端交互与 Shell 框架，构建 CLI 应用。",
+  "items": [
+    {
+      "name": "Picocli",
+      "url": "https://picocli.info/",
+      "description": "注解式命令行解析，支持补全与子命令。"
+    },
+    {
+      "name": "JLine",
+      "url": "https://github.com/jline/jline3",
+      "description": "终端交互库，提供补全、历史与行编辑。"
+    },
+    {
+      "name": "Spring Shell",
+      "url": "https://spring.io/projects/spring-shell",
+      "description": "基于 Spring 的交互式命令行应用框架。"
+    },
+    {
+      "name": "JCommander",
+      "url": "https://jcommander.org/",
+      "description": "注解驱动的命令行参数解析库。"
+    },
+    {
+      "name": "Clikt",
+      "url": "https://ajalt.github.io/clikt/",
+      "description": "Kotlin 的命令行框架，多平台、DSL 友好。"
+    }
+  ]
+}

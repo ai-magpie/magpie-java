@@ -1,0 +1,87 @@
+{
+  "id": "delivery",
+  "title": "交付与运维",
+  "description": "镜像、Kubernetes、CI/CD、IaC 与云厂商 SDK。",
+  "items": [
+    {
+      "name": "Jib",
+      "url": "https://github.com/GoogleContainerTools/jib",
+      "description": "无需 Docker 构建 Java 镜像，分层缓存好。"
+    },
+    {
+      "name": "Cloud Native Buildpacks",
+      "url": "https://buildpacks.io/",
+      "description": "从源码构建 OCI 镜像，标准化运行环境。"
+    },
+    {
+      "name": "Docker",
+      "url": "https://www.docker.com/",
+      "description": "容器运行时与镜像构建，交付链路的起点。"
+    },
+    {
+      "name": "Fabric8 Kubernetes Client",
+      "url": "https://github.com/fabric8io/kubernetes-client",
+      "description": "Kubernetes 的 Java 客户端与测试工具。"
+    },
+    {
+      "name": "Kubernetes Java Client",
+      "url": "https://github.com/kubernetes-client/java",
+      "description": "Kubernetes 官方 Java 客户端。"
+    },
+    {
+      "name": "Helm",
+      "url": "https://helm.sh/",
+      "description": "Kubernetes 包管理，把部署模板化。"
+    },
+    {
+      "name": "GitHub Actions",
+      "url": "https://github.com/features/actions",
+      "description": "托管 CI/CD，与代码仓库一体。"
+    },
+    {
+      "name": "Jenkins",
+      "url": "https://www.jenkins.io/",
+      "description": "可自托管的 CI 服务器，插件生态庞大。"
+    },
+    {
+      "name": "GitLab CI/CD",
+      "url": "https://docs.gitlab.com/ci/",
+      "description": "与 GitLab 一体的流水线。"
+    },
+    {
+      "name": "Argo CD",
+      "url": "https://argoproj.github.io/cd/",
+      "description": "GitOps 持续交付，声明式同步集群状态。"
+    },
+    {
+      "name": "Tekton",
+      "url": "https://tekton.dev/",
+      "description": "Kubernetes 原生的 CI/CD 流水线。"
+    },
+    {
+      "name": "Pulumi",
+      "url": "https://www.pulumi.com/docs/iac/languages-sdks/java/",
+      "description": "用 Java 编写基础设施代码。"
+    },
+    {
+      "name": "AWS SDK for Java",
+      "url": "https://aws.amazon.com/sdk-for-java/",
+      "description": "AWS 官方 Java SDK。"
+    },
+    {
+      "name": "Azure SDK for Java",
+      "url": "https://azure.github.io/azure-sdk-for-java/",
+      "description": "Azure 官方 Java SDK。"
+    },
+    {
+      "name": "Google Cloud Java",
+      "url": "https://cloud.google.com/java",
+      "description": "Google Cloud 的 Java 客户端与文档。"
+    },
+    {
+      "name": "HashiCorp Vault",
+      "url": "https://developer.hashicorp.com/vault",
+      "description": "密钥与凭据管理，运行时注入敏感配置。"
+    }
+  ]
+}

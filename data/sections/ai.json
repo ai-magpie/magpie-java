@@ -1,0 +1,77 @@
+{
+  "id": "ai",
+  "title": "AI 与智能应用",
+  "description": "LLM 应用框架、模型推理、NLP 与向量检索的 Java 方案。",
+  "items": [
+    {
+      "name": "LangChain4j",
+      "url": "https://docs.langchain4j.dev/",
+      "description": "Java 的 LLM 应用框架，RAG 与工具调用齐全。"
+    },
+    {
+      "name": "Spring AI",
+      "url": "https://docs.spring.io/spring-ai/reference/",
+      "description": "Spring 生态的 AI 抽象，覆盖模型、向量库与 MCP。"
+    },
+    {
+      "name": "Embabel",
+      "url": "https://github.com/embabel/embabel-agent",
+      "description": "面向 Java 的 Agent 框架，基于 Spring 生态。"
+    },
+    {
+      "name": "ONNX Runtime",
+      "url": "https://onnxruntime.ai/",
+      "description": "跨平台推理引擎，提供 Java API。"
+    },
+    {
+      "name": "Deep Java Library",
+      "url": "https://djl.ai/",
+      "description": "Java 深度学习框架，可加载 PyTorch 与 TensorFlow 模型。"
+    },
+    {
+      "name": "Tribuo",
+      "url": "https://tribuo.org/",
+      "description": "Oracle 的 Java 机器学习库。"
+    },
+    {
+      "name": "Eclipse Deeplearning4j",
+      "url": "https://deeplearning4j.konduit.ai/",
+      "description": "JVM 上的深度学习框架。"
+    },
+    {
+      "name": "Apache OpenNLP",
+      "url": "https://opennlp.apache.org/",
+      "description": "NLP 工具包，提供分词、词性与实体识别。"
+    },
+    {
+      "name": "Stanford CoreNLP",
+      "url": "https://stanfordnlp.github.io/CoreNLP/",
+      "description": "经典 NLP 流水线，覆盖多语言分析。"
+    },
+    {
+      "name": "HanLP",
+      "url": "https://hanlp.hankcs.com/",
+      "description": "中文 NLP 工具包，分词与句法分析。"
+    },
+    {
+      "name": "MCP Java SDK",
+      "url": "https://github.com/modelcontextprotocol/java-sdk",
+      "description": "Model Context Protocol 的 Java SDK。"
+    },
+    {
+      "name": "Jlama",
+      "url": "https://github.com/tjake/Jlama",
+      "description": "纯 Java 的 LLM 推理引擎，支持主流开源模型与量化。"
+    },
+    {
+      "name": "Smile",
+      "url": "https://github.com/haifengl/smile",
+      "description": "Java 与 Scala 的机器学习库，算法覆盖广、性能好。"
+    },
+    {
+      "name": "Weka",
+      "url": "https://www.cs.waikato.ac.nz/ml/weka/",
+      "description": "经典 Java 机器学习工具包，含 GUI 与大量算法。"
+    }
+  ]
+}

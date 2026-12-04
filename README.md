@@ -1,302 +1,523 @@
 <!-- 本文件由 scripts/build.ts 从 data/ 自动生成，请勿直接编辑；修改 data/ 后运行 `npm run build`。 -->
 
-# Magpie
+# Magpie Java
 
-> 一份人工精选的 AI 工具清单。
+> 一份人工精选的 Java 全链路清单。
 
-**[在线浏览](https://ai-magpie.github.io/magpie/)**
+**[在线浏览](https://ai-magpie.github.io/magpie-java/)**
 
-大模型、Agent、视频、图像、语音、Agent Skills、MCP、RAG……按场景整理；每个工具一句话说清用途；官方链接定期检查，失效会替换或移除。
+从 JDK 选型、框架与数据访问，到分布式、测试、可观测与交付：按研发链路整理 Java 生态，每个项目一句话说清用途。
 
-收录 177 个工具 · 数据更新 2026-11-29
-
-**这是可复用的模板**：点「Use this template」创建仓库后，按 [TEMPLATE.md](TEMPLATE.md) 初始化站点。
+收录 358 个项目 · 数据更新 2026-12-05
 
 ## 目录
 
-- [大模型](#大模型)
-- [视频生成模型](#视频生成模型)
-- [图像生成模型](#图像生成模型)
-- [语音与音乐](#语音与音乐)
-- [3D 与数字人](#3d-与数字人)
-- [模型平台](#模型平台)
-- [本地模型与推理](#本地模型与推理)
-- [编程 Agent](#编程-agent)
-- [AI 编辑器](#ai-编辑器)
-- [Agent 开发框架](#agent-开发框架)
-- [Agent Skills](#agent-skills)
-- [MCP 生态](#mcp-生态)
-- [AI 搜索](#ai-搜索)
-- [知识库与 RAG](#知识库与-rag)
-- [办公与通用 Agent](#办公与通用-agent)
-- [学习资源](#学习资源)
-- [模型目录与榜单](#模型目录与榜单)
+- [JDK 与运行时](#jdk-与运行时)
+- [基础工具库](#基础工具库)
+- [构建与依赖](#构建与依赖)
+- [代码质量](#代码质量)
+- [应用框架](#应用框架)
+- [Web 与 API](#web-与-api)
+- [命令行与终端](#命令行与终端)
+- [数据访问](#数据访问)
+- [存储与检索](#存储与检索)
+- [序列化](#序列化)
+- [文档与内容](#文档与内容)
+- [安全](#安全)
+- [消息与事件](#消息与事件)
+- [服务治理](#服务治理)
+- [调度与流程](#调度与流程)
+- [数据工程](#数据工程)
+- [测试](#测试)
+- [可观测性](#可观测性)
+- [性能与诊断](#性能与诊断)
+- [交付与运维](#交付与运维)
+- [AI 与智能应用](#ai-与智能应用)
+- [平台与领域](#平台与领域)
+- [学习与规范](#学习与规范)
+- [社区与资讯](#社区与资讯)
 
-## 大模型
+## JDK 与运行时
 
-语言与多模态基座模型家族，按厂商收录官方入口，不追具体版本号。
+JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架。
 
-- [OpenAI GPT](https://platform.openai.com/docs/models) — 覆盖通用对话、推理与多模态的模型家族，API 与 ChatGPT 同源。
-- [Anthropic Claude](https://docs.anthropic.com/en/docs/about-claude/models/overview) — 长上下文与工具调用见长，在编程和长程 Agent 任务中使用广泛。
-- [Google Gemini](https://deepmind.google/models/gemini/) — 原生多模态模型家族，支持超长上下文与图像、音频、视频输入。
-- [Meta Llama](https://www.llama.com/models/) — 开源权重模型家族，社区微调与本地部署生态丰富。
-- [Mistral](https://docs.mistral.ai/models/) — 欧洲厂商，提供开源权重与商用模型，覆盖文本、代码与多模态。
-- [DeepSeek](https://api-docs.deepseek.com/) — 开源权重模型，分 Pro 与 Flash 两档，长上下文与代码能力突出。
-- [阿里 Qwen](https://qwen.ai/) — 多尺寸开源权重家族，兼有闭源旗舰，中英文与代码场景覆盖广。
-- [Moonshot Kimi](https://platform.moonshot.ai/docs) — 长上下文与 Agent 能力见长，提供 API 与办公场景产品。
-- [Z.ai GLM](https://docs.z.ai/) — 智谱的 GLM 家族，以开源权重和 Agent 场景为主，提供 API 服务。
-- [MiniMax](https://platform.minimax.cn/docs/guides/models-intro) — 文本、语音与视频多模态模型，提供面向开发者的 API。
-- [xAI Grok](https://docs.x.ai/developers/models) — 强调实时信息与推理的模型家族，提供 API 与消费级产品。
-- [ByteDance Seed](https://seed.bytedance.com/) — 字节跳动的模型品牌，豆包系列覆盖文本、图像与视频生成。
+- [Eclipse Temurin](https://adoptium.net/) — Adoptium 维护的 OpenJDK 构建，社区最常用的免费 LTS 发行版。
+- [Azul Zulu](https://www.azul.com/downloads/) — Azul 的 OpenJDK 构建，覆盖主流平台与多个 JDK 版本。
+- [BellSoft Liberica JDK](https://bell-sw.com/libericajdk/) — 可选带 JavaFX 与精简运行时的 OpenJDK 发行版，适合桌面与容器。
+- [Amazon Corretto](https://aws.amazon.com/corretto/) — AWS 提供的免费 OpenJDK 发行版，承诺长期免费更新。
+- [GraalVM](https://www.graalvm.org/) — 支持 Native Image 提前编译的 JDK 发行版，可显著缩短启动时间。
+- [OpenJDK CRaC](https://openjdk.org/projects/crac/) — 检查点与恢复运行时，让 JVM 从快照启动，接近瞬时。
+- [SDKMAN!](https://sdkman.io/) — 命令行管理多个 JDK 与 JVM 工具版本，切换只需一条命令。
+- [jenv](https://www.jenv.be/) — 按目录切换 JDK 版本，适合同机维护多个项目。
+- [Kotlin](https://kotlinlang.org/) — 与 Java 完全互操作的 JVM 语言，空安全与协程是代表特性。
+- [Scala](https://www.scala-lang.org/) — 融合函数式与面向对象的 JVM 语言，大数据生态使用广泛。
+- [Groovy](https://groovy-lang.org/) — 动态类型的 JVM 语言，Gradle 与脚本化场景常见。
+- [Clojure](https://clojure.org/) — Lisp 方言的 JVM 语言，强调不可变数据与函数式编程。
+- [ASM](https://asm.ow2.io/) — 字节码操作与分析框架，许多代码生成和增强工具的地基。
+- [Byte Buddy](https://bytebuddy.net/) — 高层字节码生成库，运行时动态代理与 Mock 框架常用。
+- [Javassist](https://www.javassist.org/) — 以源码级 API 操作字节码，适合快速实现动态代理。
+- [Java 版本支持矩阵](https://endoflife.date/java) — 各 JDK 版本的发布与支持截止时间，选型前先看这张表。
 
-## 视频生成模型
+## 基础工具库
 
-文生视频与图生视频模型，兼顾闭源产品与可自部署的开源权重。
+与框架无关的通用库：集合、工具、日期、缓存与并发原语。
 
-- [OpenAI Sora](https://openai.com/sora) — 面向镜头叙事与物理一致性的视频生成产品，支持原生音频与故事板。
-- [Google Veo](https://deepmind.google/models/veo/) — 原生音视频生成，强调镜头控制与画面一致性。
-- [快手 Kling](https://klingai.com/) — 支持较长时长、多模态参考与镜头控制，面向创作者。
-- [ByteDance Seedance](https://seed.bytedance.com/en/seedance) — 支持文、图、音、视频混合参考，强调运动与主体一致性。
-- [阿里 Wan](https://wan.video/) — 开源权重与托管服务并行，覆盖文生视频与图生视频。
-- [MiniMax Hailuo](https://hailuoai.video/) — 人物表演与镜头运动见长，提供网页端与 API。
-- [Runway](https://runwayml.com/) — 面向影视与广告的创作套件，含生成、编辑与后期工具。
-- [Luma Dream Machine](https://lumalabs.ai/dream-machine) — 快速迭代的视频生成产品，强调自然运镜与一致角色。
-- [Pika](https://pika.art/) — 轻量特效与短视频生成，适合社交媒体内容。
-- [Lightricks LTX](https://huggingface.co/Lightricks/LTX-Video) — 开源权重视频模型，产品站为 ltx.studio，支持较快生成与本地部署。
-- [腾讯 HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) — 开源权重视频生成模型，支持本地推理与二次开发。
-- [Genmo Mochi](https://github.com/genmoai/mochi) — 开源权重视频模型，适合研究与自部署实验。
+- [Guava](https://github.com/google/guava) — Google 的 Java 核心库，集合、缓存、I/O 与并发工具齐全。
+- [Eclipse Collections](https://eclipse.dev/collections/) — 面向对象与原始类型的高性能集合框架。
+- [Vavr](https://vavr.io/) — 提供不可变集合与函数式数据类型的函数式库。
+- [fastutil](https://fastutil.di.unimi.it/) — 原始类型特化的集合库，大数据场景内存效率高。
+- [Apache Commons Lang](https://commons.apache.org/proper/commons-lang/) — 字符串、反射与对象操作的常用补充工具。
+- [Apache Commons IO](https://commons.apache.org/proper/commons-io/) — 文件与流操作的实用工具集合。
+- [Hutool](https://hutool.cn/) — 国产全能工具库，把常见零碎操作收进一套 API。
+- [Joda-Time](https://www.joda.org/joda-time/) — Java 8 之前的事实标准日期库，老项目仍在用。
+- [ThreeTen-Extra](https://www.threeten.org/threeten-extra/) — java.time 的扩展，补充区间、季度等缺失类型。
+- [Caffeine](https://github.com/ben-manes/caffeine) — 高性能本地缓存，命中率与并发表现优于 Guava Cache。
+- [Ehcache](https://www.ehcache.org/) — 成熟的进程内缓存，支持堆外存储与持久化。
+- [JCTools](https://github.com/JCTools/JCTools) — 并发队列的补充实现，面向低延迟场景。
+- [Agrona](https://github.com/aeron-io/agrona) — 低延迟系统的基础数据结构与缓冲工具。
+- [LMAX Disruptor](https://lmax-exchange.github.io/disruptor/) — 无锁环形队列，用于高吞吐的线程间消息传递。
+- [Apache Commons Codec](https://commons.apache.org/proper/commons-codec/) — Base64、Hex 与摘要算法的常用封装。
+- [cron-utils](https://github.com/jmrozanec/cron-utils) — Cron 表达式解析与人类可读描述，调度配置常用。
 
-## 图像生成模型
+## 构建与依赖
 
-文生图与图像编辑模型，覆盖闭源产品与开源权重的代表家族。
+构建、依赖与发布工具，含脚手架与代码生成，不含 CI。
 
-- [Midjourney](https://www.midjourney.com/) — 以审美风格著称的文生图产品，支持参考图与风格控制。
-- [ChatGPT Images](https://platform.openai.com/docs/guides/image-generation) — OpenAI 的图像生成产品，API 侧以 GPT Image 提供，擅长文字渲染与指令遵循。
-- [Gemini Image](https://deepmind.google/models/gemini-image/) — Google 的 Gemini 图像模型，Nano Banana 系列以多轮编辑与角色一致性见长。
-- [ByteDance Seedream](https://seed.bytedance.com/en/seedream) — 字节跳动的图像生成模型，支持文字渲染、多图参考与批量生成。
-- [Recraft](https://www.recraft.ai/) — 面向品牌与矢量图形的生成工具，擅长图标、插画与一致风格。
-- [Ideogram](https://ideogram.ai/) — 以文字排版和海报生成为特色的图像模型。
-- [Adobe Firefly](https://www.adobe.com/products/firefly.html) — 集成在 Adobe 创意工具中的生成模型，强调商用授权与素材工作流。
-- [Krea](https://www.krea.ai/) — 面向创作者的实时生成与放大工具，支持风格参考与局部编辑。
-- [FLUX](https://bfl.ai/) — Black Forest Labs 的图像模型家族，开源权重与托管 API 并行。
-- [Stable Diffusion](https://stability.ai/) — Stability AI 的开源权重图像模型，社区微调与工具链成熟。
-- [Qwen-Image](https://github.com/QwenLM/Qwen-Image) — 阿里通义的开源图像模型，中文文字渲染与图像编辑见长。
-- [腾讯 HunyuanImage](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) — 腾讯的开源图像生成模型，支持中英文提示词与高质量出图。
+- [Apache Maven](https://maven.apache.org/) — 约定优于配置的项目管理与构建工具，企业项目最常见。
+- [Gradle](https://gradle.org/) — 基于 Groovy/Kotlin DSL 的构建工具，增量构建与缓存强。
+- [Bazel](https://bazel.build/) — Google 开源的跨语言构建系统，适合大型单体仓库。
+- [Mill](https://mill-build.org/) — Scala 生态起家的构建工具，配置即代码、构建速度快。
+- [Maven Central](https://central.sonatype.com/) — Java 依赖的中央仓库，发布与检索都从这里开始。
+- [Renovate](https://docs.renovatebot.com/) — 自动提交依赖升级 PR，可按包配置合并策略。
+- [Dependabot](https://github.com/dependabot) — GitHub 原生依赖更新，支持 Maven 与 Gradle。
+- [JReleaser](https://jreleaser.org/) — 一条命令完成发布：制品、校验和、公告与包管理器。
+- [Spring Initializr](https://start.spring.io/) — Spring 项目脚手架，勾选依赖即生成可运行工程。
+- [JHipster](https://www.jhipster.tech/) — 生成 Spring Boot 加前端的全栈应用骨架。
+- [Micronaut Launch](https://micronaut.io/launch/) — Micronaut 项目的官方脚手架。
+- [MapStruct](https://mapstruct.org/) — 编译期生成 Bean 映射代码，无反射、类型安全。
+- [Lombok](https://projectlombok.org/) — 用注解消除样板代码，注意与 IDE 和编译器版本的兼容。
+- [Immutables](https://immutables.org/) — 编译期生成不可变值对象与 Builder。
+- [JavaPoet](https://github.com/square/javapoet) — 生成 Java 源码的 Java API，注解处理器常用。
+- [OpenAPI Generator](https://openapi-generator.tech/) — 从 OpenAPI 描述生成客户端、服务端与文档。
 
-## 语音与音乐
+## 代码质量
 
-语音合成、语音识别与音乐生成模型，兼顾实时 API 与可自部署方案。
+静态分析、格式化、架构约束与覆盖率，守住代码底线。
 
-- [ElevenLabs](https://elevenlabs.io/) — 语音合成与克隆平台，支持多语言、情感控制与实时流式输出。
-- [Cartesia](https://cartesia.ai/) — 低延迟语音合成模型，面向实时对话与语音 Agent。
-- [Deepgram](https://deepgram.com/) — 语音识别与合成 API，主打低延迟与电话场景。
-- [Inworld TTS](https://inworld.ai/tts) — 面向游戏与角色对话的语音合成，强调情感与表演控制。
-- [MiniMax Audio](https://www.minimax.io/audio) — 语音合成与克隆服务，支持多语言与长文本。
-- [Fish Audio](https://fish.audio/) — 语音合成托管平台，底层开源权重为 fish-speech，支持声音克隆。
-- [OpenAI Audio](https://platform.openai.com/docs/guides/audio) — OpenAI 的音频接口总览，覆盖语音合成、转写与实时对话。
-- [Whisper](https://github.com/openai/whisper) — OpenAI 开源的语音识别模型，可本地部署与微调。
-- [Suno](https://suno.com/) — 文生音乐平台，可生成含人声与编曲的完整歌曲。
-- [Udio](https://www.udio.com/) — 文生音乐平台，强调编曲质量与分段续写。
-- [Stable Audio](https://stableaudio.com/) — Stability AI 的音频生成模型，支持音效与音乐片段。
-- [Lyria](https://deepmind.google/models/lyria/) — Google 的音乐生成模型家族，面向配乐与音效生成。
+- [SpotBugs](https://spotbugs.github.io/) — 字节码级静态分析，查空指针、并发与资源泄漏。
+- [PMD](https://pmd.github.io/) — 源码级规则检查，覆盖坏味道与常见错误。
+- [Checkstyle](https://checkstyle.org/) — 编码规范检查，团队风格统一的基础设施。
+- [Error Prone](https://errorprone.info/) — Google 的编译期检查器，把常见 Bug 挡在编译阶段。
+- [NullAway](https://github.com/apache/nullaway) — 基于 Error Prone 的空安全静态检查，运行开销低。
+- [SonarQube](https://www.sonarsource.com/products/sonarqube/) — 代码质量平台，聚合 Bug、漏洞与覆盖率。
+- [SonarLint](https://www.sonarsource.com/products/sonarlint/) — IDE 内实时运行 Sonar 规则，写完就发现问题。
+- [Spotless](https://github.com/diffplug/spotless) — 统一格式化与许可证头，支持多种格式化器。
+- [google-java-format](https://github.com/google/google-java-format) — Google 风格的格式化工具，可与 IDE 集成。
+- [palantir-java-format](https://github.com/palantir/palantir-java-format) — 基于 google-java-format 的 120 列格式变体。
+- [ArchUnit](https://www.archunit.org/) — 用测试守护架构约束，防止分层被悄悄破坏。
+- [jQAssistant](https://jqassistant.github.io/jqassistant/) — 把代码结构导入图数据库，做架构与依赖查询。
+- [JaCoCo](https://www.jacoco.org/jacoco/) — JVM 代码覆盖率工具，Maven/Gradle 集成成熟。
+- [PIT](https://pitest.org/) — 变异测试，评估测试是否真的能发现缺陷。
+- [Revapi](https://revapi.org/) — 二进制兼容性检查，库升级前先看有没有破坏 API。
 
-## 3D 与数字人
+## 应用框架
 
-从文本或图片生成 3D 资产，以及数字人视频两类工具；3D 侧含开源权重方案。
+一站式应用框架：Spring、Quarkus、Micronaut 与 Jakarta EE。
 
-- [Meshy](https://www.meshy.ai/) — 文本/图片生成 3D 模型，覆盖游戏资产与 3D 打印。
-- [Hyper3D Rodin](https://hyper3d.ai/) — 高质量 3D 资产生成，支持文本与图片输入。
-- [腾讯 Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) — 腾讯的开源 3D 生成模型，支持纹理与几何生成。
-- [TRELLIS](https://github.com/microsoft/TRELLIS.2) — 微软的开源 3D 生成模型，从图片重建带纹理的资产。
-- [Tripo](https://www.tripo3d.ai/) — 面向游戏与电商的 3D 资产生成，支持文本与图片输入。
-- [Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d) — Stability AI 的开源图生 3D 模型，强调生成速度。
-- [HeyGen](https://www.heygen.com/) — 数字人视频平台，支持形象克隆、口型同步与多语言配音。
-- [Synthesia](https://www.synthesia.io/) — 企业级数字人视频平台，主打培训与营销场景。
+- [Spring Boot](https://spring.io/projects/spring-boot) — 约定优于配置的 Spring 应用骨架，生态与文档最完整。
+- [Spring Framework](https://spring.io/projects/spring-framework) — IoC 容器与 AOP 基础，Spring 全家桶的核心。
+- [Spring Modulith](https://spring.io/projects/spring-modulith) — 在单体应用里划模块边界，支持模块事件与文档化。
+- [Quarkus](https://quarkus.io/) — 面向 GraalVM 与容器的云原生框架，启动快、内存低。
+- [Micronaut](https://micronaut.io/) — 编译期依赖注入，启动快，适合 Serverless 与微服务。
+- [Helidon](https://helidon.io/) — Oracle 的云原生框架，提供 SE 与 MP 两种编程模型。
+- [Vert.x](https://vertx.io/) — 基于事件循环的响应式工具包，适合高并发 I/O。
+- [WildFly](https://www.wildfly.org/) — 红帽维护的 Jakarta EE 应用服务器。
+- [Azul Payara Server](https://www.azul.com/products/payara-server/) — Jakarta EE 应用服务器，现由 Azul 维护，提供社区与商业版。
+- [Open Liberty](https://openliberty.io/) — IBM 开源的应用服务器，启动快、可按需裁剪。
+- [Apache TomEE](https://tomee.apache.org/) — 构建在 Tomcat 之上的 Jakarta EE 实现，轻量。
+- [Dropwizard](https://www.dropwizard.io/) — 把 Jetty、Jackson、Metrics 拼成开箱即用的服务框架。
 
-## 模型平台
+## Web 与 API
 
-托管 API、推理服务与云平台，按接入方式收录；此处只收平台与网关，模型本身见大模型分类。
+HTTP 层：Web 框架、API 契约、模板引擎、校验与 HTTP 客户端。
 
-- [OpenRouter](https://openrouter.ai/) — 统一路由多家模型，按量计费，适合快速比较多模型效果。
-- [Together AI](https://www.together.ai/) — 托管开源模型与微调服务，提供兼容 OpenAI 的接口。
-- [Fireworks AI](https://fireworks.ai/) — 面向生产环境的推理服务，强调低延迟与模型微调。
-- [Groq](https://groq.com/) — 自研 LPU 推理硬件，主打低延迟的文本与语音模型服务。
-- [Cerebras](https://www.cerebras.ai/) — 晶圆级芯片推理，适合超高速生成场景。
-- [Baseten](https://www.baseten.co/) — 模型部署与推理平台，支持自定义模型与自动扩缩容。
-- [Replicate](https://replicate.com/) — 以社区模型为特色的托管推理，覆盖图像、视频与音频。
-- [fal.ai](https://fal.ai/) — 面向生成式媒体的推理平台，图像与视频模型接入快。
-- [DeepInfra](https://deepinfra.com/) — 按 token 计费的开源模型推理服务，价格透明。
-- [硅基流动 SiliconFlow](https://siliconflow.cn/) — 国内模型 API 平台，聚合开源与国产模型。
-- [Amazon Bedrock](https://aws.amazon.com/bedrock/) — AWS 的托管模型服务，统一接入多家厂商模型。
-- [Google Vertex AI](https://cloud.google.com/vertex-ai) — Google Cloud 的模型与 Agent 平台，托管 Gemini 等模型。
-- [Azure AI Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) — 微软的模型与 Agent 平台，托管 OpenAI 及第三方模型。
-- [Vercel AI Gateway](https://vercel.com/ai-gateway) — 统一网关，按请求路由多家模型并集中计费。
-- [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) — 边缘运行时上的模型推理，适合轻量、低延迟场景。
-- [火山方舟](https://www.volcengine.com/product/ark) — 字节跳动的模型服务平台，托管豆包与 Seed 系列。
-- [阿里百炼](https://www.aliyun.com/product/bailian) — 阿里云的模型与应用平台，托管通义与第三方模型。
-- [ModelScope 魔搭](https://modelscope.cn/) — 国内模型社区与托管平台，按在线推理平台属性归入此处；模型仓库浏览见模型目录分类。
+- [Spring MVC](https://docs.spring.io/spring-framework/reference/web/webmvc.html) — Spring 的 Servlet 栈 Web 框架，注解式控制器。
+- [Spring WebFlux](https://docs.spring.io/spring-framework/reference/web/webflux.html) — Spring 的响应式 Web 栈，基于 Reactor 与 Netty。
+- [Javalin](https://javalin.io/) — 轻量的 Java/Kotlin Web 框架，路由与 WebSocket 简洁。
+- [Jooby](https://jooby.io/) — 模块化的 Java Web 框架，兼顾 Servlet 与 Netty。
+- [Ktor](https://ktor.io/) — JetBrains 的 Kotlin 异步 Web 框架，协程优先。
+- [SpringDoc](https://springdoc.org/) — 为 Spring Boot 自动生成 OpenAPI 文档与 Swagger UI。
+- [Swagger Core](https://github.com/swagger-api/swagger-core) — OpenAPI 规范的 Java 实现，提供注解与序列化。
+- [GraphQL Java](https://www.graphql-java.com/) — GraphQL 的 Java 服务端实现。
+- [DGS Framework](https://netflix.github.io/dgs/) — Netflix 的 GraphQL 服务框架，与 Spring Boot 集成。
+- [Thymeleaf](https://www.thymeleaf.org/) — 服务端模板引擎，Spring 官方推荐。
+- [FreeMarker](https://freemarker.apache.org/) — 成熟的模板引擎，常用于代码生成与页面渲染。
+- [Pebble](https://pebbletemplates.io/) — 受 Twig 启发的模板引擎，语法简洁。
+- [JTE](https://jte.gg/) — 编译期模板引擎，类型安全、运行时快。
+- [Hibernate Validator](https://hibernate.org/validator/) — Bean Validation 的参考实现，注解式参数校验。
+- [OkHttp](https://github.com/lysine-dev/okhttp) — 高效的 HTTP 客户端，支持连接池与拦截器。
+- [Retrofit](https://github.com/lysine-dev/retrofit) — 把 HTTP API 声明成接口的客户端。
+- [Apache HttpClient 5](https://hc.apache.org/) — Apache 的 HTTP 客户端，功能全、可定制。
 
-## 本地模型与推理
+## 命令行与终端
 
-在自己的机器或集群上运行开源模型，兼顾隐私、成本与可控性。
+命令行解析、终端交互与 Shell 框架，构建 CLI 应用。
 
-- [Ollama](https://ollama.com) — 一条命令在本地运行开源模型，并提供常用 REST 接口。
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) — C/C++ 推理引擎，支持 GGUF 量化与多平台部署。
-- [vLLM](https://github.com/vllm-project/vllm) — 高吞吐推理与服务引擎，核心是 PagedAttention。
-- [SGLang](https://github.com/sgl-project/sglang) — 面向高并发服务的推理框架，提供 RadixAttention 等优化。
-- [LM Studio](https://lmstudio.ai) — 桌面端本地模型运行器，带图形界面与本地 API。
-- [llamafile](https://github.com/Mozilla-Ocho/llamafile) — 把模型与运行时打包成单个可执行文件，双击即可本地运行。
-- [Jan](https://jan.ai/) — 开源的桌面端本地 AI 客户端，兼容 OpenAI 接口并支持离线运行。
-- [KoboldCpp](https://github.com/LostRuins/koboldcpp) — 基于 llama.cpp 的单文件推理前端，面向写作与互动场景。
-- [ExLlamaV3](https://github.com/turboderp-org/exllamav3) — 面向消费级 GPU 的快速推理引擎，前代 ExLlamaV2 生态成熟。
-- [MLX](https://github.com/ml-explore/mlx) — Apple 为自家芯片设计的数组框架，支持本地训练与推理。
+- [Picocli](https://picocli.info/) — 注解式命令行解析，支持补全与子命令。
+- [JLine](https://github.com/jline/jline3) — 终端交互库，提供补全、历史与行编辑。
+- [Spring Shell](https://spring.io/projects/spring-shell) — 基于 Spring 的交互式命令行应用框架。
+- [JCommander](https://jcommander.org/) — 注解驱动的命令行参数解析库。
+- [Clikt](https://ajalt.github.io/clikt/) — Kotlin 的命令行框架，多平台、DSL 友好。
 
-## 编程 Agent
+## 数据访问
 
-终端与编辑器里的自主编程代理；IDE 插件按 Agent 能力归入，完整编辑器见 AI 编辑器分类。
+应用侧持久层：ORM、SQL 映射、迁移、连接池与分片。
 
-- [Claude Code](https://claude.com/product/claude-code) — Anthropic 的终端编程代理，可读取仓库、执行命令并修改代码。
-- [OpenAI Codex CLI](https://github.com/openai/codex) — OpenAI 的开源终端编码代理，支持沙箱执行与审批。
-- [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek 的 Agent harness，支持 Skills、MCP、子 Agent 与插件。
-- [Aider](https://aider.chat) — 在终端里与 LLM 结对编程，自动生成并提交 Git 变更。
-- [OpenHands](https://github.com/All-Hands-AI/OpenHands) — 开源自主编程 Agent，可在沙箱中执行多步开发任务。
-- [Goose](https://github.com/block/goose) — Block 开源的本地 Agent，支持扩展与多模型接入。
-- [opencode](https://github.com/sst/opencode) — 开源的终端编程 Agent，提供 TUI 与多模型切换。
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli) — Google 的终端 Agent，可调用 Gemini 并执行本地操作。
-- [Qwen Code](https://github.com/QwenLM/qwen-code) — 阿里开源的终端编程 Agent，适配 Qwen 系列模型。
-- [Cline](https://cline.bot) — VS Code 内的自主编程 Agent，可规划并执行多步任务。
-- [Amp](https://ampcode.com/) — Sourcegraph 推出的编程 Agent，强调代码库级理解。
-- [Crush](https://github.com/charmbracelet/crush) — Charm 的终端编程 Agent，界面与交互体验见长。
+- [Hibernate ORM](https://hibernate.org/orm/) — JPA 的参考实现，最主流的 Java ORM。
+- [EclipseLink](https://eclipse.dev/eclipselink/) — JPA 参考实现之一，支持 MOXy 等扩展。
+- [Ebean](https://ebean.io/) — 更简洁的 ORM，查询 API 与性能表现不错。
+- [MyBatis](https://mybatis.org/mybatis-3/) — SQL 映射框架，SQL 可控、上手直接。
+- [MyBatis-Plus](https://baomidou.com/) — MyBatis 增强工具，内置通用 CRUD 与分页。
+- [jOOQ](https://www.jooq.org/) — 类型安全的 SQL DSL，把 SQL 当一等公民。
+- [JDBI](https://jdbi.org/) — 轻量的 SQL 访问库，SQL 与对象映射分离。
+- [Spring Data JPA](https://spring.io/projects/spring-data-jpa) — Repository 抽象，减少样板持久层代码。
+- [Spring Data Relational](https://spring.io/projects/spring-data-relational/) — Spring Data 的关系型模块，覆盖 JDBC 与 R2DBC 两种访问方式。
+- [Flyway](https://www.red-gate.com/products/flyway/) — 数据库迁移与版本管理，现由 Redgate 维护。
+- [Liquibase](https://www.liquibase.com/) — 数据库变更管理，支持 SQL/XML/YAML 变更集。
+- [HikariCP](https://github.com/brettwooldridge/HikariCP) — 高性能 JDBC 连接池，Spring Boot 默认选择。
+- [Druid](https://github.com/alibaba/druid) — 阿里开源的连接池，带监控与 SQL 防护。
+- [Apache ShardingSphere](https://shardingsphere.apache.org/) — 分库分表、读写分离与数据加密中间件。
+- [Narayana](https://www.narayana.io/) — 分布式事务管理器，支持 JTA 与 XA。
+- [Atomikos](https://www.atomikos.com/) — 轻量 JTA 事务管理器，嵌入式使用方便。
 
-## AI 编辑器
+## 存储与检索
 
-把 AI 内置到编辑器与 IDE 的产品，强调补全、对话与跨文件编辑。
+数据库、缓存、搜索与对象存储的 Java 驱动和客户端。
 
-- [Cursor](https://cursor.com) — AI 优先的代码编辑器，支持跨文件编辑与 Agent 模式。
-- [Windsurf](https://windsurf.com/) — 内置 Agent 的编辑器，强调上下文感知与多步任务。
-- [GitHub Copilot](https://github.com/features/copilot) — GitHub 的 AI 编程助手，覆盖补全、对话与代码审查。
-- [Continue](https://continue.dev) — 开源 IDE 编程助手，可接入自有模型或本地模型。
-- [Zed](https://zed.dev/) — 高性能协作编辑器，内置 AI 补全与 Agent 面板。
-- [Trae](https://www.trae.ai/) — 字节跳动的 AI IDE，提供中文场景与 Agent 模式。
-- [Kiro](https://kiro.dev/) — AWS 的 AI IDE，以规格驱动开发与任务拆解为特色。
-- [JetBrains AI](https://www.jetbrains.com/ai/) — JetBrains 系 IDE 内置的 AI 能力总览，含 AI Assistant 与 Junie 编程 Agent。
+- [PostgreSQL JDBC](https://jdbc.postgresql.org/) — PostgreSQL 官方 JDBC 驱动。
+- [MySQL Connector/J](https://dev.mysql.com/downloads/connector/j/) — MySQL 官方 JDBC 驱动。
+- [MariaDB Connector/J](https://mariadb.com/kb/en/about-mariadb-connector-j/) — MariaDB 官方 JDBC 驱动。
+- [H2 Database](https://h2database.com/) — 嵌入式关系数据库，测试与本地开发常用。
+- [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) — SQLite 的 JDBC 驱动。
+- [MongoDB Java Driver](https://www.mongodb.com/docs/drivers/java/) — MongoDB 官方 Java 驱动，支持同步与响应式。
+- [Cassandra Java Driver](https://github.com/apache/cassandra-java-driver) — Cassandra 的官方 Java 驱动。
+- [HBase Client](https://hbase.apache.org/) — HBase 的 Java 客户端 API。
+- [Lettuce](https://redis.io/docs/latest/develop/clients/lettuce/) — 线程安全的 Redis 客户端，支持响应式与集群。
+- [Jedis](https://github.com/redis/jedis) — 轻量的 Redis 客户端，API 直观。
+- [Redisson](https://redisson.org/) — Redis 之上的分布式对象与服务，含锁与集合。
+- [Elasticsearch Java Client](https://www.elastic.co/guide/en/elasticsearch/client/java-api-client/current/index.html) — Elasticsearch 官方 Java 客户端。
+- [OpenSearch Java Client](https://opensearch.org/docs/latest/clients/java/) — OpenSearch 官方 Java 客户端。
+- [SolrJ](https://solr.apache.org/) — Solr 的 Java 客户端，检索与索引管理。
+- [MinIO Java SDK](https://min.io/docs/minio/linux/developers/java/minio-java.html) — MinIO 对象存储的 Java SDK。
+- [Alibaba Cloud OSS SDK](https://github.com/aliyun/aliyun-oss-java-sdk) — 阿里云对象存储的 Java SDK。
+- [Milvus Java SDK](https://github.com/milvus-io/milvus-sdk-java) — Milvus 向量数据库的 Java SDK。
+- [Qdrant Java Client](https://github.com/qdrant/java-client) — Qdrant 向量数据库的 Java 客户端。
+- [Spring Data Redis](https://spring.io/projects/spring-data-redis) — Spring 对 Redis 的 Repository 与模板封装。
+- [Hazelcast](https://hazelcast.com/) — 分布式内存数据网格，提供 Map、Queue 等结构。
 
-## Agent 开发框架
+## 序列化
 
-构建、编排与部署 Agent 的库与运行时；检索/提示优化类边界工具的收录口径见各自描述。
+JSON、YAML、XML 与二进制协议的读写和映射库。
 
-- [LangGraph](https://github.com/langchain-ai/langgraph) — 以图结构编排有状态 Agent，支持持久化与人工介入。
-- [CrewAI](https://github.com/crewAIInc/crewAI) — 面向多 Agent 协作的框架，用角色与任务描述工作流。
-- [AutoGen](https://github.com/microsoft/autogen) — 微软的多 Agent 对话框架，用于构建可协作的智能体系统。
-- [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) — 微软的 Agent 开发框架，覆盖 .NET 与 Python，支持多 Agent 工作流。
-- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — 轻量多 Agent 框架，提供任务交接、护栏与追踪。
-- [Google ADK](https://github.com/google/adk-python) — Google 的 Agent 开发套件，支持工具、多 Agent 与部署。
-- [AWS Strands](https://github.com/strands-agents/sdk-python) — AWS 的模型驱动 Agent SDK，强调工具调用与多 Agent。
-- [PydanticAI](https://ai.pydantic.dev) — Pydantic 团队的类型安全 Agent 框架，强调结构化输出。
-- [smolagents](https://github.com/huggingface/smolagents) — Hugging Face 的轻量框架，以代码执行作为 Agent 动作。
-- [LlamaIndex](https://github.com/run-llama/llama_index) — 面向私有数据的 LLM 应用框架，按 Agent 能力（工具调用、记忆）收录；检索内核详见知识库分类。
-- [Mastra](https://mastra.ai/) — TypeScript 优先的 Agent 框架，内置工作流、记忆与评测。
-- [DSPy](https://dspy.ai/) — 用声明式程序优化提示与流程，按「可评测 Agent 管线」口径收录；提示词优化本身属学习方法。
+- [Jackson](https://github.com/FasterXML/jackson) — JSON 序列化的事实标准，数据格式模块生态丰富。
+- [Gson](https://github.com/google/gson) — Google 的 JSON 库，API 简单、依赖少。
+- [Moshi](https://github.com/square/moshi) — Square 的 JSON 库，对 Kotlin 支持好。
+- [JSON-B](https://github.com/eclipse-ee4j/jsonb-api) — Jakarta EE 的 JSON 绑定标准。
+- [SnakeYAML](https://bitbucket.org/snakeyaml/snakeyaml) — YAML 解析与生成，Spring Boot 配置解析依赖它。
+- [Typesafe Config](https://github.com/lightbend/config) — HOCON 配置格式的实现，Akka 与 Play 使用。
+- [Jackson YAML](https://github.com/FasterXML/jackson-dataformats-text) — Jackson 的 YAML 数据格式模块。
+- [JAXB](https://eclipse-ee4j.github.io/jaxb-ri/) — XML 与 Java 对象绑定的标准实现。
+- [Jackson XML](https://github.com/FasterXML/jackson-dataformat-xml) — Jackson 的 XML 数据格式模块。
+- [XStream](https://x-stream.github.io/) — XML 与对象互转，配置少、上手快。
+- [Protocol Buffers](https://protobuf.dev/) — Google 的二进制序列化格式与 IDL，gRPC 的基础。
+- [Apache Avro](https://avro.apache.org/) — 带 Schema 的二进制格式，大数据管道常用。
+- [Apache Thrift](https://thrift.apache.org/) — 跨语言 RPC 与序列化框架。
+- [MessagePack](https://msgpack.org/) — 紧凑的二进制格式，可作 JSON 的轻量替代。
+- [Kryo](https://github.com/EsotericSoftware/kryo) — 快速的 Java 序列化库，Spark 等场景使用。
 
-## Agent Skills
+## 文档与内容
 
-把可复用能力封装成 SKILL.md 的规范、注册表与合集；不逐个收录技能包。
+PDF、Office、邮件、图片与文本抽取等内容处理库。
 
-- [Agent Skills 规范](https://agentskills.io/specification) — SKILL.md 的字段、目录结构与加载规则，跨工具通用的能力封装格式。
-- [anthropics/skills](https://github.com/anthropics/skills) — Anthropic 官方技能示例与 skill-creator，可作为编写模板。
-- [Claude Code Skills 文档](https://code.claude.com/docs/en/skills) — Claude Code 中技能的位置、发现机制与调用方式。
-- [skills.sh](https://skills.sh/) — Vercel 维护的技能注册表与安装 CLI，可浏览和分发技能。
-- [awesome-claude-skills](https://github.com/Chat2AnyLLM/awesome-claude-skills) — 社区维护的技能索引，按来源仓库汇总可发现的 SKILL.md。
-- [obra/superpowers](https://github.com/obra/superpowers) — 面向工程流程的技能合集，覆盖规划、调试与协作。
-- [DSH Skills](https://github.com/deepseek-ai/deepseek-harness/blob/HEAD/docs/subsystems/skills.zh.md) — DSH 的技能子系统文档，说明技能发现、加载与调用方式。
+- [Apache PDFBox](https://pdfbox.apache.org/) — PDF 解析、生成与文本抽取的 Apache 库。
+- [iText](https://itextpdf.com/) — 商业 PDF 库，排版与表单能力强，提供 AGPL 版本。
+- [OpenPDF](https://github.com/LibrePDF/OpenPDF) — iText 的 LGPL/MPL 分叉，免费可商用。
+- [Apache POI](https://poi.apache.org/) — 读写 Excel、Word、PPT 的 Java 标准库。
+- [EasyExcel](https://easyexcel.opensource.alibaba.com/) — 阿里开源的 Excel 读写库，低内存、注解式；已进入维护模式，仅修复缺陷。
+- [docx4j](https://github.com/plutext/docx4j) — 操作 docx 与 OpenXML 的库，适合复杂文档生成。
+- [Jakarta Mail](https://github.com/eclipse-ee4j/mail) — 收发邮件的标准 API，原 JavaMail。
+- [Simple Java Mail](https://www.simplejavamail.org/) — 更友好的邮件发送封装，支持附件与模板。
+- [Spring Mail](https://docs.spring.io/spring-framework/reference/integration/email.html) — Spring 的邮件发送抽象，JavaMailSender 简单直接。
+- [Thumbnailator](https://github.com/coobird/thumbnailator) — 链式 API 生成缩略图与水印。
+- [ZXing](https://github.com/zxing/zxing) — 二维码与条形码的生成与识别。
+- [TwelveMonkeys ImageIO](https://github.com/haraldk/TwelveMonkeys) — 补充 ImageIO 的图片格式支持，如 TIFF 与 WebP。
+- [jsoup](https://jsoup.org/) — HTML 解析、清洗与抓取。
+- [Apache Tika](https://tika.apache.org/) — 从各种文档中抽取文本与元数据。
+- [ICU4J](https://unicode-org.github.io/icu/userguide/icu4j/) — 国际化与 Unicode 处理的完整实现。
+- [JasperReports](https://github.com/TIBCOSoftware/jasperreports) — 报表设计与导出，支持 PDF、Excel 与 HTML。
 
-## MCP 生态
+## 安全
 
-Model Context Protocol 的规范、注册表、目录与开发工具；不逐个收录 Server。
+认证授权、令牌、加密与供应链安全，不含网关与 WAF。
 
-- [MCP 官方文档](https://modelcontextprotocol.io/) — 协议规范、SDK 与接入指南的入口。
-- [MCP Registry](https://registry.modelcontextprotocol.io/) — 官方 Server 注册表，可按命名空间检索与发布。
-- [Smithery](https://smithery.ai/) — MCP Server 目录与托管服务，支持一键接入客户端。
-- [mcp.so](https://mcp.so/) — 社区维护的 MCP Server 索引，按场景与客户端筛选。
-- [Glama MCP](https://glama.ai/mcp/servers) — 可检索并对比 MCP Server 的目录，提供接入信息。
-- [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — 社区精选 Server 列表，按语言与用途分类。
-- [FastMCP](https://github.com/jlowin/fastmcp) — 用 Python 快速编写 MCP Server 的框架。
-- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) — 调试 MCP Server 的官方工具，可查看工具与消息。
-- [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) — 官方 TypeScript SDK，用于实现 Server 与 Client。
-- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) — 官方 Python SDK，与社区项目 FastMCP 2.x 同源，用于实现 Server 与 Client。
+- [Spring Security](https://spring.io/projects/spring-security) — Spring 生态的认证授权框架，扩展点完整。
+- [Apache Shiro](https://shiro.apache.org/) — 轻量的认证、授权与会话框架。
+- [Sa-Token](https://sa-token.com/) — 国产轻量权限框架，登录、权限与单点登录开箱即用。
+- [Keycloak](https://www.keycloak.org/) — 开源身份与访问管理，支持 OIDC 与 SAML。
+- [pac4j](https://www.pac4j.org/) — 多协议认证引擎，支持 OAuth、OIDC、SAML 与 CAS。
+- [Spring Authorization Server](https://docs.spring.io/spring-authorization-server/reference/) — Spring 的 OAuth2 与 OIDC 授权服务器实现。
+- [Nimbus JOSE+JWT](https://connect2id.com/products/nimbus-jose-jwt) — JOSE 与 JWT 的标准 Java 实现。
+- [JJWT](https://github.com/jwtk/jjwt) — 简单直接的 JWT 创建与校验库。
+- [java-jwt](https://github.com/auth0/java-jwt) — Auth0 的 JWT 库，API 简洁。
+- [Bouncy Castle](https://www.bouncycastle.org/) — 完整的密码学算法库，补齐 JDK 缺失的算法。
+- [Google Tink](https://github.com/tink-crypto/tink-java) — 易用且防误用的密码学库。
+- [Jasypt](https://github.com/jasypt/jasypt) — 配置加密与摘要工具，Spring Boot 集成常见。
+- [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) — 扫描依赖中的已知漏洞并生成报告。
+- [CycloneDX](https://cyclonedx.org/) — SBOM 标准，配套 Maven 与 Gradle 插件。
+- [Trivy](https://trivy.dev/) — 容器与依赖漏洞扫描，CI 里常用。
 
-## AI 搜索
+## 消息与事件
 
-面向 AI 的搜索与抓取 API，以及带引用的答案引擎；MCP 型检索与付费门槛见各自描述。
+Kafka、RabbitMQ、RocketMQ、Pulsar 与 MQTT 的 Java 接入。
 
-- [Perplexity](https://www.perplexity.ai/) — 带引用的 AI 搜索与答案引擎，提供消费级产品与 API。
-- [Exa](https://exa.ai/) — 面向 AI 的语义搜索 API，支持按内容与链接检索。
-- [Tavily](https://tavily.com/) — 为 Agent 设计的搜索 API，返回可直接使用的结果摘要。
-- [Brave Search API](https://brave.com/search/api/) — 独立索引的搜索 API，适合替代通用搜索引擎接口。
-- [Jina AI](https://jina.ai/) — 网页读取、搜索与向量化工具，常用于 RAG 数据准备。
-- [Firecrawl](https://www.firecrawl.dev/) — 抓取网页并转换为 Markdown 的 API，适合喂给 LLM。
-- [Kagi](https://kagi.com/) — 付费无广告搜索引擎，提供 API 与可定制结果。
-- [Context7](https://context7.com/) — 为编程助手提供最新文档与代码示例的检索服务，可经 MCP Server 接入。
+- [Apache Kafka](https://kafka.apache.org/) — 分布式事件流平台，高吞吐日志与消息场景首选。
+- [Spring for Apache Kafka](https://spring.io/projects/spring-kafka) — Spring 对 Kafka 的模板、监听器与事务封装。
+- [Kafka Streams](https://kafka.apache.org/documentation/streams/) — 构建在 Kafka 之上的流处理库。
+- [RabbitMQ](https://www.rabbitmq.com/) — 成熟的 AMQP 消息代理，路由灵活。
+- [Spring AMQP](https://spring.io/projects/spring-amqp) — Spring 的 RabbitMQ 与 AMQP 集成。
+- [Apache RocketMQ](https://rocketmq.apache.org/) — 阿里开源的分布式消息队列，支持事务与顺序消息。
+- [Apache Pulsar](https://pulsar.apache.org/) — 存算分离的多租户消息与流平台。
+- [Eclipse Paho](https://eclipse.dev/paho/) — MQTT 客户端实现，覆盖 Java 与嵌入式。
+- [HiveMQ MQTT Client](https://github.com/hivemq/hivemq-mqtt-client) — 高性能的 MQTT 5 客户端。
+- [Spring Cloud Stream](https://spring.io/projects/spring-cloud-stream) — 用统一模型对接多种消息中间件。
+- [NATS](https://nats.io/) — 轻量高性能的消息系统，云原生场景常见。
+- [Apache ActiveMQ Artemis](https://activemq.apache.org/components/artemis/) — ActiveMQ 的下一代代理，支持多种协议。
 
-## 知识库与 RAG
+## 服务治理
 
-搭建知识库与 RAG 的工具链，从文档解析到检索与编排。
+注册配置、RPC、网关、容错限流、分布式锁与事务。
 
-- [Dify](https://dify.ai/) — 开源的低代码 Agent 与 RAG 平台，支持可视化工作流。
-- [RAGFlow](https://ragflow.io/) — 开源的 RAG 引擎，擅长复杂文档解析与检索。
-- [FastGPT](https://fastgpt.io/) — 轻量的知识库与 Agent 平台，部署简单、接口兼容 OpenAI。
-- [Haystack](https://haystack.deepset.ai/) — deepset 的 RAG 编排框架，支持检索、生成与评测。
-- [GraphRAG](https://github.com/microsoft/graphrag) — 微软的图谱增强检索方案，适合全局性问题的知识组织。
-- [R2R](https://github.com/SciPhi-AI/R2R) — 开源的 RAG 引擎与 API，支持多模态文档与 Agent 检索。
-- [Qdrant](https://github.com/qdrant/qdrant) — 开源向量数据库，支持过滤、混合检索与分布式部署。
-- [Milvus](https://github.com/milvus-io/milvus) — 云原生分布式向量数据库，适合十亿级向量检索。
-- [pgvector](https://github.com/pgvector/pgvector) — Postgres 的向量检索扩展，复用现有数据库栈即可上手。
-- [Unstructured](https://unstructured.io/) — 文档解析与切分工具，把 PDF、HTML 等转成结构化数据。
+- [Nacos](https://nacos.io/) — 注册中心与配置中心二合一，国内微服务常用。
+- [Consul](https://developer.hashicorp.com/consul) — 服务发现、配置与健康检查的平台。
+- [Eureka](https://github.com/Netflix/eureka) — Netflix 的服务注册与发现组件。
+- [Apollo](https://www.apolloconfig.com/) — 携程开源的配置中心，灰度与权限完善。
+- [Apache ZooKeeper](https://zookeeper.apache.org/) — 分布式协调服务，用于选主与元数据存储。
+- [Apache Dubbo](https://dubbo.apache.org/) — 高性能 Java RPC 框架，服务治理能力完整。
+- [gRPC-Java](https://grpc.io/docs/languages/java/) — Google 的 RPC 框架，基于 HTTP/2 与 Protobuf。
+- [RSocket](https://rsocket.io/) — 双向流式通信协议，支持响应式背压。
+- [OpenFeign](https://github.com/OpenFeign/feign) — 声明式 HTTP 客户端，Spring Cloud 集成常见。
+- [Spring Cloud Gateway](https://spring.io/projects/spring-cloud-gateway) — Spring 生态的 API 网关，基于 WebFlux。
+- [Apache APISIX](https://apisix.apache.org/) — 云原生 API 网关，插件生态丰富。
+- [Kong](https://konghq.com/) — 成熟的 API 网关与服务网格入口。
+- [Apache ShenYu](https://shenyu.apache.org/) — 国产高性能微服务网关，支持多协议。
+- [Sentinel](https://sentinelguard.io/) — 流量控制、熔断降级与系统自适应保护。
+- [Resilience4j](https://github.com/resilience4j/resilience4j) — 函数式容错库，熔断、重试、限流与隔离。
+- [Failsafe](https://failsafe.dev/) — 轻量容错库，重试与熔断策略组合简单。
+- [Apache Curator](https://curator.apache.org/) — ZooKeeper 的客户端封装，提供分布式锁与选主。
+- [jetcd](https://github.com/etcd-io/jetcd) — etcd 的 Java 客户端。
+- [Apache Seata](https://seata.apache.org/) — 分布式事务框架，支持 AT、TCC 与 SAGA 模式。
+- [Spring Cloud](https://spring.io/projects/spring-cloud) — Spring 的微服务全家桶，配置、网关与负载均衡。
 
-## 办公与通用 Agent
+## 调度与流程
 
-日常工作 AI 产品与通用 Agent；设计工具仅在 AI 深度集成时收录，生成模型见图像生成分类。
+任务调度、工作流引擎、规则引擎与批处理。
 
-- [NotebookLM](https://notebooklm.google.com/) — 基于资料的 AI 笔记与研究助手，可生成摘要、问答与音频概览。
-- [Notion AI](https://www.notion.com/product/ai) — Notion 内置的 AI 写作、检索与数据库助手。
-- [Gamma](https://gamma.app/) — 用提示词生成演示文稿、文档与网页，支持模板与品牌样式。
-- [Canva](https://www.canva.com/) — 在线设计平台，内置文生图、抠图与版式生成等 AI 能力。
-- [Manus](https://manus.im/) — 通用 Agent 产品，可分解任务并调用工具完成多步工作。
-- [Orkas](https://orkas.ai/?lang=zh) — 开源、本地优先的桌面 AI 工作台，可协调多个智能体，把项目资料整理成调研简报、文档等交付物。
-- [Genspark](https://www.genspark.ai/) — 通用 Agent 与搜索产品，可生成报告、幻灯片与网页。
-- [Granola](https://www.granola.ai/) — 面向会议的 AI 笔记工具，结合本地音频与手写笔记生成纪要。
-- [Otter](https://otter.ai/) — 会议转写与纪要工具，支持实时字幕与行动项提取。
-- [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365/copilot) — Office 应用与 Teams 中的 AI 助手，覆盖文档、邮件与会议。
-- [Google Workspace Gemini](https://workspace.google.com/solutions/ai/) — Gmail、Docs、Meet 等 Workspace 应用中的 Gemini 助手。
+- [Quartz](https://www.quartz-scheduler.org/) — 经典的 Java 任务调度框架，支持 Cron 与持久化。
+- [XXL-JOB](https://www.xuxueli.com/xxl-job/) — 分布式任务调度平台，自带管理界面。
+- [PowerJob](https://github.com/PowerJob/PowerJob) — 分布式调度与计算平台，支持工作流与容器。
+- [ElasticJob](https://shardingsphere.apache.org/elasticjob/) — Apache 的分布式弹性调度，支持分片与失效转移。
+- [ShedLock](https://github.com/lukas-krecan/ShedLock) — 多实例部署下保证定时任务只执行一次。
+- [Flowable](https://www.flowable.com/open-source) — BPMN 工作流引擎，支持流程设计器与表单。
+- [Camunda](https://camunda.com/) — 企业级流程自动化平台，BPMN 与 DMN 支持完整。
+- [Temporal Java SDK](https://github.com/temporalio/sdk-java) — 持久化工作流引擎的 Java SDK，用代码编排长流程。
+- [Apache KIE Drools](https://kie.apache.org/drools/) — 规则引擎与复杂事件处理。
+- [Easy Rules](https://github.com/j-easy/easy-rules) — 轻量规则引擎，用注解定义规则。
+- [QLExpress](https://github.com/alibaba/QLExpress) — 阿里开源的表达式与规则引擎。
+- [AviatorScript](https://github.com/killme2008/aviatorscript) — 高性能表达式脚本引擎，适合动态规则。
+- [Spring Batch](https://spring.io/projects/spring-batch) — 批处理框架，提供分片、重试与事务管理。
+- [JobRunr](https://www.jobrunr.io/) — Java 后台任务队列，支持持久化与仪表盘。
 
-## 学习资源
+## 数据工程
 
-系统学习大模型与 Agent 的课程、论文、博客与通讯，偏长期价值而非工具。
+Spark、Flink 等计算引擎，CDC、OLAP 与数据湖格式。
 
-- [DeepLearning.AI](https://www.deeplearning.ai/) — 吴恩达团队的 AI 课程平台，覆盖 LLM、Agent 与工程实践。
-- [Hugging Face Learn](https://huggingface.co/learn) — Hugging Face 的免费课程与教程，覆盖 NLP、Agent 与模型部署。
-- [fast.ai](https://www.fast.ai/) — 面向实践者的免费深度学习课程，强调自顶向下学习。
-- [Karpathy Zero to Hero](https://karpathy.ai/zero-to-hero.html) — 从零实现语言模型的系列课程，适合理解 LLM 原理。
-- [arXiv cs.CL](https://arxiv.org/list/cs.CL/recent) — 计算语言学子分类的预印本列表，是追踪模型与 Agent 进展的最快来源。
-- [simonwillison.net](https://simonwillison.net/) — Simon Willison 的博客，LLM 应用与工具链的一手实践笔记，信噪比极高。
-- [Latent Space](https://www.latent.space/) — 面向 AI 工程师的播客与通讯，关注工程实践与产品落地。
+- [Apache Spark](https://spark.apache.org/) — 通用分布式计算引擎，批处理与 SQL 生态成熟。
+- [Apache Flink](https://flink.apache.org/) — 流批一体的计算引擎，低延迟状态计算。
+- [Apache Beam](https://beam.apache.org/) — 统一的批流编程模型，可运行在多种执行引擎上。
+- [Debezium](https://debezium.io/) — CDC 平台，把数据库变更实时流进 Kafka。
+- [Flink CDC](https://github.com/apache/flink-cdc) — Flink 的 CDC 连接器，全增量一体化读取。
+- [Apache SeaTunnel](https://seatunnel.apache.org/) — 数据集成平台，支持海量数据源与目标端。
+- [DataX](https://github.com/alibaba/DataX) — 阿里开源的数据同步工具，离线场景常用。
+- [ClickHouse](https://clickhouse.com/) — 列式 OLAP 数据库，分析查询快。
+- [Apache Doris](https://doris.apache.org/) — 实时分析数据库，兼容 MySQL 协议。
+- [Trino](https://trino.io/) — 分布式 SQL 查询引擎，联邦查询多数据源。
+- [Apache Druid](https://druid.apache.org/) — 实时分析数据库，适合时序与事件数据。
+- [Apache Iceberg](https://iceberg.apache.org/) — 开放表格式，解决数据湖的表管理问题。
+- [Apache Hudi](https://hudi.apache.org/) — 支持增量与近实时写入的数据湖格式。
+- [Delta Lake](https://delta.io/) — 带事务日志的湖仓存储格式。
 
-## 模型目录与榜单
+## 测试
 
-查询模型能力、价格与排名的评测基准与上游数据源，用来校准清单而非替代清单。
+单测、Mock、容器化集成、契约与端到端、测试数据。
 
-- [LMArena](https://lmarena.ai/) — 基于人类对战投票的模型排名，偏主观体验。
-- [Artificial Analysis](https://artificialanalysis.ai/) — 对比模型质量、速度与价格，适合选型。
-- [models.dev](https://models.dev/) — 开源的模型与提供商元数据库，含上下文、价格与能力标记。
-- [Hugging Face Models](https://huggingface.co/models) — 开源模型仓库，可查权重、许可与下载量。
-- [Ollama Library](https://ollama.com/library) — 可直接 ollama run 的模型清单，适合本地试跑。
-- [OpenCompass](https://github.com/open-compass/OpenCompass) — 上海 AI Lab 的开源评测体系，覆盖语言与多模态基准。
-- [HELM](https://crfm.stanford.edu/helm/) — 斯坦福 CRFM 的全景式模型评测，强调透明与可复现。
-- [SWE-bench](https://www.swebench.com/) — 真实仓库 Issue 的编程评测，衡量 Agent 修 bug 能力。
+- [JUnit](https://junit.org/) — Java 测试标准框架，扩展模型现代。
+- [TestNG](https://testng.org/) — 受 JUnit 启发的测试框架，适合集成测试。
+- [AssertJ](https://assertj.github.io/doc/) — 流式断言库，错误信息友好。
+- [Hamcrest](https://hamcrest.org/JavaHamcrest/) — 匹配器风格断言，可与 JUnit 集成。
+- [Truth](https://truth.dev/) — Google 的断言库，API 简洁。
+- [Mockito](https://site.mockito.org/) — 最常用的 Mock 框架。
+- [WireMock](https://wiremock.org/docs/) — HTTP 服务模拟，支持契约测试与故障注入。
+- [MockServer](https://www.mock-server.com/) — 模拟 HTTP/HTTPS 依赖，支持录制与回放。
+- [Testcontainers](https://testcontainers.com/) — 用真实容器跑集成测试，数据库与中间件开箱即用。
+- [LocalStack](https://localstack.cloud/) — 本地模拟 AWS 服务，方便云依赖测试。
+- [REST Assured](https://rest-assured.io/) — REST API 测试 DSL，断言与请求构造简洁。
+- [Pact](https://pact.io/) — 消费者驱动的契约测试。
+- [Selenium](https://www.selenium.dev/) — 浏览器自动化，Web 端到端测试标准。
+- [Playwright](https://playwright.dev/java/) — 现代浏览器自动化，提供 Java 绑定。
+- [Cucumber](https://cucumber.io/) — BDD 场景测试，业务语言可读。
+- [Karate](https://github.com/karatelabs/karate) — API 测试与 Mock 一体的 DSL。
+- [Instancio](https://www.instancio.org/) — 自动生成测试对象图，减少手工造数据。
+- [Datafaker](https://www.datafaker.net/) — 生成假数据，支持多语言与多种类型。
+- [jqwik](https://jqwik.net/) — 属性测试框架，用生成的数据找边界。
+
+## 可观测性
+
+日志、指标、链路追踪与健康检查，线上可观测三件套。
+
+- [SLF4J](https://www.slf4j.org/) — 日志门面，几乎所有 Java 应用的日志入口。
+- [Logback](https://logback.qos.ch/) — SLF4J 的原生实现，配置灵活。
+- [Apache Log4j 2](https://logging.apache.org/log4j/2.x/) — 高性能日志实现，支持异步日志。
+- [logstash-logback-encoder](https://github.com/logfellow/logstash-logback-encoder) — 输出结构化 JSON 日志，便于采集与检索。
+- [Micrometer](https://micrometer.io/) — 指标门面，兼容 Prometheus 等多种后端。
+- [Prometheus client_java](https://github.com/prometheus/client_java) — Prometheus 的 Java 埋点库。
+- [Dropwizard Metrics](https://metrics.dropwizard.io/) — 老牌指标库，提供计数器、直方图与健康检查。
+- [OpenTelemetry Java](https://opentelemetry.io/docs/languages/java/) — 厂商中立的遥测标准，统一追踪与指标。
+- [Micrometer Tracing](https://docs.micrometer.io/tracing/reference/) — Spring 生态的追踪门面。
+- [Apache SkyWalking](https://skywalking.apache.org/) — APM 与分布式追踪平台，Java 探针成熟。
+- [Zipkin](https://zipkin.io/) — 分布式追踪系统，轻量易部署。
+- [Jaeger](https://www.jaegertracing.io/) — CNCF 的分布式追踪平台。
+- [Spring Boot Actuator](https://docs.spring.io/spring-boot/reference/actuator/index.html) — 健康检查、指标与端点暴露。
+- [Spring Boot Admin](https://github.com/codecentric/spring-boot-admin) — 管理 Spring Boot 应用的可视化界面。
+- [Grafana](https://grafana.com/) — 可视化与告警面板，对接 Prometheus 与 Loki。
+- [Grafana Loki](https://grafana.com/oss/loki/) — 轻量日志聚合，与 Grafana 一体。
+
+## 性能与诊断
+
+JVM 调优、基准测试、压测与线上诊断工具。
+
+- [JMH](https://openjdk.org/projects/code-tools/jmh/) — JVM 微基准测试框架，帮助正确测量热点代码。
+- [Gatling](https://gatling.io/) — 基于 Scala DSL 的负载测试，报告详细。
+- [Apache JMeter](https://jmeter.apache.org/) — 老牌压测工具，支持图形化与分布式压测。
+- [async-profiler](https://github.com/async-profiler/async-profiler) — 低开销采样剖析器，支持 CPU、分配与锁分析。
+- [JDK Mission Control](https://www.oracle.com/java/technologies/jdk-mission-control.html) — JFR 的图形分析工具，定位延迟与内存问题。
+- [JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html) — 商业 Java 剖析器，CPU、内存与线程分析全面。
+- [YourKit](https://www.yourkit.com/java/profiler/) — 商业剖析器，低开销、上手快。
+- [VisualVM](https://visualvm.github.io/) — JDK 生态的监控与剖析工具，可查看堆、线程与采样结果。
+- [Eclipse MAT](https://eclipse.dev/mat/) — 堆转储分析，定位内存泄漏。
+- [Arthas](https://arthas.aliyun.com/) — 线上诊断工具，无需重启即可排查问题。
+- [JITWatch](https://github.com/chriswhocodes/jitwatch) — 分析 JIT 编译日志，理解热点代码的编译行为。
+- [JOL](https://github.com/openjdk/jol) — 对象布局分析，估算对象内存占用。
+
+## 交付与运维
+
+镜像、Kubernetes、CI/CD、IaC 与云厂商 SDK。
+
+- [Jib](https://github.com/GoogleContainerTools/jib) — 无需 Docker 构建 Java 镜像，分层缓存好。
+- [Cloud Native Buildpacks](https://buildpacks.io/) — 从源码构建 OCI 镜像，标准化运行环境。
+- [Docker](https://www.docker.com/) — 容器运行时与镜像构建，交付链路的起点。
+- [Fabric8 Kubernetes Client](https://github.com/fabric8io/kubernetes-client) — Kubernetes 的 Java 客户端与测试工具。
+- [Kubernetes Java Client](https://github.com/kubernetes-client/java) — Kubernetes 官方 Java 客户端。
+- [Helm](https://helm.sh/) — Kubernetes 包管理，把部署模板化。
+- [GitHub Actions](https://github.com/features/actions) — 托管 CI/CD，与代码仓库一体。
+- [Jenkins](https://www.jenkins.io/) — 可自托管的 CI 服务器，插件生态庞大。
+- [GitLab CI/CD](https://docs.gitlab.com/ci/) — 与 GitLab 一体的流水线。
+- [Argo CD](https://argoproj.github.io/cd/) — GitOps 持续交付，声明式同步集群状态。
+- [Tekton](https://tekton.dev/) — Kubernetes 原生的 CI/CD 流水线。
+- [Pulumi](https://www.pulumi.com/docs/iac/languages-sdks/java/) — 用 Java 编写基础设施代码。
+- [AWS SDK for Java](https://aws.amazon.com/sdk-for-java/) — AWS 官方 Java SDK。
+- [Azure SDK for Java](https://azure.github.io/azure-sdk-for-java/) — Azure 官方 Java SDK。
+- [Google Cloud Java](https://cloud.google.com/java) — Google Cloud 的 Java 客户端与文档。
+- [HashiCorp Vault](https://developer.hashicorp.com/vault) — 密钥与凭据管理，运行时注入敏感配置。
+
+## AI 与智能应用
+
+LLM 应用框架、模型推理、NLP 与向量检索的 Java 方案。
+
+- [LangChain4j](https://docs.langchain4j.dev/) — Java 的 LLM 应用框架，RAG 与工具调用齐全。
+- [Spring AI](https://docs.spring.io/spring-ai/reference/) — Spring 生态的 AI 抽象，覆盖模型、向量库与 MCP。
+- [Embabel](https://github.com/embabel/embabel-agent) — 面向 Java 的 Agent 框架，基于 Spring 生态。
+- [ONNX Runtime](https://onnxruntime.ai/) — 跨平台推理引擎，提供 Java API。
+- [Deep Java Library](https://djl.ai/) — Java 深度学习框架，可加载 PyTorch 与 TensorFlow 模型。
+- [Tribuo](https://tribuo.org/) — Oracle 的 Java 机器学习库。
+- [Eclipse Deeplearning4j](https://deeplearning4j.konduit.ai/) — JVM 上的深度学习框架。
+- [Apache OpenNLP](https://opennlp.apache.org/) — NLP 工具包，提供分词、词性与实体识别。
+- [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) — 经典 NLP 流水线，覆盖多语言分析。
+- [HanLP](https://hanlp.hankcs.com/) — 中文 NLP 工具包，分词与句法分析。
+- [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) — Model Context Protocol 的 Java SDK。
+- [Jlama](https://github.com/tjake/Jlama) — 纯 Java 的 LLM 推理引擎，支持主流开源模型与量化。
+- [Smile](https://github.com/haifengl/smile) — Java 与 Scala 的机器学习库，算法覆盖广、性能好。
+- [Weka](https://www.cs.waikato.ac.nz/ml/weka/) — 经典 Java 机器学习工具包，含 GUI 与大量算法。
+
+## 平台与领域
+
+桌面、游戏、IoT 与科学计算等平台方向。
+
+- [OpenJFX](https://openjfx.io/) — JavaFX 的官方站点，桌面 UI 与多媒体。
+- [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/) — Kotlin 跨平台 UI，可共享桌面与移动代码。
+- [LibGDX](https://libgdx.com/) — 跨平台 Java 游戏开发框架。
+- [jMonkeyEngine](https://jmonkeyengine.org/) — 纯 Java 的 3D 游戏引擎。
+- [LWJGL](https://www.lwjgl.org/) — OpenGL、Vulkan 等原生图形 API 的 Java 绑定。
+- [Pi4J](https://pi4j.com/) — 树莓派 GPIO 的 Java 封装。
+- [Eclipse Milo](https://eclipse.dev/milo/) — OPC UA 的 Java 实现，工业 IoT 常用。
+- [JTS](https://locationtech.github.io/jts/) — 几何计算库，GIS 场景的基础组件。
+- [GeoTools](https://geotools.org/) — 地理空间数据处理库。
+- [finmath](https://github.com/finmath/finmath-lib) — 金融数学库，提供定价与风险模型。
+- [Scene Builder](https://gluonhq.com/products/scene-builder/) — JavaFX 可视化布局工具，拖拽生成 FXML。
+
+## 学习与规范
+
+规范、教程、书籍与认证，按学习路径而非热度排列。
+
+- [Java 规范（JLS/JVMS）](https://docs.oracle.com/javase/specs/) — 语言与虚拟机规范的官方入口，语义争议的最终依据。
+- [JEP Index](https://openjdk.org/jeps/0) — JDK 特性提案列表，追踪语言与平台的演进。
+- [Dev.java](https://dev.java/) — Oracle 的官方 Java 学习站。
+- [Baeldung](https://www.baeldung.com/) — Spring 与 Java 实战教程，覆盖面广。
+- [Spring Guides](https://spring.io/guides) — Spring 官方入门与专题指南。
+- [Quarkus Guides](https://quarkus.io/guides/) — Quarkus 官方指南，覆盖扩展与部署。
+- [roadmap.sh Java](https://roadmap.sh/java) — Java 学习路线图，按阶段列出知识点。
+- [Effective Java](https://www.oreilly.com/library/view/effective-java-3rd/9780134686097/) — Joshua Bloch 的 Java 实践经典。
+- [Java Concurrency in Practice](https://jcip.net/) — 并发编程经典，理解 JMM 与线程安全。
+- [Awesome Java](https://github.com/akullpp/awesome-java) — 按类别整理的 Java 库清单，适合查漏。
+- [Spring Academy](https://spring.academy/) — Spring 官方课程与认证。
+- [Jakarta EE](https://jakarta.ee/) — Jakarta EE 规范与生态入口。
+- [Java Almanac](https://javaalmanac.io/) — 各版本 API 差异速查。
+- [Oracle 认证](https://education.oracle.com/) — Oracle 的 Java 认证与培训入口。
+
+## 社区与资讯
+
+社区、资讯、博客与会议，追踪生态动向的固定入口。
+
+- [InfoQ Java](https://www.infoq.com/java/) — Java 生态新闻与深度文章。
+- [Foojay](https://foojay.io/) — Java 社区内容聚合与教程。
+- [Inside Java](https://inside.java/) — OpenJDK 团队的官方博客与播客。
+- [Java Weekly](https://www.baeldung.com/java-weekly) — 每周 Java 生态摘要。
+- [Aleksey Shipilëv](https://shipilev.net/) — JVM 性能与并发的一手深度文章。
+- [Martin Fowler](https://martinfowler.com/) — 架构、重构与工程实践的经典博客。
+- [Vlad Mihalcea](https://vladmihalcea.com/) — JPA 与 Hibernate 性能实践。
+- [Devoxx](https://devoxx.com/) — 全球系列社区技术大会，演讲视频在官方频道公开。
+- [Spring I/O](https://springio.net/) — Spring 社区大会。
+- [QCon](https://qconferences.com/) — 架构与技术大会，覆盖大量 Java 实践。
+- [OpenJDK](https://openjdk.org/) — JDK 源码、项目主页与社区协作入口。
+- [Apache Software Foundation](https://www.apache.org/) — 大量 Java 项目所在的基金会。
+- [Eclipse Foundation](https://www.eclipse.org/) — Jakarta EE 与工具链的基金会。
+- [InfoQ 中文](https://www.infoq.cn/) — 中文技术资讯，Java 内容稳定。
+- [掘金](https://juejin.cn/) — 中文开发者社区，Java 实践文章多。
+- [美团技术团队](https://tech.meituan.com/) — 一线互联网公司的工程实践文章。
+- [开源中国](https://www.oschina.net/) — 中文开源资讯与项目库。
 
 ## 贡献
 
-发现遗漏或失效的工具，欢迎提交 PR。请按分类收录，每个工具附一句话说明它解决什么问题。提交前运行 `npm run format` 统一格式。
+发现遗漏或失效的项目，欢迎提交 PR。请按分类收录，每个项目附一句话说明它解决什么问题；提交前运行 `npm run format` 统一格式。
 
 编辑 `data/sections/` 下的 JSON 文件后运行 `npm run build` 重新生成 README，不要直接修改本文件。
 

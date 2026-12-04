@@ -1,0 +1,82 @@
+{
+  "id": "quality",
+  "title": "代码质量",
+  "description": "静态分析、格式化、架构约束与覆盖率，守住代码底线。",
+  "items": [
+    {
+      "name": "SpotBugs",
+      "url": "https://spotbugs.github.io/",
+      "description": "字节码级静态分析，查空指针、并发与资源泄漏。"
+    },
+    {
+      "name": "PMD",
+      "url": "https://pmd.github.io/",
+      "description": "源码级规则检查，覆盖坏味道与常见错误。"
+    },
+    {
+      "name": "Checkstyle",
+      "url": "https://checkstyle.org/",
+      "description": "编码规范检查，团队风格统一的基础设施。"
+    },
+    {
+      "name": "Error Prone",
+      "url": "https://errorprone.info/",
+      "description": "Google 的编译期检查器，把常见 Bug 挡在编译阶段。"
+    },
+    {
+      "name": "NullAway",
+      "url": "https://github.com/apache/nullaway",
+      "description": "基于 Error Prone 的空安全静态检查，运行开销低。"
+    },
+    {
+      "name": "SonarQube",
+      "url": "https://www.sonarsource.com/products/sonarqube/",
+      "description": "代码质量平台，聚合 Bug、漏洞与覆盖率。"
+    },
+    {
+      "name": "SonarLint",
+      "url": "https://www.sonarsource.com/products/sonarlint/",
+      "description": "IDE 内实时运行 Sonar 规则，写完就发现问题。"
+    },
+    {
+      "name": "Spotless",
+      "url": "https://github.com/diffplug/spotless",
+      "description": "统一格式化与许可证头，支持多种格式化器。"
+    },
+    {
+      "name": "google-java-format",
+      "url": "https://github.com/google/google-java-format",
+      "description": "Google 风格的格式化工具，可与 IDE 集成。"
+    },
+    {
+      "name": "palantir-java-format",
+      "url": "https://github.com/palantir/palantir-java-format",
+      "description": "基于 google-java-format 的 120 列格式变体。"
+    },
+    {
+      "name": "ArchUnit",
+      "url": "https://www.archunit.org/",
+      "description": "用测试守护架构约束，防止分层被悄悄破坏。"
+    },
+    {
+      "name": "jQAssistant",
+      "url": "https://jqassistant.github.io/jqassistant/",
+      "description": "把代码结构导入图数据库，做架构与依赖查询。"
+    },
+    {
+      "name": "JaCoCo",
+      "url": "https://www.jacoco.org/jacoco/",
+      "description": "JVM 代码覆盖率工具，Maven/Gradle 集成成熟。"
+    },
+    {
+      "name": "PIT",
+      "url": "https://pitest.org/",
+      "description": "变异测试，评估测试是否真的能发现缺陷。"
+    },
+    {
+      "name": "Revapi",
+      "url": "https://revapi.org/",
+      "description": "二进制兼容性检查，库升级前先看有没有破坏 API。"
+    }
+  ]
+}
