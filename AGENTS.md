@@ -30,6 +30,26 @@ npm run init         # 模板初始化（交互式；--yes 非交互）
 npm run check:links  # 外链巡检
 ```
 
+## 分支与合并
+
+`main` 受仓库规则集 `main-protection` 保护：不能直接 push、强推或删除，
+改动必须走 PR，且 `check` 通过后才能合并（0 人审批，可自行合并）。
+
+```bash
+git switch -c feat/your-change
+npm run check:all
+git add -A && git commit -m "…"
+git push -u origin feat/your-change
+gh pr create --fill
+gh pr checks --watch       # 等 check 通过
+gh pr merge --squash --delete-branch
+git switch main && git pull
+```
+
+- `check` 由 `.github/workflows/ci.yml` 产生；改工作流名或作业名时要同步规则集，
+  否则 PR 永远等不到这个检查。
+- 规则集没有 bypass actor，管理员也必须走 PR；紧急修复同样如此。
+
 ## 硬性规则
 
 - 永远不直接编辑带"自动生成"标注的文件，改源头再生成。
