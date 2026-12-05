@@ -79,6 +79,19 @@ sitemap/404/README。
 > 注意：项目站点的 `robots.txt` 只有 `<owner>.github.io/<repo>/robots.txt` 能被访问，
 > 爬虫只读域名根；想让它生效需要自定义域名或用户/组织站点。
 
+## 分支保护（建议）
+
+模板不带仓库级设置，建议建站后手动开一次，避免误推 `main`。用 Ruleset（Settings →
+Rules → New branch ruleset）最直观：
+
+- Target branches 选 `main`
+- 勾选 Require a pull request before merging；单人仓库把 Approvals 设 0，自己也能合并
+- 勾选 Require status checks to pass，选中 `check`（来自 `.github/workflows/ci.yml`）
+- 勾选 Block force pushes 与 Restrict deletions
+
+开启后 `git push origin main` 会被拒绝，改动只能通过 PR 合并；Pages 仍会在合并（即
+push 到 `main`）后自动发布。若改过 `ci.yml` 的作业名，记得同步修改必选检查名。
+
 ## 跟进上游改进
 
 模板的机制代码（`src/`、`scripts/`）会持续演进，衍生仓库可以手动同步：
