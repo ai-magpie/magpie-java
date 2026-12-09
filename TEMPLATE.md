@@ -106,7 +106,7 @@ git merge upstream/main   # 冲突大概率落在 config.json，属于预期
 
 ## 目录约定
 
-```
+```plain
 config.json                 身份 + 品牌 + 阈值 + 全部站点文案（唯一手改的配置）
 data/                       内容：分类顺序、分类条目、外链白名单
 examples/data/              init --reset-data 用的示例数据

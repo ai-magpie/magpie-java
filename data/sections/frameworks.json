@@ -34,9 +34,19 @@
       "description": "Oracle 的云原生框架，提供 SE 与 MP 两种编程模型。"
     },
     {
-      "name": "Vert.x",
+      "name": "Eclipse Vert.x",
       "url": "https://vertx.io/",
       "description": "基于事件循环的响应式工具包，适合高并发 I/O。"
+    },
+    {
+      "name": "Play Framework",
+      "url": "https://www.playframework.com/",
+      "description": "Java 与 Scala 的全栈 Web 框架，异步非阻塞、支持热重载。"
+    },
+    {
+      "name": "Solon",
+      "url": "https://solon.noear.org/",
+      "description": "国产轻量级应用框架，主打启动快与低内存，兼容 Java 8+。"
     },
     {
       "name": "WildFly",
@@ -57,6 +67,11 @@
       "name": "Apache TomEE",
       "url": "https://tomee.apache.org/",
       "description": "构建在 Tomcat 之上的 Jakarta EE 实现，轻量。"
+    },
+    {
+      "name": "Eclipse GlassFish",
+      "url": "https://glassfish.org/",
+      "description": "Jakarta EE 参考实现，适合规范验证与兼容性测试。"
     },
     {
       "name": "Dropwizard",

@@ -2,7 +2,7 @@
   "name": "magpie-java",
   "version": "0.1.0",
   "private": true,
-  "description": "从 JDK 选型、框架与数据访问，到分布式、测试、可观测与交付：按研发链路整理 Java 生态，每个项目一句话说清用途。",
+  "description": "一份值得关注的 Java 框架、库、工具与资源清单。",
   "type": "module",
   "license": "MIT",
   "author": "ai-magpie",

@@ -1,7 +1,7 @@
 {
   "id": "data-eng",
   "title": "数据工程",
-  "description": "Spark、Flink 等计算引擎，CDC、OLAP 与数据湖格式。",
+  "description": "批流计算、CDC、数据集成、OLAP 与湖仓格式。",
   "items": [
     {
       "name": "Apache Spark",
@@ -39,6 +39,11 @@
       "description": "阿里开源的数据同步工具，离线场景常用。"
     },
     {
+      "name": "Apache DolphinScheduler",
+      "url": "https://dolphinscheduler.apache.org/",
+      "description": "可视化工作流调度，编排 ETL 任务与依赖。"
+    },
+    {
       "name": "ClickHouse",
       "url": "https://clickhouse.com/",
       "description": "列式 OLAP 数据库，分析查询快。"
@@ -49,9 +54,9 @@
       "description": "实时分析数据库，兼容 MySQL 协议。"
     },
     {
-      "name": "Trino",
-      "url": "https://trino.io/",
-      "description": "分布式 SQL 查询引擎，联邦查询多数据源。"
+      "name": "StarRocks",
+      "url": "https://www.starrocks.io/",
+      "description": "高性能 OLAP 数据库，支持实时分析与湖上查询。"
     },
     {
       "name": "Apache Druid",
@@ -59,9 +64,14 @@
       "description": "实时分析数据库，适合时序与事件数据。"
     },
     {
+      "name": "Trino",
+      "url": "https://trino.io/",
+      "description": "分布式 SQL 查询引擎，联邦查询多数据源。"
+    },
+    {
       "name": "Apache Iceberg",
       "url": "https://iceberg.apache.org/",
-      "description": "开放表格式，解决数据湖的表管理问题。"
+      "description": "开放表格式，多引擎共享同一张表，支持快照与模式演进。"
     },
     {
       "name": "Apache Hudi",
@@ -72,6 +82,16 @@
       "name": "Delta Lake",
       "url": "https://delta.io/",
       "description": "带事务日志的湖仓存储格式。"
+    },
+    {
+      "name": "Apache Paimon",
+      "url": "https://paimon.apache.org/",
+      "description": "流式湖仓格式，Flink 原生支持，实时写入与批量读取兼顾。"
+    },
+    {
+      "name": "Apache Calcite",
+      "url": "https://calcite.apache.org/",
+      "description": "SQL 解析、校验与优化框架，许多查询引擎的底座。"
     }
   ]
 }

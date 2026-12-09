@@ -19,6 +19,11 @@
       "description": "编码规范检查，团队风格统一的基础设施。"
     },
     {
+      "name": "Alibaba Java Coding Guidelines",
+      "url": "https://github.com/alibaba/p3c",
+      "description": "阿里巴巴 Java 开发手册的配套插件与 PMD 规则，国内团队常用。"
+    },
+    {
       "name": "Error Prone",
       "url": "https://errorprone.info/",
       "description": "Google 的编译期检查器，把常见 Bug 挡在编译阶段。"
@@ -27,6 +32,11 @@
       "name": "NullAway",
       "url": "https://github.com/apache/nullaway",
       "description": "基于 Error Prone 的空安全静态检查，运行开销低。"
+    },
+    {
+      "name": "Checker Framework",
+      "url": "https://checkerframework.org/",
+      "description": "可插拔的类型检查框架，在编译期校验空安全、不可变等约束。"
     },
     {
       "name": "SonarQube",
@@ -69,7 +79,7 @@
       "description": "JVM 代码覆盖率工具，Maven/Gradle 集成成熟。"
     },
     {
-      "name": "PIT",
+      "name": "PIT Mutation Testing",
       "url": "https://pitest.org/",
       "description": "变异测试，评估测试是否真的能发现缺陷。"
     },

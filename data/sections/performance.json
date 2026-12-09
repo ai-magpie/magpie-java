@@ -24,11 +24,6 @@
       "description": "低开销采样剖析器，支持 CPU、分配与锁分析。"
     },
     {
-      "name": "JDK Mission Control",
-      "url": "https://www.oracle.com/java/technologies/jdk-mission-control.html",
-      "description": "JFR 的图形分析工具，定位延迟与内存问题。"
-    },
-    {
       "name": "JProfiler",
       "url": "https://www.ej-technologies.com/products/jprofiler/overview.html",
       "description": "商业 Java 剖析器，CPU、内存与线程分析全面。"
@@ -44,6 +39,11 @@
       "description": "JDK 生态的监控与剖析工具，可查看堆、线程与采样结果。"
     },
     {
+      "name": "JDK Mission Control",
+      "url": "https://www.oracle.com/java/technologies/jdk-mission-control.html",
+      "description": "JFR 的图形分析工具，定位延迟与内存问题。"
+    },
+    {
       "name": "Eclipse MAT",
       "url": "https://eclipse.dev/mat/",
       "description": "堆转储分析，定位内存泄漏。"
@@ -52,6 +52,16 @@
       "name": "Arthas",
       "url": "https://arthas.aliyun.com/",
       "description": "线上诊断工具，无需重启即可排查问题。"
+    },
+    {
+      "name": "Eclipse Jifa",
+      "url": "https://eclipse.dev/jifa/",
+      "description": "在线分析堆转储、GC 日志、线程转储与 JFR 文件。"
+    },
+    {
+      "name": "GCViewer",
+      "url": "https://github.com/chewiebug/GCViewer",
+      "description": "GC 日志可视化分析，支持各代收集器。"
     },
     {
       "name": "JITWatch",

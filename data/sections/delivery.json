@@ -1,7 +1,7 @@
 {
   "id": "delivery",
   "title": "交付与运维",
-  "description": "镜像、Kubernetes、CI/CD、IaC 与云厂商 SDK。",
+  "description": "镜像构建、Kubernetes 部署、CI/CD、GitOps、IaC 与云厂商 SDK。",
   "items": [
     {
       "name": "Jib",
@@ -19,19 +19,49 @@
       "description": "容器运行时与镜像构建，交付链路的起点。"
     },
     {
-      "name": "Fabric8 Kubernetes Client",
-      "url": "https://github.com/fabric8io/kubernetes-client",
-      "description": "Kubernetes 的 Java 客户端与测试工具。"
-    },
-    {
       "name": "Kubernetes Java Client",
       "url": "https://github.com/kubernetes-client/java",
       "description": "Kubernetes 官方 Java 客户端。"
     },
     {
+      "name": "Fabric8 Kubernetes Client",
+      "url": "https://github.com/fabric8io/kubernetes-client",
+      "description": "Kubernetes 的 Java 客户端与测试工具。"
+    },
+    {
+      "name": "Spring Cloud Kubernetes",
+      "url": "https://spring.io/projects/spring-cloud-kubernetes",
+      "description": "让 Spring 应用直接使用 ConfigMap 与 Service 做配置和发现。"
+    },
+    {
       "name": "Helm",
       "url": "https://helm.sh/",
       "description": "Kubernetes 包管理，把部署模板化。"
+    },
+    {
+      "name": "Kustomize",
+      "url": "https://kustomize.io/",
+      "description": "基于 overlay 复用基础清单，kubectl 已内置。"
+    },
+    {
+      "name": "Argo CD",
+      "url": "https://argoproj.github.io/cd/",
+      "description": "GitOps 持续交付，声明式同步集群状态。"
+    },
+    {
+      "name": "Flux CD",
+      "url": "https://fluxcd.io/",
+      "description": "GitOps 工具包，从 Git 仓库同步集群状态与发布。"
+    },
+    {
+      "name": "Argo Rollouts",
+      "url": "https://argoproj.github.io/rollouts/",
+      "description": "渐进式发布控制器，支持金丝雀与蓝绿发布。"
+    },
+    {
+      "name": "Tekton",
+      "url": "https://tekton.dev/",
+      "description": "Kubernetes 原生的 CI/CD 流水线。"
     },
     {
       "name": "GitHub Actions",
@@ -47,16 +77,6 @@
       "name": "GitLab CI/CD",
       "url": "https://docs.gitlab.com/ci/",
       "description": "与 GitLab 一体的流水线。"
-    },
-    {
-      "name": "Argo CD",
-      "url": "https://argoproj.github.io/cd/",
-      "description": "GitOps 持续交付，声明式同步集群状态。"
-    },
-    {
-      "name": "Tekton",
-      "url": "https://tekton.dev/",
-      "description": "Kubernetes 原生的 CI/CD 流水线。"
     },
     {
       "name": "Pulumi",

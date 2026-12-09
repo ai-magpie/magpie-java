@@ -29,6 +29,16 @@
       "description": "JetBrains 的 Kotlin 异步 Web 框架，协程优先。"
     },
     {
+      "name": "Eclipse Jersey",
+      "url": "https://eclipse-ee4j.github.io/jersey/",
+      "description": "JAX-RS 参考实现，注解式 REST 服务与客户端。"
+    },
+    {
+      "name": "RESTEasy",
+      "url": "https://resteasy.dev/",
+      "description": "JAX-RS 实现，WildFly 等 Jakarta EE 运行时常用。"
+    },
+    {
       "name": "SpringDoc",
       "url": "https://springdoc.org/",
       "description": "为 Spring Boot 自动生成 OpenAPI 文档与 Swagger UI。"
@@ -47,6 +57,11 @@
       "name": "DGS Framework",
       "url": "https://netflix.github.io/dgs/",
       "description": "Netflix 的 GraphQL 服务框架，与 Spring Boot 集成。"
+    },
+    {
+      "name": "Spring GraphQL",
+      "url": "https://spring.io/projects/spring-graphql",
+      "description": "Spring 的 GraphQL 集成，基于 GraphQL Java，支持注解式数据获取。"
     },
     {
       "name": "Thymeleaf",

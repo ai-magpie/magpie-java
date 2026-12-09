@@ -24,6 +24,16 @@
       "description": "Scala 生态起家的构建工具，配置即代码、构建速度快。"
     },
     {
+      "name": "sbt",
+      "url": "https://www.scala-sbt.org/",
+      "description": "Scala 生态的主流构建工具，支持增量编译与多项目构建。"
+    },
+    {
+      "name": "Apache Ant",
+      "url": "https://ant.apache.org/",
+      "description": "基于 XML 的老牌构建工具，遗留企业项目仍在维护。"
+    },
+    {
       "name": "Maven Central",
       "url": "https://central.sonatype.com/",
       "description": "Java 依赖的中央仓库，发布与检索都从这里开始。"
@@ -37,6 +47,11 @@
       "name": "Dependabot",
       "url": "https://github.com/dependabot",
       "description": "GitHub 原生依赖更新，支持 Maven 与 Gradle。"
+    },
+    {
+      "name": "OpenRewrite",
+      "url": "https://docs.openrewrite.org/",
+      "description": "基于配方的自动化重构，批量升级依赖与框架版本。"
     },
     {
       "name": "JReleaser",
@@ -59,6 +74,11 @@
       "description": "Micronaut 项目的官方脚手架。"
     },
     {
+      "name": "code.quarkus.io",
+      "url": "https://code.quarkus.io/",
+      "description": "Quarkus 官方项目生成器，勾选扩展即可生成可运行工程。"
+    },
+    {
       "name": "MapStruct",
       "url": "https://mapstruct.org/",
       "description": "编译期生成 Bean 映射代码，无反射、类型安全。"
@@ -74,9 +94,9 @@
       "description": "编译期生成不可变值对象与 Builder。"
     },
     {
-      "name": "JavaPoet",
-      "url": "https://github.com/square/javapoet",
-      "description": "生成 Java 源码的 Java API，注解处理器常用。"
+      "name": "AutoValue",
+      "url": "https://github.com/google/auto/tree/main/value",
+      "description": "编译期生成不可变值对象，Google 出品的注解处理器。"
     },
     {
       "name": "OpenAPI Generator",

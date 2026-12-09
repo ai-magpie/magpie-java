@@ -19,9 +19,19 @@
       "description": "Square 的 JSON 库，对 Kotlin 支持好。"
     },
     {
+      "name": "Fastjson2",
+      "url": "https://github.com/alibaba/fastjson2",
+      "description": "阿里开源的高性能 JSON 库，Fastjson 的继任者。"
+    },
+    {
       "name": "JSON-B",
       "url": "https://github.com/eclipse-ee4j/jsonb-api",
       "description": "Jakarta EE 的 JSON 绑定标准。"
+    },
+    {
+      "name": "Eclipse Yasson",
+      "url": "https://eclipse-ee4j.github.io/yasson/",
+      "description": "JSON-B 的参考实现，适配 Jakarta EE 运行时。"
     },
     {
       "name": "SnakeYAML",
@@ -74,9 +84,19 @@
       "description": "紧凑的二进制格式，可作 JSON 的轻量替代。"
     },
     {
+      "name": "FlatBuffers",
+      "url": "https://flatbuffers.dev/",
+      "description": "零拷贝二进制格式，适合游戏与高性能数据传输。"
+    },
+    {
       "name": "Kryo",
       "url": "https://github.com/EsotericSoftware/kryo",
       "description": "快速的 Java 序列化库，Spark 等场景使用。"
+    },
+    {
+      "name": "Apache Fory",
+      "url": "https://fory.apache.org/",
+      "description": "多语言序列化框架，性能高，支持对象图与跨语言交换。"
     }
   ]
 }

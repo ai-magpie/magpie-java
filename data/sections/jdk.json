@@ -24,6 +24,26 @@
       "description": "AWS 提供的免费 OpenJDK 发行版，承诺长期免费更新。"
     },
     {
+      "name": "Microsoft Build of OpenJDK",
+      "url": "https://learn.microsoft.com/java/openjdk/",
+      "description": "微软维护的 OpenJDK 构建，Azure 与 Windows 平台支持完善。"
+    },
+    {
+      "name": "IBM Semeru Runtime",
+      "url": "https://developer.ibm.com/languages/java/semeru-runtimes/",
+      "description": "基于 Eclipse OpenJ9 的 OpenJDK 发行版，内存占用与启动开销更低。"
+    },
+    {
+      "name": "Oracle JDK",
+      "url": "https://www.oracle.com/java/technologies/downloads/",
+      "description": "官方参考实现，含商业支持选项；生产使用需留意许可证与更新政策。"
+    },
+    {
+      "name": "Alibaba Dragonwell",
+      "url": "https://dragonwell-jdk.io/",
+      "description": "阿里巴巴维护的 OpenJDK 发行版，面向大规模服务端与云场景。"
+    },
+    {
       "name": "GraalVM",
       "url": "https://www.graalvm.org/",
       "description": "支持 Native Image 提前编译的 JDK 发行版，可显著缩短启动时间。"
@@ -42,6 +62,11 @@
       "name": "jenv",
       "url": "https://www.jenv.be/",
       "description": "按目录切换 JDK 版本，适合同机维护多个项目。"
+    },
+    {
+      "name": "mise",
+      "url": "https://mise.jdx.dev/",
+      "description": "跨语言运行时版本管理器，支持按目录切换 JDK 等工具链。"
     },
     {
       "name": "Kotlin",
@@ -77,6 +102,21 @@
       "name": "Javassist",
       "url": "https://www.javassist.org/",
       "description": "以源码级 API 操作字节码，适合快速实现动态代理。"
+    },
+    {
+      "name": "ClassGraph",
+      "url": "https://github.com/classgraph/classgraph",
+      "description": "高性能类路径与模块扫描库，运行时发现类与注解。"
+    },
+    {
+      "name": "Jandex",
+      "url": "https://github.com/smallrye/jandex",
+      "description": "类与注解索引库，Quarkus、WildFly 等框架借此加速启动扫描。"
+    },
+    {
+      "name": "CFR",
+      "url": "https://www.benf.org/other/cfr/",
+      "description": "Java 反编译器，输出可读性高，适合排查依赖与学习字节码。"
     },
     {
       "name": "Java 版本支持矩阵",

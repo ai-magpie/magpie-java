@@ -14,6 +14,21 @@
       "description": "JDK 特性提案列表，追踪语言与平台的演进。"
     },
     {
+      "name": "Java SE 文档",
+      "url": "https://docs.oracle.com/en/java/javase/",
+      "description": "官方 API 文档与各版本文档索引，查类与方法的权威来源。"
+    },
+    {
+      "name": "Java Almanac",
+      "url": "https://javaalmanac.io/",
+      "description": "各版本 API 差异速查。"
+    },
+    {
+      "name": "Jakarta EE",
+      "url": "https://jakarta.ee/",
+      "description": "Jakarta EE 规范与生态入口。"
+    },
+    {
       "name": "Dev.java",
       "url": "https://dev.java/",
       "description": "Oracle 的官方 Java 学习站。"
@@ -39,6 +54,16 @@
       "description": "Java 学习路线图，按阶段列出知识点。"
     },
     {
+      "name": "JavaGuide",
+      "url": "https://javaguide.cn/",
+      "description": "中文 Java 学习与面试指南，覆盖基础到框架。"
+    },
+    {
+      "name": "Java 全栈知识体系",
+      "url": "https://pdai.tech/",
+      "description": "成体系的 Java 知识库，原理与源码笔记完整。"
+    },
+    {
       "name": "Effective Java",
       "url": "https://www.oreilly.com/library/view/effective-java-3rd/9780134686097/",
       "description": "Joshua Bloch 的 Java 实践经典。"
@@ -49,6 +74,11 @@
       "description": "并发编程经典，理解 JMM 与线程安全。"
     },
     {
+      "name": "Modern Java in Action",
+      "url": "https://www.manning.com/books/modern-java-in-action",
+      "description": "Lambda、Stream 与集合的现代 Java 实践读本。"
+    },
+    {
       "name": "Awesome Java",
       "url": "https://github.com/akullpp/awesome-java",
       "description": "按类别整理的 Java 库清单，适合查漏。"
@@ -57,16 +87,6 @@
       "name": "Spring Academy",
       "url": "https://spring.academy/",
       "description": "Spring 官方课程与认证。"
-    },
-    {
-      "name": "Jakarta EE",
-      "url": "https://jakarta.ee/",
-      "description": "Jakarta EE 规范与生态入口。"
-    },
-    {
-      "name": "Java Almanac",
-      "url": "https://javaalmanac.io/",
-      "description": "各版本 API 差异速查。"
     },
     {
       "name": "Oracle 认证",

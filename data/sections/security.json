@@ -1,7 +1,7 @@
 {
   "id": "security",
   "title": "安全",
-  "description": "认证授权、令牌、加密与供应链安全，不含网关与 WAF。",
+  "description": "认证授权、令牌、加密、应用安全测试与供应链安全，不含网关与 WAF。",
   "items": [
     {
       "name": "Spring Security",
@@ -22,6 +22,11 @@
       "name": "Keycloak",
       "url": "https://www.keycloak.org/",
       "description": "开源身份与访问管理，支持 OIDC 与 SAML。"
+    },
+    {
+      "name": "Apereo CAS",
+      "url": "https://www.apereo.org/projects/cas",
+      "description": "企业级单点登录服务器，支持 CAS、OAuth、OIDC 与 SAML。"
     },
     {
       "name": "pac4j",
@@ -59,9 +64,14 @@
       "description": "易用且防误用的密码学库。"
     },
     {
-      "name": "Jasypt",
-      "url": "https://github.com/jasypt/jasypt",
-      "description": "配置加密与摘要工具，Spring Boot 集成常见。"
+      "name": "Semgrep",
+      "url": "https://semgrep.dev/",
+      "description": "多语言静态分析平台，规则可定制，覆盖 SAST、SCA 与密钥检测。"
+    },
+    {
+      "name": "OWASP ZAP",
+      "url": "https://www.zaproxy.org/",
+      "description": "Web 应用动态安全扫描，适合 CI 基线检查与渗透测试。"
     },
     {
       "name": "OWASP Dependency-Check",
@@ -77,6 +87,16 @@
       "name": "Trivy",
       "url": "https://trivy.dev/",
       "description": "容器与依赖漏洞扫描，CI 里常用。"
+    },
+    {
+      "name": "Sigstore Cosign",
+      "url": "https://github.com/sigstore/cosign",
+      "description": "容器镜像与制品的签名和验证，供应链安全的基础设施。"
+    },
+    {
+      "name": "Gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "扫描 Git 仓库中的密钥与凭据泄露。"
     }
   ]
 }

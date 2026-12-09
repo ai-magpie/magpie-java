@@ -1,7 +1,7 @@
 {
   "id": "ai",
   "title": "AI 与智能应用",
-  "description": "LLM 应用框架、模型推理、NLP 与向量检索的 Java 方案。",
+  "description": "LLM 应用与 Agent、模型推理、机器学习与 NLP 的 Java 方案。",
   "items": [
     {
       "name": "LangChain4j",
@@ -10,13 +10,38 @@
     },
     {
       "name": "Spring AI",
-      "url": "https://docs.spring.io/spring-ai/reference/",
+      "url": "https://spring.io/projects/spring-ai",
       "description": "Spring 生态的 AI 抽象，覆盖模型、向量库与 MCP。"
+    },
+    {
+      "name": "Spring AI Alibaba",
+      "url": "https://github.com/alibaba/spring-ai-alibaba",
+      "description": "基于 Spring AI 的智能体框架，接入 DashScope 与 Nacos 等阿里服务。"
     },
     {
       "name": "Embabel",
       "url": "https://github.com/embabel/embabel-agent",
       "description": "面向 Java 的 Agent 框架，基于 Spring 生态。"
+    },
+    {
+      "name": "AgentScope Java",
+      "url": "https://github.com/agentscope-ai/agentscope-java",
+      "description": "多智能体编排框架的 Java 版本，面向长时运行的分布式 Agent。"
+    },
+    {
+      "name": "MCP Java SDK",
+      "url": "https://github.com/modelcontextprotocol/java-sdk",
+      "description": "Model Context Protocol 的官方 Java SDK。"
+    },
+    {
+      "name": "openai-java",
+      "url": "https://github.com/openai/openai-java",
+      "description": "OpenAI 官方 Java SDK，覆盖 Chat、Responses 与嵌入等接口。"
+    },
+    {
+      "name": "Ollama4j",
+      "url": "https://github.com/ollama4j/ollama4j",
+      "description": "Ollama 的 Java 客户端，调用本地模型做对话与嵌入。"
     },
     {
       "name": "ONNX Runtime",
@@ -29,14 +54,29 @@
       "description": "Java 深度学习框架，可加载 PyTorch 与 TensorFlow 模型。"
     },
     {
-      "name": "Tribuo",
-      "url": "https://tribuo.org/",
-      "description": "Oracle 的 Java 机器学习库。"
+      "name": "Jlama",
+      "url": "https://github.com/tjake/Jlama",
+      "description": "纯 Java 的 LLM 推理引擎，支持主流开源模型与量化。"
     },
     {
       "name": "Eclipse Deeplearning4j",
       "url": "https://deeplearning4j.konduit.ai/",
       "description": "JVM 上的深度学习框架。"
+    },
+    {
+      "name": "Smile",
+      "url": "https://github.com/haifengl/smile",
+      "description": "Java 与 Scala 的机器学习库，算法覆盖广、性能好。"
+    },
+    {
+      "name": "Weka",
+      "url": "https://www.cs.waikato.ac.nz/ml/weka/",
+      "description": "经典 Java 机器学习工具包，含 GUI 与大量算法。"
+    },
+    {
+      "name": "Tribuo",
+      "url": "https://tribuo.org/",
+      "description": "Oracle 的 Java 机器学习库。"
     },
     {
       "name": "Apache OpenNLP",
@@ -54,24 +94,9 @@
       "description": "中文 NLP 工具包，分词与句法分析。"
     },
     {
-      "name": "MCP Java SDK",
-      "url": "https://github.com/modelcontextprotocol/java-sdk",
-      "description": "Model Context Protocol 的 Java SDK。"
-    },
-    {
-      "name": "Jlama",
-      "url": "https://github.com/tjake/Jlama",
-      "description": "纯 Java 的 LLM 推理引擎，支持主流开源模型与量化。"
-    },
-    {
-      "name": "Smile",
-      "url": "https://github.com/haifengl/smile",
-      "description": "Java 与 Scala 的机器学习库，算法覆盖广、性能好。"
-    },
-    {
-      "name": "Weka",
-      "url": "https://www.cs.waikato.ac.nz/ml/weka/",
-      "description": "经典 Java 机器学习工具包，含 GUI 与大量算法。"
+      "name": "JTokkit",
+      "url": "https://github.com/knuddelsgmbh/jtokkit",
+      "description": "OpenAI 的 BPE 分词器 Java 实现，用于 token 计数与截断。"
     }
   ]
 }

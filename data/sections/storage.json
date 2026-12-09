@@ -19,6 +19,21 @@
       "description": "MariaDB 官方 JDBC 驱动。"
     },
     {
+      "name": "Oracle JDBC",
+      "url": "https://www.oracle.com/database/technologies/appdev/jdbc.html",
+      "description": "Oracle 数据库的官方 JDBC 驱动，企业环境常用。"
+    },
+    {
+      "name": "Microsoft JDBC Driver for SQL Server",
+      "url": "https://learn.microsoft.com/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server",
+      "description": "SQL Server 与 Azure SQL 的官方 JDBC 驱动。"
+    },
+    {
+      "name": "IBM Db2 JDBC",
+      "url": "https://www.ibm.com/products/db2/jdbc-driver",
+      "description": "IBM Db2 的官方 JDBC 驱动，企业环境常用。"
+    },
+    {
       "name": "H2 Database",
       "url": "https://h2database.com/",
       "description": "嵌入式关系数据库，测试与本地开发常用。"
@@ -42,6 +57,11 @@
       "name": "HBase Client",
       "url": "https://hbase.apache.org/",
       "description": "HBase 的 Java 客户端 API。"
+    },
+    {
+      "name": "Neo4j Java Driver",
+      "url": "https://github.com/neo4j/neo4j-java-driver",
+      "description": "Neo4j 官方 Java 驱动，支持 Bolt 协议与响应式 API。"
     },
     {
       "name": "Lettuce",

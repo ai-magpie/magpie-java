@@ -10,8 +10,18 @@
     },
     {
       "name": "JLine",
-      "url": "https://github.com/jline/jline3",
+      "url": "https://jline.org/",
       "description": "终端交互库，提供补全、历史与行编辑。"
+    },
+    {
+      "name": "Jansi",
+      "url": "https://fusesource.github.io/jansi/",
+      "description": "在 Windows 等终端处理 ANSI 转义序列，输出颜色与光标控制。"
+    },
+    {
+      "name": "Lanterna",
+      "url": "https://github.com/mabe02/lanterna",
+      "description": "终端 UI 库，提供窗口、控件与文本界面。"
     },
     {
       "name": "Spring Shell",
@@ -22,6 +32,11 @@
       "name": "JCommander",
       "url": "https://jcommander.org/",
       "description": "注解驱动的命令行参数解析库。"
+    },
+    {
+      "name": "Apache Commons CLI",
+      "url": "https://commons.apache.org/proper/commons-cli/",
+      "description": "Apache 的经典参数解析器，支持选项、参数组与帮助生成。"
     },
     {
       "name": "Clikt",

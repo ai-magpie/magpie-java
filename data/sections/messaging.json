@@ -1,7 +1,7 @@
 {
   "id": "messaging",
   "title": "消息与事件",
-  "description": "Kafka、RabbitMQ、RocketMQ、Pulsar 与 MQTT 的 Java 接入。",
+  "description": "Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端。",
   "items": [
     {
       "name": "Apache Kafka",
@@ -9,14 +9,19 @@
       "description": "分布式事件流平台，高吞吐日志与消息场景首选。"
     },
     {
-      "name": "Spring for Apache Kafka",
-      "url": "https://spring.io/projects/spring-kafka",
-      "description": "Spring 对 Kafka 的模板、监听器与事务封装。"
+      "name": "Apache RocketMQ",
+      "url": "https://rocketmq.apache.org/",
+      "description": "阿里开源的分布式消息队列，支持事务与顺序消息。"
     },
     {
-      "name": "Kafka Streams",
-      "url": "https://kafka.apache.org/documentation/streams/",
-      "description": "构建在 Kafka 之上的流处理库。"
+      "name": "RocketMQ Spring",
+      "url": "https://github.com/apache/rocketmq-spring",
+      "description": "RocketMQ 的 Spring Boot 集成，简化生产、消费与事务消息。"
+    },
+    {
+      "name": "Apache Pulsar",
+      "url": "https://pulsar.apache.org/",
+      "description": "存算分离的多租户消息与流平台。"
     },
     {
       "name": "RabbitMQ",
@@ -24,19 +29,59 @@
       "description": "成熟的 AMQP 消息代理，路由灵活。"
     },
     {
+      "name": "RabbitMQ Java Client",
+      "url": "https://github.com/rabbitmq/rabbitmq-java-client",
+      "description": "RabbitMQ 官方 Java 客户端，Spring AMQP 的底层依赖。"
+    },
+    {
+      "name": "NATS",
+      "url": "https://nats.io/",
+      "description": "轻量高性能的消息系统，云原生场景常见。"
+    },
+    {
+      "name": "NATS Java Client",
+      "url": "https://github.com/nats-io/nats.java",
+      "description": "NATS 官方 Java 客户端，支持发布订阅、请求响应与 JetStream。"
+    },
+    {
+      "name": "Apache ActiveMQ Artemis",
+      "url": "https://activemq.apache.org/components/artemis/",
+      "description": "ActiveMQ 的下一代代理，支持多种协议。"
+    },
+    {
+      "name": "Jakarta Messaging",
+      "url": "https://jakarta.ee/specifications/messaging/",
+      "description": "JMS 标准的 Jakarta 版本，定义队列、主题与消息消费者的统一 API。"
+    },
+    {
+      "name": "CloudEvents Java SDK",
+      "url": "https://github.com/cloudevents/sdk-java",
+      "description": "CloudEvents 规范的 Java SDK，统一事件信封的编解码。"
+    },
+    {
+      "name": "Spring for Apache Kafka",
+      "url": "https://spring.io/projects/spring-kafka",
+      "description": "Spring 对 Kafka 的模板、监听器与事务封装。"
+    },
+    {
       "name": "Spring AMQP",
       "url": "https://spring.io/projects/spring-amqp",
       "description": "Spring 的 RabbitMQ 与 AMQP 集成。"
     },
     {
-      "name": "Apache RocketMQ",
-      "url": "https://rocketmq.apache.org/",
-      "description": "阿里开源的分布式消息队列，支持事务与顺序消息。"
+      "name": "Spring Cloud Stream",
+      "url": "https://spring.io/projects/spring-cloud-stream",
+      "description": "用统一模型对接多种消息中间件。"
     },
     {
-      "name": "Apache Pulsar",
-      "url": "https://pulsar.apache.org/",
-      "description": "存算分离的多租户消息与流平台。"
+      "name": "Spring Integration",
+      "url": "https://spring.io/projects/spring-integration",
+      "description": "基于 Spring 的企业集成模式框架，提供通道、适配器与路由。"
+    },
+    {
+      "name": "Kafka Streams",
+      "url": "https://kafka.apache.org/documentation/streams/",
+      "description": "构建在 Kafka 之上的流处理库。"
     },
     {
       "name": "Eclipse Paho",
@@ -47,21 +92,6 @@
       "name": "HiveMQ MQTT Client",
       "url": "https://github.com/hivemq/hivemq-mqtt-client",
       "description": "高性能的 MQTT 5 客户端。"
-    },
-    {
-      "name": "Spring Cloud Stream",
-      "url": "https://spring.io/projects/spring-cloud-stream",
-      "description": "用统一模型对接多种消息中间件。"
-    },
-    {
-      "name": "NATS",
-      "url": "https://nats.io/",
-      "description": "轻量高性能的消息系统，云原生场景常见。"
-    },
-    {
-      "name": "Apache ActiveMQ Artemis",
-      "url": "https://activemq.apache.org/components/artemis/",
-      "description": "ActiveMQ 的下一代代理，支持多种协议。"
     }
   ]
 }

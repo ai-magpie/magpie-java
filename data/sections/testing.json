@@ -14,6 +14,11 @@
       "description": "受 JUnit 启发的测试框架，适合集成测试。"
     },
     {
+      "name": "Spring Boot Test",
+      "url": "https://docs.spring.io/spring-boot/reference/testing/index.html",
+      "description": "Spring Boot 的测试支持：切片测试、MockMvc 与上下文缓存。"
+    },
+    {
       "name": "AssertJ",
       "url": "https://assertj.github.io/doc/",
       "description": "流式断言库，错误信息友好。"
@@ -27,6 +32,11 @@
       "name": "Truth",
       "url": "https://truth.dev/",
       "description": "Google 的断言库，API 简洁。"
+    },
+    {
+      "name": "JSONassert",
+      "url": "https://jsonassert.skyscreamer.org/",
+      "description": "JSON 断言库，支持严格与非严格模式比较。"
     },
     {
       "name": "Mockito",
@@ -69,6 +79,11 @@
       "description": "浏览器自动化，Web 端到端测试标准。"
     },
     {
+      "name": "Selenide",
+      "url": "https://selenide.org/",
+      "description": "基于 Selenium 的流畅 UI 测试封装，自带等待与截图。"
+    },
+    {
       "name": "Playwright",
       "url": "https://playwright.dev/java/",
       "description": "现代浏览器自动化，提供 Java 绑定。"
@@ -97,6 +112,11 @@
       "name": "jqwik",
       "url": "https://jqwik.net/",
       "description": "属性测试框架，用生成的数据找边界。"
+    },
+    {
+      "name": "Awaitility",
+      "url": "https://github.com/awaitility/awaitility",
+      "description": "异步断言与轮询等待，处理最终一致性场景。"
     }
   ]
 }

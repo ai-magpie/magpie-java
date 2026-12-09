@@ -29,6 +29,16 @@
       "description": "分布式协调服务，用于选主与元数据存储。"
     },
     {
+      "name": "Apache Curator",
+      "url": "https://curator.apache.org/",
+      "description": "ZooKeeper 的客户端封装，提供分布式锁与选主。"
+    },
+    {
+      "name": "jetcd",
+      "url": "https://github.com/etcd-io/jetcd",
+      "description": "etcd 的 Java 客户端。"
+    },
+    {
       "name": "Apache Dubbo",
       "url": "https://dubbo.apache.org/",
       "description": "高性能 Java RPC 框架，服务治理能力完整。"
@@ -61,7 +71,7 @@
     {
       "name": "Kong",
       "url": "https://konghq.com/",
-      "description": "成熟的 API 网关与服务网格入口。"
+      "description": "成熟的 API 网关，插件与多协议支持完善。"
     },
     {
       "name": "Apache ShenYu",
@@ -84,24 +94,19 @@
       "description": "轻量容错库，重试与熔断策略组合简单。"
     },
     {
-      "name": "Apache Curator",
-      "url": "https://curator.apache.org/",
-      "description": "ZooKeeper 的客户端封装，提供分布式锁与选主。"
-    },
-    {
-      "name": "jetcd",
-      "url": "https://github.com/etcd-io/jetcd",
-      "description": "etcd 的 Java 客户端。"
-    },
-    {
       "name": "Apache Seata",
       "url": "https://seata.apache.org/",
-      "description": "分布式事务框架，支持 AT、TCC 与 SAGA 模式。"
+      "description": "分布式事务框架，支持 AT、TCC、SAGA 与 XA 模式。"
     },
     {
       "name": "Spring Cloud",
       "url": "https://spring.io/projects/spring-cloud",
       "description": "Spring 的微服务全家桶，配置、网关与负载均衡。"
+    },
+    {
+      "name": "Spring Cloud Alibaba",
+      "url": "https://sca.aliyun.com/",
+      "description": "阿里中间件的一站式微服务方案，串联 Nacos、Sentinel、Seata 等组件。"
     }
   ]
 }
