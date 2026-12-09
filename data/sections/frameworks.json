@@ -1,7 +1,7 @@
 {
   "id": "frameworks",
   "title": "应用框架",
-  "description": "一站式应用框架：Spring、Quarkus、Micronaut 与 Jakarta EE。",
+  "description": "一站式应用框架与 IoC 容器：Spring、Quarkus、Micronaut 与 Jakarta EE。",
   "items": [
     {
       "name": "Spring Boot",
@@ -12,6 +12,16 @@
       "name": "Spring Framework",
       "url": "https://spring.io/projects/spring-framework",
       "description": "IoC 容器与 AOP 基础，Spring 全家桶的核心。"
+    },
+    {
+      "name": "Dagger",
+      "url": "https://dagger.dev/",
+      "description": "编译期依赖注入框架，无反射，适合 Android 与服务端。"
+    },
+    {
+      "name": "Guice",
+      "url": "https://github.com/google/guice",
+      "description": "Google 的轻量依赖注入容器，注解驱动、启动快。"
     },
     {
       "name": "Spring Modulith",

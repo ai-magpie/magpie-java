@@ -49,6 +49,11 @@
       "description": "Netflix 开源的微服务编排引擎，现由 Conductor OSS 社区维护。"
     },
     {
+      "name": "Maestro",
+      "url": "https://github.com/Netflix/maestro",
+      "description": "Netflix 的工作流编排引擎，面向大规模任务调度。"
+    },
+    {
       "name": "Apache KIE Drools",
       "url": "https://kie.apache.org/drools/",
       "description": "规则引擎与复杂事件处理。"

@@ -69,6 +69,11 @@
       "description": "Google 的二进制序列化格式与 IDL，gRPC 的基础。"
     },
     {
+      "name": "Wire",
+      "url": "https://github.com/square/wire",
+      "description": "Square 的 Protobuf 实现，生成 Java/Kotlin 模型与 gRPC 代码。"
+    },
+    {
       "name": "Apache Avro",
       "url": "https://avro.apache.org/",
       "description": "带 Schema 的二进制格式，大数据管道常用。"

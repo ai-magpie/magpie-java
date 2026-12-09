@@ -19,6 +19,11 @@
       "description": "基于 Spring AI 的智能体框架，接入 DashScope 与 Nacos 等阿里服务。"
     },
     {
+      "name": "Google Gen AI Java SDK",
+      "url": "https://github.com/googleapis/java-genai",
+      "description": "Google 生成式 AI 的官方 Java SDK。"
+    },
+    {
       "name": "Embabel",
       "url": "https://github.com/embabel/embabel-agent",
       "description": "面向 Java 的 Agent 框架，基于 Spring 生态。"
@@ -32,6 +37,11 @@
       "name": "MCP Java SDK",
       "url": "https://github.com/modelcontextprotocol/java-sdk",
       "description": "Model Context Protocol 的官方 Java SDK。"
+    },
+    {
+      "name": "A2A Java SDK",
+      "url": "https://github.com/a2aproject/a2a-java",
+      "description": "Agent2Agent 协议的官方 Java SDK。"
     },
     {
       "name": "openai-java",

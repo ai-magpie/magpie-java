@@ -79,6 +79,11 @@
       "description": "基于 Spring 的企业集成模式框架，提供通道、适配器与路由。"
     },
     {
+      "name": "Apache Camel",
+      "url": "https://camel.apache.org/",
+      "description": "企业集成模式框架，路由、转换与多协议适配。"
+    },
+    {
       "name": "Kafka Streams",
       "url": "https://kafka.apache.org/documentation/streams/",
       "description": "构建在 Kafka 之上的流处理库。"

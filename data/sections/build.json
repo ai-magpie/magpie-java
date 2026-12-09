@@ -14,6 +14,11 @@
       "description": "基于 Groovy/Kotlin DSL 的构建工具，增量构建与缓存强。"
     },
     {
+      "name": "Shadow",
+      "url": "https://github.com/GradleUp/shadow",
+      "description": "Gradle 插件，构建包含依赖的 fat jar。"
+    },
+    {
       "name": "Bazel",
       "url": "https://bazel.build/",
       "description": "Google 开源的跨语言构建系统，适合大型单体仓库。"
@@ -37,6 +42,11 @@
       "name": "Maven Central",
       "url": "https://central.sonatype.com/",
       "description": "Java 依赖的中央仓库，发布与检索都从这里开始。"
+    },
+    {
+      "name": "Nexus Repository",
+      "url": "https://www.sonatype.com/products/sonatype-nexus-repository",
+      "description": "制品仓库管理，托管 Maven 与容器镜像等依赖。"
     },
     {
       "name": "Renovate",

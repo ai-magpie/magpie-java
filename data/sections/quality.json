@@ -87,6 +87,11 @@
       "name": "Revapi",
       "url": "https://revapi.org/",
       "description": "二进制兼容性检查，库升级前先看有没有破坏 API。"
+    },
+    {
+      "name": "japicmp",
+      "url": "https://siom79.github.io/japicmp/",
+      "description": "对比两个版本的二进制与源码兼容性，Maven/Gradle 集成。"
     }
   ]
 }

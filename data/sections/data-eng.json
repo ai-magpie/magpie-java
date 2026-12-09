@@ -14,6 +14,11 @@
       "description": "流批一体的计算引擎，低延迟状态计算。"
     },
     {
+      "name": "Apache Storm",
+      "url": "https://storm.apache.org/",
+      "description": "分布式流处理框架，低延迟事件处理。"
+    },
+    {
       "name": "Apache Beam",
       "url": "https://beam.apache.org/",
       "description": "统一的批流编程模型，可运行在多种执行引擎上。"

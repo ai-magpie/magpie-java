@@ -24,6 +24,11 @@
       "description": "Eclipse 的桌面控件工具包，使用原生控件。"
     },
     {
+      "name": "JNA",
+      "url": "https://github.com/java-native-access/jna",
+      "description": "Java 原生互操作库，直接调用 C/C++ 动态库。"
+    },
+    {
       "name": "LibGDX",
       "url": "https://libgdx.com/",
       "description": "跨平台 Java 游戏开发框架。"
@@ -72,6 +77,11 @@
       "name": "Apache Commons Math",
       "url": "https://commons.apache.org/proper/commons-math/",
       "description": "数学与统计库，覆盖线性代数、概率与优化。"
+    },
+    {
+      "name": "JGraphT",
+      "url": "https://jgrapht.org/",
+      "description": "图算法与数据结构库，覆盖最短路、流与匹配。"
     },
     {
       "name": "Scene Builder",

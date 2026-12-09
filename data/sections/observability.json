@@ -69,6 +69,11 @@
       "description": "APM 与分布式追踪平台，Java 探针成熟。"
     },
     {
+      "name": "Pinpoint",
+      "url": "https://pinpoint-apm.github.io/pinpoint/",
+      "description": "APM 与分布式追踪平台，Java 探针无侵入。"
+    },
+    {
       "name": "Spring Boot Actuator",
       "url": "https://docs.spring.io/spring-boot/reference/actuator/index.html",
       "description": "健康检查、指标与端点暴露。"

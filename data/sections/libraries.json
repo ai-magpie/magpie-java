@@ -1,7 +1,7 @@
 {
   "id": "libraries",
   "title": "基础工具库",
-  "description": "与框架无关的通用库：集合、工具、日期、缓存与并发原语。",
+  "description": "与框架无关的通用库：集合、工具、日期、缓存、并发与响应式原语。",
   "items": [
     {
       "name": "Guava",
@@ -92,6 +92,16 @@
       "name": "LMAX Disruptor",
       "url": "https://lmax-exchange.github.io/disruptor/",
       "description": "无锁环形队列，用于高吞吐的线程间消息传递。"
+    },
+    {
+      "name": "Reactor",
+      "url": "https://projectreactor.io/",
+      "description": "JVM 响应式库，Flux 与 Mono 支持背压与组合。"
+    },
+    {
+      "name": "RxJava",
+      "url": "https://github.com/ReactiveX/RxJava",
+      "description": "JVM 上的响应式扩展库，用流式 API 组合异步与事件。"
     },
     {
       "name": "Apache Commons Codec",

@@ -44,6 +44,11 @@
       "description": "SQLite 的 JDBC 驱动。"
     },
     {
+      "name": "QuestDB",
+      "url": "https://questdb.io/",
+      "description": "高性能时序数据库，SQL 与列式存储。"
+    },
+    {
       "name": "MongoDB Java Driver",
       "url": "https://www.mongodb.com/docs/drivers/java/",
       "description": "MongoDB 官方 Java 驱动，支持同步与响应式。"
@@ -62,6 +67,11 @@
       "name": "Neo4j Java Driver",
       "url": "https://github.com/neo4j/neo4j-java-driver",
       "description": "Neo4j 官方 Java 驱动，支持 Bolt 协议与响应式 API。"
+    },
+    {
+      "name": "JanusGraph",
+      "url": "https://janusgraph.org/",
+      "description": "分布式图数据库，支持大规模图存储与查询。"
     },
     {
       "name": "Lettuce",

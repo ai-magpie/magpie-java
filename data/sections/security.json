@@ -54,6 +54,11 @@
       "description": "Auth0 的 JWT 库，API 简洁。"
     },
     {
+      "name": "ScribeJava",
+      "url": "https://github.com/scribejava/scribejava",
+      "description": "轻量 OAuth 客户端，支持主流 OAuth1/OAuth2 提供方。"
+    },
+    {
       "name": "Bouncy Castle",
       "url": "https://www.bouncycastle.org/",
       "description": "完整的密码学算法库，补齐 JDK 缺失的算法。"

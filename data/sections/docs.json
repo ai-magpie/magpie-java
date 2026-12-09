@@ -99,6 +99,11 @@
       "description": "从各种文档中抽取文本与元数据。"
     },
     {
+      "name": "Tess4J",
+      "url": "https://github.com/nguyenq/tess4j",
+      "description": "Tesseract OCR 的 Java 封装，图片文字识别。"
+    },
+    {
       "name": "ICU4J",
       "url": "https://unicode-org.github.io/icu/userguide/icu4j/",
       "description": "国际化与 Unicode 处理的完整实现。"

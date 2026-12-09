@@ -54,6 +54,11 @@
       "description": "模拟 HTTP/HTTPS 依赖，支持录制与回放。"
     },
     {
+      "name": "GreenMail",
+      "url": "https://greenmail-mail-test.github.io/greenmail/",
+      "description": "测试用邮件服务器，支持 SMTP、IMAP 与 POP3。"
+    },
+    {
       "name": "Testcontainers",
       "url": "https://testcontainers.com/",
       "description": "用真实容器跑集成测试，数据库与中间件开箱即用。"

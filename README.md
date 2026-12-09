@@ -8,7 +8,7 @@
 
 一份值得关注的 Java 框架、库、工具与资源清单。
 
-收录 461 个项目 · 数据更新 2026-12-05
+收录 485 个项目 · 数据更新 2026-12-05
 
 ## 目录
 
@@ -68,7 +68,7 @@ JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架
 
 ## 基础工具库
 
-与框架无关的通用库：集合、工具、日期、缓存与并发原语。
+与框架无关的通用库：集合、工具、日期、缓存、并发与响应式原语。
 
 - [Guava](https://github.com/google/guava) — Google 的 Java 核心库，集合、缓存、I/O 与并发工具齐全。
 - [Eclipse Collections](https://eclipse.dev/collections/) — 同时支持对象与原始类型的高性能集合框架。
@@ -88,6 +88,8 @@ JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架
 - [JCTools](https://github.com/JCTools/JCTools) — 并发队列的补充实现，面向低延迟场景。
 - [Agrona](https://github.com/aeron-io/agrona) — 低延迟系统的基础数据结构与缓冲工具。
 - [LMAX Disruptor](https://lmax-exchange.github.io/disruptor/) — 无锁环形队列，用于高吞吐的线程间消息传递。
+- [Reactor](https://projectreactor.io/) — JVM 响应式库，Flux 与 Mono 支持背压与组合。
+- [RxJava](https://github.com/ReactiveX/RxJava) — JVM 上的响应式扩展库，用流式 API 组合异步与事件。
 - [Apache Commons Codec](https://commons.apache.org/proper/commons-codec/) — Base64、Hex 与摘要算法的常用封装。
 - [cron-utils](https://github.com/jmrozanec/cron-utils) — Cron 表达式解析与人类可读描述，调度配置常用。
 
@@ -97,11 +99,13 @@ JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架
 
 - [Apache Maven](https://maven.apache.org/) — 约定优于配置的项目管理与构建工具，企业项目最常见。
 - [Gradle](https://gradle.org/) — 基于 Groovy/Kotlin DSL 的构建工具，增量构建与缓存强。
+- [Shadow](https://github.com/GradleUp/shadow) — Gradle 插件，构建包含依赖的 fat jar。
 - [Bazel](https://bazel.build/) — Google 开源的跨语言构建系统，适合大型单体仓库。
 - [Mill](https://mill-build.org/) — Scala 生态起家的构建工具，配置即代码、构建速度快。
 - [sbt](https://www.scala-sbt.org/) — Scala 生态的主流构建工具，支持增量编译与多项目构建。
 - [Apache Ant](https://ant.apache.org/) — 基于 XML 的老牌构建工具，遗留企业项目仍在维护。
 - [Maven Central](https://central.sonatype.com/) — Java 依赖的中央仓库，发布与检索都从这里开始。
+- [Nexus Repository](https://www.sonatype.com/products/sonatype-nexus-repository) — 制品仓库管理，托管 Maven 与容器镜像等依赖。
 - [Renovate](https://docs.renovatebot.com/) — 自动提交依赖升级 PR，可按包配置合并策略。
 - [Dependabot](https://github.com/dependabot) — GitHub 原生依赖更新，支持 Maven 与 Gradle。
 - [OpenRewrite](https://docs.openrewrite.org/) — 基于配方的自动化重构，批量升级依赖与框架版本。
@@ -137,13 +141,16 @@ JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架
 - [JaCoCo](https://www.jacoco.org/jacoco/) — JVM 代码覆盖率工具，Maven/Gradle 集成成熟。
 - [PIT Mutation Testing](https://pitest.org/) — 变异测试，评估测试是否真的能发现缺陷。
 - [Revapi](https://revapi.org/) — 二进制兼容性检查，库升级前先看有没有破坏 API。
+- [japicmp](https://siom79.github.io/japicmp/) — 对比两个版本的二进制与源码兼容性，Maven/Gradle 集成。
 
 ## 应用框架
 
-一站式应用框架：Spring、Quarkus、Micronaut 与 Jakarta EE。
+一站式应用框架与 IoC 容器：Spring、Quarkus、Micronaut 与 Jakarta EE。
 
 - [Spring Boot](https://spring.io/projects/spring-boot) — 约定优于配置的 Spring 应用骨架，生态与文档最完整。
 - [Spring Framework](https://spring.io/projects/spring-framework) — IoC 容器与 AOP 基础，Spring 全家桶的核心。
+- [Dagger](https://dagger.dev/) — 编译期依赖注入框架，无反射，适合 Android 与服务端。
+- [Guice](https://github.com/google/guice) — Google 的轻量依赖注入容器，注解驱动、启动快。
 - [Spring Modulith](https://spring.io/projects/spring-modulith) — 在单体应用里划模块边界，支持模块事件与文档化。
 - [Quarkus](https://quarkus.io/) — 面向 GraalVM 与容器的云原生框架，启动快、内存低。
 - [Micronaut](https://micronaut.io/) — 编译期依赖注入，启动快，适合 Serverless 与微服务。
@@ -160,10 +167,11 @@ JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架
 
 ## Web 与 API
 
-HTTP 层：Web 框架、API 契约、模板引擎、校验与 HTTP 客户端。
+HTTP 与网络层：Web 框架、API 契约、模板引擎、校验、HTTP 客户端与网络库。
 
 - [Spring MVC](https://docs.spring.io/spring-framework/reference/web/webmvc.html) — Spring 的 Servlet 栈 Web 框架，注解式控制器。
 - [Spring WebFlux](https://docs.spring.io/spring-framework/reference/web/webflux.html) — Spring 的响应式 Web 栈，基于 Reactor 与 Netty。
+- [Netty](https://netty.io/) — 异步事件驱动网络框架，HTTP、WebSocket 与 RPC 的底座。
 - [Javalin](https://javalin.io/) — 轻量的 Java/Kotlin Web 框架，路由与 WebSocket 简洁。
 - [Jooby](https://jooby.io/) — 模块化的 Java Web 框架，兼顾 Servlet 与 Netty。
 - [Ktor](https://ktor.io/) — JetBrains 的 Kotlin 异步 Web 框架，协程优先。
@@ -239,10 +247,12 @@ HTTP 层：Web 框架、API 契约、模板引擎、校验与 HTTP 客户端。
 - [IBM Db2 JDBC](https://www.ibm.com/products/db2/jdbc-driver) — IBM Db2 的官方 JDBC 驱动，企业环境常用。
 - [H2 Database](https://h2database.com/) — 嵌入式关系数据库，测试与本地开发常用。
 - [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) — SQLite 的 JDBC 驱动。
+- [QuestDB](https://questdb.io/) — 高性能时序数据库，SQL 与列式存储。
 - [MongoDB Java Driver](https://www.mongodb.com/docs/drivers/java/) — MongoDB 官方 Java 驱动，支持同步与响应式。
 - [Cassandra Java Driver](https://github.com/apache/cassandra-java-driver) — Cassandra 的官方 Java 驱动。
 - [HBase Client](https://hbase.apache.org/) — HBase 的 Java 客户端 API。
 - [Neo4j Java Driver](https://github.com/neo4j/neo4j-java-driver) — Neo4j 官方 Java 驱动，支持 Bolt 协议与响应式 API。
+- [JanusGraph](https://janusgraph.org/) — 分布式图数据库，支持大规模图存储与查询。
 - [Lettuce](https://redis.io/docs/latest/develop/clients/lettuce/) — 线程安全的 Redis 客户端，支持响应式与集群。
 - [Jedis](https://github.com/redis/jedis) — 轻量的 Redis 客户端，API 直观。
 - [Redisson](https://redisson.org/) — Redis 之上的分布式对象与服务，含锁与集合。
@@ -273,6 +283,7 @@ JSON、YAML、XML 与二进制协议的读写和映射库。
 - [Jackson XML](https://github.com/FasterXML/jackson-dataformat-xml) — Jackson 的 XML 数据格式模块。
 - [XStream](https://x-stream.github.io/) — XML 与对象互转，配置少、上手快。
 - [Protocol Buffers](https://protobuf.dev/) — Google 的二进制序列化格式与 IDL，gRPC 的基础。
+- [Wire](https://github.com/square/wire) — Square 的 Protobuf 实现，生成 Java/Kotlin 模型与 gRPC 代码。
 - [Apache Avro](https://avro.apache.org/) — 带 Schema 的二进制格式，大数据管道常用。
 - [Apache Thrift](https://thrift.apache.org/) — 跨语言 RPC 与序列化框架。
 - [MessagePack](https://msgpack.org/) — 紧凑的二进制格式，可作 JSON 的轻量替代。
@@ -303,6 +314,7 @@ PDF、Office、邮件、图片、CSV 与文本抽取等内容处理库。
 - [commonmark-java](https://github.com/commonmark/commonmark-java) — CommonMark 规范的 Markdown 解析与渲染。
 - [Apache Commons CSV](https://commons.apache.org/proper/commons-csv/) — 读写 CSV 的轻量库，覆盖引号、分隔符等细节。
 - [Apache Tika](https://tika.apache.org/) — 从各种文档中抽取文本与元数据。
+- [Tess4J](https://github.com/nguyenq/tess4j) — Tesseract OCR 的 Java 封装，图片文字识别。
 - [ICU4J](https://unicode-org.github.io/icu/userguide/icu4j/) — 国际化与 Unicode 处理的完整实现。
 - [JasperReports](https://github.com/TIBCOSoftware/jasperreports) — 报表设计与导出，支持 PDF、Excel 与 HTML。
 
@@ -320,6 +332,7 @@ PDF、Office、邮件、图片、CSV 与文本抽取等内容处理库。
 - [Nimbus JOSE+JWT](https://connect2id.com/products/nimbus-jose-jwt) — JOSE 与 JWT 的标准 Java 实现。
 - [JJWT](https://github.com/jwtk/jjwt) — 简单直接的 JWT 创建与校验库。
 - [java-jwt](https://github.com/auth0/java-jwt) — Auth0 的 JWT 库，API 简洁。
+- [ScribeJava](https://github.com/scribejava/scribejava) — 轻量 OAuth 客户端，支持主流 OAuth1/OAuth2 提供方。
 - [Bouncy Castle](https://www.bouncycastle.org/) — 完整的密码学算法库，补齐 JDK 缺失的算法。
 - [Google Tink](https://github.com/tink-crypto/tink-java) — 易用且防误用的密码学库。
 - [Semgrep](https://semgrep.dev/) — 多语言静态分析平台，规则可定制，覆盖 SAST、SCA 与密钥检测。
@@ -349,6 +362,7 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [Spring AMQP](https://spring.io/projects/spring-amqp) — Spring 的 RabbitMQ 与 AMQP 集成。
 - [Spring Cloud Stream](https://spring.io/projects/spring-cloud-stream) — 用统一模型对接多种消息中间件。
 - [Spring Integration](https://spring.io/projects/spring-integration) — 基于 Spring 的企业集成模式框架，提供通道、适配器与路由。
+- [Apache Camel](https://camel.apache.org/) — 企业集成模式框架，路由、转换与多协议适配。
 - [Kafka Streams](https://kafka.apache.org/documentation/streams/) — 构建在 Kafka 之上的流处理库。
 - [Eclipse Paho](https://eclipse.dev/paho/) — MQTT 客户端实现，覆盖 Java 与嵌入式。
 - [HiveMQ MQTT Client](https://github.com/hivemq/hivemq-mqtt-client) — 高性能的 MQTT 5 客户端。
@@ -378,6 +392,7 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [Apache Seata](https://seata.apache.org/) — 分布式事务框架，支持 AT、TCC、SAGA 与 XA 模式。
 - [Spring Cloud](https://spring.io/projects/spring-cloud) — Spring 的微服务全家桶，配置、网关与负载均衡。
 - [Spring Cloud Alibaba](https://sca.aliyun.com/) — 阿里中间件的一站式微服务方案，串联 Nacos、Sentinel、Seata 等组件。
+- [Axon](https://axoniq.io/) — CQRS 与事件溯源框架，支持分布式命令与事件。
 
 ## 调度与流程
 
@@ -392,6 +407,7 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [Camunda](https://camunda.com/) — 企业级流程自动化平台，BPMN 与 DMN 支持完整。
 - [Temporal Java SDK](https://github.com/temporalio/sdk-java) — 持久化工作流引擎的 Java SDK，用代码编排长流程。
 - [Conductor OSS](https://docs.conductor-oss.org/) — Netflix 开源的微服务编排引擎，现由 Conductor OSS 社区维护。
+- [Maestro](https://github.com/Netflix/maestro) — Netflix 的工作流编排引擎，面向大规模任务调度。
 - [Apache KIE Drools](https://kie.apache.org/drools/) — 规则引擎与复杂事件处理。
 - [Easy Rules](https://github.com/j-easy/easy-rules) — 轻量规则引擎，用注解定义规则。
 - [QLExpress](https://github.com/alibaba/QLExpress) — 阿里开源的表达式与规则引擎。
@@ -406,6 +422,7 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 
 - [Apache Spark](https://spark.apache.org/) — 通用分布式计算引擎，批处理与 SQL 生态成熟。
 - [Apache Flink](https://flink.apache.org/) — 流批一体的计算引擎，低延迟状态计算。
+- [Apache Storm](https://storm.apache.org/) — 分布式流处理框架，低延迟事件处理。
 - [Apache Beam](https://beam.apache.org/) — 统一的批流编程模型，可运行在多种执行引擎上。
 - [Debezium](https://debezium.io/) — CDC 平台，把数据库变更实时流进 Kafka。
 - [Flink CDC](https://github.com/apache/flink-cdc) — Flink 的 CDC 连接器，全增量一体化读取。
@@ -437,6 +454,7 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [Mockito](https://site.mockito.org/) — 最常用的 Mock 框架。
 - [WireMock](https://wiremock.org/docs/) — HTTP 服务模拟，支持契约测试与故障注入。
 - [MockServer](https://www.mock-server.com/) — 模拟 HTTP/HTTPS 依赖，支持录制与回放。
+- [GreenMail](https://greenmail-mail-test.github.io/greenmail/) — 测试用邮件服务器，支持 SMTP、IMAP 与 POP3。
 - [Testcontainers](https://testcontainers.com/) — 用真实容器跑集成测试，数据库与中间件开箱即用。
 - [LocalStack](https://localstack.cloud/) — 本地模拟 AWS 服务，方便云依赖测试。
 - [REST Assured](https://rest-assured.io/) — REST API 测试 DSL，断言与请求构造简洁。
@@ -468,6 +486,7 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [Zipkin](https://zipkin.io/) — 分布式追踪系统，轻量易部署。
 - [Jaeger](https://www.jaegertracing.io/) — CNCF 的分布式追踪平台。
 - [Apache SkyWalking](https://skywalking.apache.org/) — APM 与分布式追踪平台，Java 探针成熟。
+- [Pinpoint](https://pinpoint-apm.github.io/pinpoint/) — APM 与分布式追踪平台，Java 探针无侵入。
 - [Spring Boot Actuator](https://docs.spring.io/spring-boot/reference/actuator/index.html) — 健康检查、指标与端点暴露。
 - [Jolokia](https://jolokia.org/) — 把 JMX 暴露为 HTTP 接口，便于远程采集 JVM 指标。
 - [Spring Boot Admin](https://github.com/codecentric/spring-boot-admin) — 管理 Spring Boot 应用的可视化界面。
@@ -479,6 +498,7 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 JVM 调优、基准测试、压测与线上诊断工具。
 
 - [JMH](https://openjdk.org/projects/code-tools/jmh/) — JVM 微基准测试框架，帮助正确测量热点代码。
+- [jHiccup](https://github.com/giltene/jHiccup) — 测量 JVM 停顿与延迟分布，定位尾延迟。
 - [Gatling](https://gatling.io/) — 基于 Scala DSL 的负载测试，报告详细。
 - [Apache JMeter](https://jmeter.apache.org/) — 老牌压测工具，支持图形化与分布式压测。
 - [async-profiler](https://github.com/async-profiler/async-profiler) — 低开销采样剖析器，支持 CPU、分配与锁分析。
@@ -525,9 +545,11 @@ LLM 应用与 Agent、模型推理、机器学习与 NLP 的 Java 方案。
 - [LangChain4j](https://docs.langchain4j.dev/) — Java 的 LLM 应用框架，RAG 与工具调用齐全。
 - [Spring AI](https://spring.io/projects/spring-ai) — Spring 生态的 AI 抽象，覆盖模型、向量库与 MCP。
 - [Spring AI Alibaba](https://github.com/alibaba/spring-ai-alibaba) — 基于 Spring AI 的智能体框架，接入 DashScope 与 Nacos 等阿里服务。
+- [Google Gen AI Java SDK](https://github.com/googleapis/java-genai) — Google 生成式 AI 的官方 Java SDK。
 - [Embabel](https://github.com/embabel/embabel-agent) — 面向 Java 的 Agent 框架，基于 Spring 生态。
 - [AgentScope Java](https://github.com/agentscope-ai/agentscope-java) — 多智能体编排框架的 Java 版本，面向长时运行的分布式 Agent。
 - [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) — Model Context Protocol 的官方 Java SDK。
+- [A2A Java SDK](https://github.com/a2aproject/a2a-java) — Agent2Agent 协议的官方 Java SDK。
 - [openai-java](https://github.com/openai/openai-java) — OpenAI 官方 Java SDK，覆盖 Chat、Responses 与嵌入等接口。
 - [Ollama4j](https://github.com/ollama4j/ollama4j) — Ollama 的 Java 客户端，调用本地模型做对话与嵌入。
 - [ONNX Runtime](https://onnxruntime.ai/) — 跨平台推理引擎，提供 Java API。
@@ -550,6 +572,7 @@ LLM 应用与 Agent、模型推理、机器学习与 NLP 的 Java 方案。
 - [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/) — Kotlin 跨平台 UI，可共享桌面与移动代码。
 - [FlatLaf](https://www.formdev.com/flatlaf/) — 现代 Swing 外观库，支持浅色/深色主题与高 DPI。
 - [Eclipse SWT](https://www.eclipse.org/swt/) — Eclipse 的桌面控件工具包，使用原生控件。
+- [JNA](https://github.com/java-native-access/jna) — Java 原生互操作库，直接调用 C/C++ 动态库。
 - [LibGDX](https://libgdx.com/) — 跨平台 Java 游戏开发框架。
 - [jMonkeyEngine](https://jmonkeyengine.org/) — 纯 Java 的 3D 游戏引擎。
 - [LWJGL](https://www.lwjgl.org/) — OpenGL、Vulkan 等原生图形 API 的 Java 绑定。
@@ -560,6 +583,7 @@ LLM 应用与 Agent、模型推理、机器学习与 NLP 的 Java 方案。
 - [GeoTools](https://geotools.org/) — 地理空间数据处理库。
 - [finmath](https://github.com/finmath/finmath-lib) — 金融数学库，提供定价与风险模型。
 - [Apache Commons Math](https://commons.apache.org/proper/commons-math/) — 数学与统计库，覆盖线性代数、概率与优化。
+- [JGraphT](https://jgrapht.org/) — 图算法与数据结构库，覆盖最短路、流与匹配。
 - [Scene Builder](https://gluonhq.com/products/scene-builder/) — JavaFX 可视化布局工具，拖拽生成 FXML。
 
 ## 学习与规范

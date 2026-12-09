@@ -107,6 +107,11 @@
       "name": "Spring Cloud Alibaba",
       "url": "https://sca.aliyun.com/",
       "description": "阿里中间件的一站式微服务方案，串联 Nacos、Sentinel、Seata 等组件。"
+    },
+    {
+      "name": "Axon",
+      "url": "https://axoniq.io/",
+      "description": "CQRS 与事件溯源框架，支持分布式命令与事件。"
     }
   ]
 }
