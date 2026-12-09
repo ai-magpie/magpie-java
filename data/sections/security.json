@@ -24,9 +24,19 @@
       "description": "开源身份与访问管理，支持 OIDC 与 SAML。"
     },
     {
+      "name": "OpenAM",
+      "url": "https://github.com/OpenIdentityPlatform/OpenAM",
+      "description": "访问管理方案，覆盖认证、SSO、授权与联邦。"
+    },
+    {
       "name": "Apereo CAS",
       "url": "https://www.apereo.org/projects/cas",
       "description": "企业级单点登录服务器，支持 CAS、OAuth、OIDC 与 SAML。"
+    },
+    {
+      "name": "WebAuthn4J",
+      "url": "https://github.com/webauthn4j/webauthn4j",
+      "description": "服务端 WebAuthn 与 Passkey 验证库。"
     },
     {
       "name": "pac4j",
@@ -69,6 +79,11 @@
       "description": "易用且防误用的密码学库。"
     },
     {
+      "name": "Themis",
+      "url": "https://github.com/cossacklabs/themis",
+      "description": "高层密码学库，提供前向保密消息与加密存储。"
+    },
+    {
       "name": "Semgrep",
       "url": "https://semgrep.dev/",
       "description": "多语言静态分析平台，规则可定制，覆盖 SAST、SCA 与密钥检测。"
@@ -92,6 +107,11 @@
       "name": "Trivy",
       "url": "https://trivy.dev/",
       "description": "容器与依赖漏洞扫描，CI 里常用。"
+    },
+    {
+      "name": "Dependency-Track",
+      "url": "https://github.com/DependencyTrack/dependency-track",
+      "description": "软件成分分析平台，识别供应链风险与漏洞。"
     },
     {
       "name": "Sigstore Cosign",

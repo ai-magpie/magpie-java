@@ -1,7 +1,7 @@
 {
   "id": "storage",
   "title": "存储与检索",
-  "description": "数据库、缓存、搜索与对象存储的 Java 驱动和客户端。",
+  "description": "数据库、缓存、搜索与对象存储的 Java 驱动、客户端与引擎。",
   "items": [
     {
       "name": "PostgreSQL JDBC",
@@ -42,6 +42,16 @@
       "name": "SQLite JDBC",
       "url": "https://github.com/xerial/sqlite-jdbc",
       "description": "SQLite 的 JDBC 驱动。"
+    },
+    {
+      "name": "MapDB",
+      "url": "https://github.com/jankotek/mapdb",
+      "description": "嵌入式数据库，提供磁盘/堆外并发集合。"
+    },
+    {
+      "name": "Chronicle Map",
+      "url": "https://github.com/OpenHFT/Chronicle-Map",
+      "description": "堆外键值存储，可持久化，低延迟。"
     },
     {
       "name": "QuestDB",
@@ -104,6 +114,11 @@
       "description": "Solr 的 Java 客户端，检索与索引管理。"
     },
     {
+      "name": "Apache Lucene",
+      "url": "https://github.com/apache/lucene",
+      "description": "高性能全文检索库，Solr 与 Elasticsearch 的底座。"
+    },
+    {
       "name": "MinIO Java SDK",
       "url": "https://min.io/docs/minio/linux/developers/java/minio-java.html",
       "description": "MinIO 对象存储的 Java SDK。"
@@ -129,9 +144,19 @@
       "description": "Spring 对 Redis 的 Repository 与模板封装。"
     },
     {
+      "name": "JetCache",
+      "url": "https://github.com/alibaba/jetcache",
+      "description": "阿里开源的缓存框架，支持本地/分布式与注解。"
+    },
+    {
       "name": "Hazelcast",
       "url": "https://hazelcast.com/",
       "description": "分布式内存数据网格，提供 Map、Queue 等结构。"
+    },
+    {
+      "name": "Infinispan",
+      "url": "https://github.com/infinispan/infinispan",
+      "description": "高并发键值存储与数据网格，常用于缓存。"
     }
   ]
 }

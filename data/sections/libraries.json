@@ -99,6 +99,11 @@
       "description": "JVM 响应式库，Flux 与 Mono 支持背压与组合。"
     },
     {
+      "name": "Reactive Streams",
+      "url": "https://github.com/reactive-streams/reactive-streams-jvm",
+      "description": "异步流处理与背压的标准规范，Reactor/RxJava 的底座。"
+    },
+    {
       "name": "RxJava",
       "url": "https://github.com/ReactiveX/RxJava",
       "description": "JVM 上的响应式扩展库，用流式 API 组合异步与事件。"

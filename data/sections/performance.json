@@ -59,9 +59,24 @@
       "description": "线上诊断工具，无需重启即可排查问题。"
     },
     {
+      "name": "Byteman",
+      "url": "https://github.com/bytemanproject/byteman",
+      "description": "用规则在运行时修改字节码，做故障注入与诊断。"
+    },
+    {
       "name": "Eclipse Jifa",
       "url": "https://eclipse.dev/jifa/",
       "description": "在线分析堆转储、GC 日志、线程转储与 JFR 文件。"
+    },
+    {
+      "name": "fastThread",
+      "url": "https://fastthread.io",
+      "description": "在线线程转储分析，可视化定位问题。"
+    },
+    {
+      "name": "GCeasy",
+      "url": "https://gceasy.io",
+      "description": "在线 GC 日志分析，识别停顿与吞吐问题。"
     },
     {
       "name": "GCViewer",

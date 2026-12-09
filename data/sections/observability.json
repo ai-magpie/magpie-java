@@ -19,9 +19,24 @@
       "description": "高性能日志实现，支持异步日志。"
     },
     {
+      "name": "tinylog",
+      "url": "https://github.com/tinylog-org/tinylog",
+      "description": "轻量日志框架，静态 Logger API。"
+    },
+    {
+      "name": "Flogger",
+      "url": "https://github.com/google/flogger",
+      "description": "Google 的流式日志 API，功能丰富。"
+    },
+    {
       "name": "logstash-logback-encoder",
       "url": "https://github.com/logfellow/logstash-logback-encoder",
       "description": "输出结构化 JSON 日志，便于采集与检索。"
+    },
+    {
+      "name": "Logbook",
+      "url": "https://github.com/zalando/logbook",
+      "description": "HTTP 请求/响应日志库，可扩展。"
     },
     {
       "name": "Micrometer",
@@ -37,6 +52,11 @@
       "name": "Prometheus",
       "url": "https://prometheus.io/",
       "description": "指标采集与存储服务，配合 client_java 抓取埋点。"
+    },
+    {
+      "name": "HertzBeat",
+      "url": "https://github.com/dromara/hertzbeat",
+      "description": "实时监控系统，支持自定义监控与无代理采集。"
     },
     {
       "name": "Dropwizard Metrics",
@@ -69,9 +89,19 @@
       "description": "APM 与分布式追踪平台，Java 探针成熟。"
     },
     {
+      "name": "Glowroot",
+      "url": "https://github.com/glowroot/glowroot",
+      "description": "开源 Java APM，轻量易部署。"
+    },
+    {
       "name": "Pinpoint",
       "url": "https://pinpoint-apm.github.io/pinpoint/",
       "description": "APM 与分布式追踪平台，Java 探针无侵入。"
+    },
+    {
+      "name": "Sentry",
+      "url": "https://github.com/getsentry/sentry-java",
+      "description": "错误追踪与性能分析平台，提供 Java SDK。"
     },
     {
       "name": "Spring Boot Actuator",

@@ -8,7 +8,7 @@
 
 一份值得关注的 Java 框架、库、工具与资源清单。
 
-收录 485 个项目 · 数据更新 2026-12-05
+收录 554 个项目 · 数据更新 2026-12-05
 
 ## 目录
 
@@ -18,6 +18,7 @@
 - [代码质量](#代码质量)
 - [应用框架](#应用框架)
 - [Web 与 API](#web-与-api)
+- [网络与底层](#网络与底层)
 - [命令行与终端](#命令行与终端)
 - [数据访问](#数据访问)
 - [存储与检索](#存储与检索)
@@ -89,6 +90,7 @@ JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架
 - [Agrona](https://github.com/aeron-io/agrona) — 低延迟系统的基础数据结构与缓冲工具。
 - [LMAX Disruptor](https://lmax-exchange.github.io/disruptor/) — 无锁环形队列，用于高吞吐的线程间消息传递。
 - [Reactor](https://projectreactor.io/) — JVM 响应式库，Flux 与 Mono 支持背压与组合。
+- [Reactive Streams](https://github.com/reactive-streams/reactive-streams-jvm) — 异步流处理与背压的标准规范，Reactor/RxJava 的底座。
 - [RxJava](https://github.com/ReactiveX/RxJava) — JVM 上的响应式扩展库，用流式 API 组合异步与事件。
 - [Apache Commons Codec](https://commons.apache.org/proper/commons-codec/) — Base64、Hex 与摘要算法的常用封装。
 - [cron-utils](https://github.com/jmrozanec/cron-utils) — Cron 表达式解析与人类可读描述，调度配置常用。
@@ -110,6 +112,10 @@ JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架
 - [Dependabot](https://github.com/dependabot) — GitHub 原生依赖更新，支持 Maven 与 Gradle。
 - [OpenRewrite](https://docs.openrewrite.org/) — 基于配方的自动化重构，批量升级依赖与框架版本。
 - [JReleaser](https://jreleaser.org/) — 一条命令完成发布：制品、校验和、公告与包管理器。
+- [Docker Maven Plugin](https://github.com/fabric8io/docker-maven-plugin) — 从 Maven 构建并运行 Docker 镜像。
+- [git-commit-id Maven Plugin](https://github.com/git-commit-id/git-commit-id-maven-plugin) — 把 Git 提交信息注入构建与运行时。
+- [Frontend Maven Plugin](https://github.com/eirslett/frontend-maven-plugin) — 在 Maven 构建中安装并运行 Node.js 前端工具链。
+- [Dependency Analysis Gradle Plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) — 分析 Gradle 依赖与插件，给出精简建议。
 - [Spring Initializr](https://start.spring.io/) — Spring 项目脚手架，勾选依赖即生成可运行工程。
 - [JHipster](https://www.jhipster.tech/) — 生成 Spring Boot 加前端的全栈应用骨架。
 - [Micronaut Launch](https://micronaut.io/launch/) — Micronaut 项目的官方脚手架。
@@ -125,18 +131,22 @@ JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架
 静态分析、格式化、架构约束与覆盖率，守住代码底线。
 
 - [SpotBugs](https://spotbugs.github.io/) — 字节码级静态分析，查空指针、并发与资源泄漏。
+- [Infer](https://github.com/facebook/infer) — Facebook 的静态分析工具，验证代码正确性。
 - [PMD](https://pmd.github.io/) — 源码级规则检查，覆盖坏味道与常见错误。
+- [Spoon](https://github.com/INRIA/spoon) — 分析并转换 Java 源码的库，适合自定义重构。
 - [Checkstyle](https://checkstyle.org/) — 编码规范检查，团队风格统一的基础设施。
 - [Alibaba Java Coding Guidelines](https://github.com/alibaba/p3c) — 阿里巴巴 Java 开发手册的配套插件与 PMD 规则，国内团队常用。
 - [Error Prone](https://errorprone.info/) — Google 的编译期检查器，把常见 Bug 挡在编译阶段。
 - [NullAway](https://github.com/apache/nullaway) — 基于 Error Prone 的空安全静态检查，运行开销低。
 - [Checker Framework](https://checkerframework.org/) — 可插拔的类型检查框架，在编译期校验空安全、不可变等约束。
+- [JSpecify](https://github.com/jspecify/jspecify) — 跨 IDE、编译器与静态分析工具的空安全注解标准。
 - [SonarQube](https://www.sonarsource.com/products/sonarqube/) — 代码质量平台，聚合 Bug、漏洞与覆盖率。
 - [SonarLint](https://www.sonarsource.com/products/sonarlint/) — IDE 内实时运行 Sonar 规则，写完就发现问题。
 - [Spotless](https://github.com/diffplug/spotless) — 统一格式化与许可证头，支持多种格式化器。
 - [google-java-format](https://github.com/google/google-java-format) — Google 风格的格式化工具，可与 IDE 集成。
 - [palantir-java-format](https://github.com/palantir/palantir-java-format) — 基于 google-java-format 的 120 列格式变体。
 - [ArchUnit](https://www.archunit.org/) — 用测试守护架构约束，防止分层被悄悄破坏。
+- [jMolecules](https://github.com/xmolecules/jmolecules) — 用注解表达 DDD 与架构概念，配合 ArchUnit 校验。
 - [jQAssistant](https://jqassistant.github.io/jqassistant/) — 把代码结构导入图数据库，做架构与依赖查询。
 - [JaCoCo](https://www.jacoco.org/jacoco/) — JVM 代码覆盖率工具，Maven/Gradle 集成成熟。
 - [PIT Mutation Testing](https://pitest.org/) — 变异测试，评估测试是否真的能发现缺陷。
@@ -167,11 +177,10 @@ JDK 发行版、版本管理、JVM 语言与字节码工具，不含应用框架
 
 ## Web 与 API
 
-HTTP 与网络层：Web 框架、API 契约、模板引擎、校验、HTTP 客户端与网络库。
+HTTP 层：Web 框架、API 契约、模板引擎、校验与 HTTP 客户端。
 
 - [Spring MVC](https://docs.spring.io/spring-framework/reference/web/webmvc.html) — Spring 的 Servlet 栈 Web 框架，注解式控制器。
 - [Spring WebFlux](https://docs.spring.io/spring-framework/reference/web/webflux.html) — Spring 的响应式 Web 栈，基于 Reactor 与 Netty。
-- [Netty](https://netty.io/) — 异步事件驱动网络框架，HTTP、WebSocket 与 RPC 的底座。
 - [Javalin](https://javalin.io/) — 轻量的 Java/Kotlin Web 框架，路由与 WebSocket 简洁。
 - [Jooby](https://jooby.io/) — 模块化的 Java Web 框架，兼顾 Servlet 与 Netty。
 - [Ktor](https://ktor.io/) — JetBrains 的 Kotlin 异步 Web 框架，协程优先。
@@ -190,6 +199,19 @@ HTTP 与网络层：Web 框架、API 契约、模板引擎、校验、HTTP 客�
 - [OkHttp](https://github.com/lysine-dev/okhttp) — 高效的 HTTP 客户端，支持连接池与拦截器。
 - [Retrofit](https://github.com/lysine-dev/retrofit) — 把 HTTP API 声明成接口的客户端。
 - [Apache HttpClient 5](https://hc.apache.org/) — Apache 的 HTTP 客户端，功能全、可定制。
+
+## 网络与底层
+
+异步网络、WebSocket、SSH/DNS 与 Native 互操作。
+
+- [Netty](https://netty.io/) — 异步事件驱动网络框架，HTTP、WebSocket 与 RPC 的底座。
+- [Undertow](https://github.com/undertow-io/undertow) — 基于 NIO 的 Web 服务器，支持阻塞与非阻塞 API。
+- [Java-WebSocket](https://github.com/TooTallNate/Java-WebSocket) — 轻量 WebSocket 客户端与服务端实现。
+- [sshj](https://github.com/hierynomus/sshj) — 用 Java 编程方式使用 SSH、SCP 与 SFTP。
+- [dnsjava](https://github.com/dnsjava/dnsjava) — DNS 协议的 Java 实现，支持查询与解析。
+- [JNA](https://github.com/java-native-access/jna) — Java 原生互操作库，直接调用 C/C++ 动态库。
+- [JavaCPP](https://github.com/bytedeco/javacpp) — 高效访问 C++ 原生库，自动生成 JNI 绑定。
+- [JNR](https://github.com/jnr/jnr-ffi) — 无需写 JNI 即可调用原生库，JNA 的高性能替代。
 
 ## 命令行与终端
 
@@ -237,7 +259,7 @@ HTTP 与网络层：Web 框架、API 契约、模板引擎、校验、HTTP 客�
 
 ## 存储与检索
 
-数据库、缓存、搜索与对象存储的 Java 驱动和客户端。
+数据库、缓存、搜索与对象存储的 Java 驱动、客户端与引擎。
 
 - [PostgreSQL JDBC](https://jdbc.postgresql.org/) — PostgreSQL 官方 JDBC 驱动。
 - [MySQL Connector/J](https://dev.mysql.com/downloads/connector/j/) — MySQL 官方 JDBC 驱动。
@@ -247,6 +269,8 @@ HTTP 与网络层：Web 框架、API 契约、模板引擎、校验、HTTP 客�
 - [IBM Db2 JDBC](https://www.ibm.com/products/db2/jdbc-driver) — IBM Db2 的官方 JDBC 驱动，企业环境常用。
 - [H2 Database](https://h2database.com/) — 嵌入式关系数据库，测试与本地开发常用。
 - [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) — SQLite 的 JDBC 驱动。
+- [MapDB](https://github.com/jankotek/mapdb) — 嵌入式数据库，提供磁盘/堆外并发集合。
+- [Chronicle Map](https://github.com/OpenHFT/Chronicle-Map) — 堆外键值存储，可持久化，低延迟。
 - [QuestDB](https://questdb.io/) — 高性能时序数据库，SQL 与列式存储。
 - [MongoDB Java Driver](https://www.mongodb.com/docs/drivers/java/) — MongoDB 官方 Java 驱动，支持同步与响应式。
 - [Cassandra Java Driver](https://github.com/apache/cassandra-java-driver) — Cassandra 的官方 Java 驱动。
@@ -259,12 +283,15 @@ HTTP 与网络层：Web 框架、API 契约、模板引擎、校验、HTTP 客�
 - [Elasticsearch Java Client](https://www.elastic.co/guide/en/elasticsearch/client/java-api-client/current/index.html) — Elasticsearch 官方 Java 客户端。
 - [OpenSearch Java Client](https://opensearch.org/docs/latest/clients/java/) — OpenSearch 官方 Java 客户端。
 - [SolrJ](https://solr.apache.org/) — Solr 的 Java 客户端，检索与索引管理。
+- [Apache Lucene](https://github.com/apache/lucene) — 高性能全文检索库，Solr 与 Elasticsearch 的底座。
 - [MinIO Java SDK](https://min.io/docs/minio/linux/developers/java/minio-java.html) — MinIO 对象存储的 Java SDK。
 - [Alibaba Cloud OSS SDK](https://github.com/aliyun/aliyun-oss-java-sdk) — 阿里云对象存储的 Java SDK。
 - [Milvus Java SDK](https://github.com/milvus-io/milvus-sdk-java) — Milvus 向量数据库的 Java SDK。
 - [Qdrant Java Client](https://github.com/qdrant/java-client) — Qdrant 向量数据库的 Java 客户端。
 - [Spring Data Redis](https://spring.io/projects/spring-data-redis) — Spring 对 Redis 的 Repository 与模板封装。
+- [JetCache](https://github.com/alibaba/jetcache) — 阿里开源的缓存框架，支持本地/分布式与注解。
 - [Hazelcast](https://hazelcast.com/) — 分布式内存数据网格，提供 Map、Queue 等结构。
+- [Infinispan](https://github.com/infinispan/infinispan) — 高并发键值存储与数据网格，常用于缓存。
 
 ## 序列化
 
@@ -276,6 +303,9 @@ JSON、YAML、XML 与二进制协议的读写和映射库。
 - [Fastjson2](https://github.com/alibaba/fastjson2) — 阿里开源的高性能 JSON 库，Fastjson 的继任者。
 - [JSON-B](https://github.com/eclipse-ee4j/jsonb-api) — Jakarta EE 的 JSON 绑定标准。
 - [Eclipse Yasson](https://eclipse-ee4j.github.io/yasson/) — JSON-B 的参考实现，适配 Jakarta EE 运行时。
+- [JsonPath](https://github.com/json-path/JsonPath) — 用 XPath 风格语法提取 JSON 数据。
+- [Jolt](https://github.com/bazaarvoice/jolt) — JSON 到 JSON 的结构转换工具。
+- [DSL-JSON](https://github.com/ngs-doo/dsl-json) — 编译期数据绑定的高性能 JSON 库。
 - [SnakeYAML](https://bitbucket.org/snakeyaml/snakeyaml) — YAML 解析与生成，Spring Boot 配置解析依赖它。
 - [Typesafe Config](https://github.com/lightbend/config) — HOCON 配置格式的实现，Akka 与 Play 使用。
 - [Jackson YAML](https://github.com/FasterXML/jackson-dataformats-text) — Jackson 的 YAML 数据格式模块。
@@ -288,19 +318,25 @@ JSON、YAML、XML 与二进制协议的读写和映射库。
 - [Apache Thrift](https://thrift.apache.org/) — 跨语言 RPC 与序列化框架。
 - [MessagePack](https://msgpack.org/) — 紧凑的二进制格式，可作 JSON 的轻量替代。
 - [FlatBuffers](https://flatbuffers.dev/) — 零拷贝二进制格式，适合游戏与高性能数据传输。
+- [SBE](https://github.com/aeron-io/simple-binary-encoding) — 简单二进制编码，低延迟消息格式。
 - [Kryo](https://github.com/EsotericSoftware/kryo) — 快速的 Java 序列化库，Spark 等场景使用。
 - [Apache Fory](https://fory.apache.org/) — 多语言序列化框架，性能高，支持对象图与跨语言交换。
 
 ## 文档与内容
 
-PDF、Office、邮件、图片、CSV 与文本抽取等内容处理库。
+PDF、Office、邮件、图片、CSV、爬虫与文本抽取等内容处理库。
 
 - [Apache PDFBox](https://pdfbox.apache.org/) — PDF 解析、生成与文本抽取的 Apache 库。
 - [iText](https://itextpdf.com/) — 商业 PDF 库，排版与表单能力强，提供 AGPL 版本。
 - [OpenPDF](https://github.com/LibrePDF/OpenPDF) — iText 的 LGPL/MPL 分叉，免费可商用。
 - [openhtmltopdf](https://github.com/danfickle/openhtmltopdf) — 用 HTML/CSS 排版生成 PDF，适合报表与发票。
+- [flyingsaucer](https://github.com/flyingsaucerproject/flyingsaucer) — XHTML/CSS 2.1 渲染器，可输出 PDF。
+- [Apache FOP](https://github.com/apache/xmlgraphics-fop) — 用 XSL-FO 生成 PDF。
 - [Apache POI](https://poi.apache.org/) — 读写 Excel、Word、PPT 的事实标准库。
 - [EasyExcel](https://easyexcel.opensource.alibaba.com/) — 阿里开源的 Excel 读写库，低内存、注解式；已进入维护模式，仅修复缺陷。
+- [Apache Fesod](https://github.com/apache/fesod) — 低内存读写大 Excel 文件的库。
+- [fastexcel](https://github.com/dhatim/fastexcel) — 高性能读写大 XLSX 工作表的库。
+- [Jxls](https://github.com/jxlsteam/jxls) — 用 Excel 模板生成报表。
 - [poi-tl](https://github.com/Sayi/poi-tl) — 基于 POI 的 Word 模板引擎，用占位符渲染 docx。
 - [docx4j](https://github.com/plutext/docx4j) — 操作 docx 与 OpenXML 的库，适合复杂文档生成。
 - [JODConverter](https://github.com/jodconverter/jodconverter) — 调用 LibreOffice 做 Office 与 PDF 等格式互转。
@@ -311,6 +347,7 @@ PDF、Office、邮件、图片、CSV 与文本抽取等内容处理库。
 - [TwelveMonkeys ImageIO](https://github.com/haraldk/TwelveMonkeys) — 补充 ImageIO 的图片格式支持，如 TIFF 与 WebP。
 - [ZXing](https://github.com/zxing/zxing) — 二维码与条形码的生成与识别。
 - [jsoup](https://jsoup.org/) — HTML 解析、清洗与抓取。
+- [webmagic](https://github.com/code4craft/webmagic) — 可扩展的 Java 爬虫框架，下载、解析与持久化。
 - [commonmark-java](https://github.com/commonmark/commonmark-java) — CommonMark 规范的 Markdown 解析与渲染。
 - [Apache Commons CSV](https://commons.apache.org/proper/commons-csv/) — 读写 CSV 的轻量库，覆盖引号、分隔符等细节。
 - [Apache Tika](https://tika.apache.org/) — 从各种文档中抽取文本与元数据。
@@ -326,7 +363,9 @@ PDF、Office、邮件、图片、CSV 与文本抽取等内容处理库。
 - [Apache Shiro](https://shiro.apache.org/) — 轻量的认证、授权与会话框架。
 - [Sa-Token](https://sa-token.com/) — 国产轻量权限框架，登录、权限与单点登录开箱即用。
 - [Keycloak](https://www.keycloak.org/) — 开源身份与访问管理，支持 OIDC 与 SAML。
+- [OpenAM](https://github.com/OpenIdentityPlatform/OpenAM) — 访问管理方案，覆盖认证、SSO、授权与联邦。
 - [Apereo CAS](https://www.apereo.org/projects/cas) — 企业级单点登录服务器，支持 CAS、OAuth、OIDC 与 SAML。
+- [WebAuthn4J](https://github.com/webauthn4j/webauthn4j) — 服务端 WebAuthn 与 Passkey 验证库。
 - [pac4j](https://www.pac4j.org/) — 多协议认证引擎，支持 OAuth、OIDC、SAML 与 CAS。
 - [Spring Authorization Server](https://docs.spring.io/spring-authorization-server/reference/) — Spring 的 OAuth2 与 OIDC 授权服务器实现。
 - [Nimbus JOSE+JWT](https://connect2id.com/products/nimbus-jose-jwt) — JOSE 与 JWT 的标准 Java 实现。
@@ -335,11 +374,13 @@ PDF、Office、邮件、图片、CSV 与文本抽取等内容处理库。
 - [ScribeJava](https://github.com/scribejava/scribejava) — 轻量 OAuth 客户端，支持主流 OAuth1/OAuth2 提供方。
 - [Bouncy Castle](https://www.bouncycastle.org/) — 完整的密码学算法库，补齐 JDK 缺失的算法。
 - [Google Tink](https://github.com/tink-crypto/tink-java) — 易用且防误用的密码学库。
+- [Themis](https://github.com/cossacklabs/themis) — 高层密码学库，提供前向保密消息与加密存储。
 - [Semgrep](https://semgrep.dev/) — 多语言静态分析平台，规则可定制，覆盖 SAST、SCA 与密钥检测。
 - [OWASP ZAP](https://www.zaproxy.org/) — Web 应用动态安全扫描，适合 CI 基线检查与渗透测试。
 - [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) — 扫描依赖中的已知漏洞并生成报告。
 - [CycloneDX](https://cyclonedx.org/) — SBOM 标准，配套 Maven 与 Gradle 插件。
 - [Trivy](https://trivy.dev/) — 容器与依赖漏洞扫描，CI 里常用。
+- [Dependency-Track](https://github.com/DependencyTrack/dependency-track) — 软件成分分析平台，识别供应链风险与漏洞。
 - [Sigstore Cosign](https://github.com/sigstore/cosign) — 容器镜像与制品的签名和验证，供应链安全的基础设施。
 - [Gitleaks](https://github.com/gitleaks/gitleaks) — 扫描 Git 仓库中的密钥与凭据泄露。
 
@@ -348,6 +389,8 @@ PDF、Office、邮件、图片、CSV 与文本抽取等内容处理库。
 Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端。
 
 - [Apache Kafka](https://kafka.apache.org/) — 分布式事件流平台，高吞吐日志与消息场景首选。
+- [Aeron](https://github.com/aeron-io/aeron) — 高效可靠的单播/组播消息传输。
+- [AutoMQ](https://github.com/AutoMQ/automq) — 云原生 Kafka 兼容平台，弹性扩缩与低成本存储。
 - [Apache RocketMQ](https://rocketmq.apache.org/) — 阿里开源的分布式消息队列，支持事务与顺序消息。
 - [RocketMQ Spring](https://github.com/apache/rocketmq-spring) — RocketMQ 的 Spring Boot 集成，简化生产、消费与事务消息。
 - [Apache Pulsar](https://pulsar.apache.org/) — 存算分离的多租户消息与流平台。
@@ -355,7 +398,9 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [RabbitMQ Java Client](https://github.com/rabbitmq/rabbitmq-java-client) — RabbitMQ 官方 Java 客户端，Spring AMQP 的底层依赖。
 - [NATS](https://nats.io/) — 轻量高性能的消息系统，云原生场景常见。
 - [NATS Java Client](https://github.com/nats-io/nats.java) — NATS 官方 Java 客户端，支持发布订阅、请求响应与 JetStream。
+- [JeroMQ](https://github.com/zeromq/jeromq) — ZeroMQ 的纯 Java 实现。
 - [Apache ActiveMQ Artemis](https://activemq.apache.org/components/artemis/) — ActiveMQ 的下一代代理，支持多种协议。
+- [Apache ActiveMQ](https://github.com/apache/activemq) — 实现 JMS 的消息代理，经典 ActiveMQ 5.x。
 - [Jakarta Messaging](https://jakarta.ee/specifications/messaging/) — JMS 标准的 Jakarta 版本，定义队列、主题与消息消费者的统一 API。
 - [CloudEvents Java SDK](https://github.com/cloudevents/sdk-java) — CloudEvents 规范的 Java SDK，统一事件信封的编解码。
 - [Spring for Apache Kafka](https://spring.io/projects/spring-kafka) — Spring 对 Kafka 的模板、监听器与事务封装。
@@ -366,6 +411,8 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [Kafka Streams](https://kafka.apache.org/documentation/streams/) — 构建在 Kafka 之上的流处理库。
 - [Eclipse Paho](https://eclipse.dev/paho/) — MQTT 客户端实现，覆盖 Java 与嵌入式。
 - [HiveMQ MQTT Client](https://github.com/hivemq/hivemq-mqtt-client) — 高性能的 MQTT 5 客户端。
+- [Smack](https://github.com/igniterealtime/Smack) — 跨平台 XMPP 客户端库。
+- [Pushy](https://github.com/jchambers/pushy) — 发送 Apple Push Notification 的 Java 库。
 
 ## 服务治理
 
@@ -392,6 +439,7 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [Apache Seata](https://seata.apache.org/) — 分布式事务框架，支持 AT、TCC、SAGA 与 XA 模式。
 - [Spring Cloud](https://spring.io/projects/spring-cloud) — Spring 的微服务全家桶，配置、网关与负载均衡。
 - [Spring Cloud Alibaba](https://sca.aliyun.com/) — 阿里中间件的一站式微服务方案，串联 Nacos、Sentinel、Seata 等组件。
+- [Akka](https://github.com/akka/akka) — Actor 模型工具包，构建并发、分布式与容错应用。
 - [Axon](https://axoniq.io/) — CQRS 与事件溯源框架，支持分布式命令与事件。
 
 ## 调度与流程
@@ -424,9 +472,13 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [Apache Flink](https://flink.apache.org/) — 流批一体的计算引擎，低延迟状态计算。
 - [Apache Storm](https://storm.apache.org/) — 分布式流处理框架，低延迟事件处理。
 - [Apache Beam](https://beam.apache.org/) — 统一的批流编程模型，可运行在多种执行引擎上。
+- [Tablesaw](https://github.com/jtablesaw/tablesaw) — DataFrame 与列式存储，数据转换与统计。
+- [Siddhi](https://github.com/siddhi-io/siddhi) — 云原生流处理与复杂事件处理引擎。
 - [Debezium](https://debezium.io/) — CDC 平台，把数据库变更实时流进 Kafka。
 - [Flink CDC](https://github.com/apache/flink-cdc) — Flink 的 CDC 连接器，全增量一体化读取。
 - [Apache SeaTunnel](https://seatunnel.apache.org/) — 数据集成平台，支持海量数据源与目标端。
+- [OpenRefine](https://github.com/OpenRefine/OpenRefine) — 数据清洗与转换工具，适合脏数据整理。
+- [Embulk](https://github.com/embulk/embulk) — 批量数据加载与传输工具，支持多种源与目标。
 - [DataX](https://github.com/alibaba/DataX) — 阿里开源的数据同步工具，离线场景常用。
 - [Apache DolphinScheduler](https://dolphinscheduler.apache.org/) — 可视化工作流调度，编排 ETL 任务与依赖。
 - [ClickHouse](https://clickhouse.com/) — 列式 OLAP 数据库，分析查询快。
@@ -434,7 +486,10 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [StarRocks](https://www.starrocks.io/) — 高性能 OLAP 数据库，支持实时分析与湖上查询。
 - [Apache Druid](https://druid.apache.org/) — 实时分析数据库，适合时序与事件数据。
 - [Trino](https://trino.io/) — 分布式 SQL 查询引擎，联邦查询多数据源。
+- [Presto](https://github.com/prestodb/presto) — 分布式 SQL 查询引擎，适合大规模数据源。
 - [Apache Iceberg](https://iceberg.apache.org/) — 开放表格式，多引擎共享同一张表，支持快照与模式演进。
+- [Apache Parquet](https://github.com/apache/parquet-java) — 列式存储格式，分析场景高效压缩与读取。
+- [Apache Orc](https://github.com/apache/orc) — 面向 Hadoop 的列式存储格式。
 - [Apache Hudi](https://hudi.apache.org/) — 支持增量与近实时写入的数据湖格式。
 - [Delta Lake](https://delta.io/) — 带事务日志的湖仓存储格式。
 - [Apache Paimon](https://paimon.apache.org/) — 流式湖仓格式，Flink 原生支持，实时写入与批量读取兼顾。
@@ -445,15 +500,18 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 单测、Mock、容器化集成、契约与端到端、测试数据。
 
 - [JUnit](https://junit.org/) — Java 测试标准框架，扩展模型现代。
+- [junit-pioneer](https://github.com/junit-pioneer/junit-pioneer) — JUnit 5 扩展包，补充参数化、笛卡尔积与环境变量等能力。
 - [TestNG](https://testng.org/) — 受 JUnit 启发的测试框架，适合集成测试。
 - [Spring Boot Test](https://docs.spring.io/spring-boot/reference/testing/index.html) — Spring Boot 的测试支持：切片测试、MockMvc 与上下文缓存。
 - [AssertJ](https://assertj.github.io/doc/) — 流式断言库，错误信息友好。
 - [Hamcrest](https://hamcrest.org/JavaHamcrest/) — 匹配器风格断言，可与 JUnit 集成。
 - [Truth](https://truth.dev/) — Google 的断言库，API 简洁。
 - [JSONassert](https://jsonassert.skyscreamer.org/) — JSON 断言库，支持严格与非严格模式比较。
+- [JsonUnit](https://github.com/lukas-krecan/JsonUnit) — 测试中的 JSON 比较库，支持灵活匹配。
 - [Mockito](https://site.mockito.org/) — 最常用的 Mock 框架。
 - [WireMock](https://wiremock.org/docs/) — HTTP 服务模拟，支持契约测试与故障注入。
 - [MockServer](https://www.mock-server.com/) — 模拟 HTTP/HTTPS 依赖，支持录制与回放。
+- [Moco](https://github.com/dreamhead/moco) — 简洁的 HTTP stub 与 mock 服务。
 - [GreenMail](https://greenmail-mail-test.github.io/greenmail/) — 测试用邮件服务器，支持 SMTP、IMAP 与 POP3。
 - [Testcontainers](https://testcontainers.com/) — 用真实容器跑集成测试，数据库与中间件开箱即用。
 - [LocalStack](https://localstack.cloud/) — 本地模拟 AWS 服务，方便云依赖测试。
@@ -463,6 +521,7 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [Selenide](https://selenide.org/) — 基于 Selenium 的流畅 UI 测试封装，自带等待与截图。
 - [Playwright](https://playwright.dev/java/) — 现代浏览器自动化，提供 Java 绑定。
 - [Cucumber](https://cucumber.io/) — BDD 场景测试，业务语言可读。
+- [Serenity BDD](https://github.com/serenity-bdd/serenity-core) — 验收测试与报告库，配合 Cucumber/JUnit 生成可读报告。
 - [Karate](https://github.com/karatelabs/karate) — API 测试与 Mock 一体的 DSL。
 - [Instancio](https://www.instancio.org/) — 自动生成测试对象图，减少手工造数据。
 - [Datafaker](https://www.datafaker.net/) — 生成假数据，支持多语言与多种类型。
@@ -476,17 +535,23 @@ Kafka、RabbitMQ 等消息平台，JMS 与 CloudEvents 标准，MQTT 客户端�
 - [SLF4J](https://www.slf4j.org/) — 日志门面，几乎所有 Java 应用的日志入口。
 - [Logback](https://logback.qos.ch/) — SLF4J 的原生实现，配置灵活。
 - [Apache Log4j 2](https://logging.apache.org/log4j/2.x/) — 高性能日志实现，支持异步日志。
+- [tinylog](https://github.com/tinylog-org/tinylog) — 轻量日志框架，静态 Logger API。
+- [Flogger](https://github.com/google/flogger) — Google 的流式日志 API，功能丰富。
 - [logstash-logback-encoder](https://github.com/logfellow/logstash-logback-encoder) — 输出结构化 JSON 日志，便于采集与检索。
+- [Logbook](https://github.com/zalando/logbook) — HTTP 请求/响应日志库，可扩展。
 - [Micrometer](https://micrometer.io/) — 指标门面，兼容 Prometheus 等多种后端。
 - [Prometheus client_java](https://github.com/prometheus/client_java) — Prometheus 的 Java 埋点库。
 - [Prometheus](https://prometheus.io/) — 指标采集与存储服务，配合 client_java 抓取埋点。
+- [HertzBeat](https://github.com/dromara/hertzbeat) — 实时监控系统，支持自定义监控与无代理采集。
 - [Dropwizard Metrics](https://metrics.dropwizard.io/) — 老牌指标库，提供计数器、直方图与健康检查。
 - [OpenTelemetry Java](https://opentelemetry.io/docs/languages/java/) — 厂商中立的遥测标准，统一追踪、指标与日志。
 - [Micrometer Tracing](https://docs.micrometer.io/tracing/reference/) — Spring 生态的追踪门面。
 - [Zipkin](https://zipkin.io/) — 分布式追踪系统，轻量易部署。
 - [Jaeger](https://www.jaegertracing.io/) — CNCF 的分布式追踪平台。
 - [Apache SkyWalking](https://skywalking.apache.org/) — APM 与分布式追踪平台，Java 探针成熟。
+- [Glowroot](https://github.com/glowroot/glowroot) — 开源 Java APM，轻量易部署。
 - [Pinpoint](https://pinpoint-apm.github.io/pinpoint/) — APM 与分布式追踪平台，Java 探针无侵入。
+- [Sentry](https://github.com/getsentry/sentry-java) — 错误追踪与性能分析平台，提供 Java SDK。
 - [Spring Boot Actuator](https://docs.spring.io/spring-boot/reference/actuator/index.html) — 健康检查、指标与端点暴露。
 - [Jolokia](https://jolokia.org/) — 把 JMX 暴露为 HTTP 接口，便于远程采集 JVM 指标。
 - [Spring Boot Admin](https://github.com/codecentric/spring-boot-admin) — 管理 Spring Boot 应用的可视化界面。
@@ -508,20 +573,27 @@ JVM 调优、基准测试、压测与线上诊断工具。
 - [JDK Mission Control](https://www.oracle.com/java/technologies/jdk-mission-control.html) — JFR 的图形分析工具，定位延迟与内存问题。
 - [Eclipse MAT](https://eclipse.dev/mat/) — 堆转储分析，定位内存泄漏。
 - [Arthas](https://arthas.aliyun.com/) — 线上诊断工具，无需重启即可排查问题。
+- [Byteman](https://github.com/bytemanproject/byteman) — 用规则在运行时修改字节码，做故障注入与诊断。
 - [Eclipse Jifa](https://eclipse.dev/jifa/) — 在线分析堆转储、GC 日志、线程转储与 JFR 文件。
+- [fastThread](https://fastthread.io) — 在线线程转储分析，可视化定位问题。
+- [GCeasy](https://gceasy.io) — 在线 GC 日志分析，识别停顿与吞吐问题。
 - [GCViewer](https://github.com/chewiebug/GCViewer) — GC 日志可视化分析，支持各代收集器。
 - [JITWatch](https://github.com/chriswhocodes/jitwatch) — 分析 JIT 编译日志，理解热点代码的编译行为。
 - [JOL](https://github.com/openjdk/jol) — 对象布局分析，估算对象内存占用。
 
 ## 交付与运维
 
-镜像构建、Kubernetes 部署、CI/CD、GitOps、IaC 与云厂商 SDK。
+镜像、打包、制品仓库、Kubernetes、CI/CD、IaC 与云厂商 SDK。
 
 - [Jib](https://github.com/GoogleContainerTools/jib) — 无需 Docker 构建 Java 镜像，分层缓存好。
 - [Cloud Native Buildpacks](https://buildpacks.io/) — 从源码构建 OCI 镜像，标准化运行环境。
+- [JavaPackager](https://github.com/javapackager/JavaPackager) — 把 Java 应用打包为原生可执行文件与安装包。
+- [IzPack](https://github.com/izpack/izpack) — 跨平台安装包制作工具。
+- [Artipie](https://github.com/artipie/artipie) — 二进制制品管理，支持文件系统与 S3 存储。
 - [Docker](https://www.docker.com/) — 容器运行时与镜像构建，交付链路的起点。
 - [Kubernetes Java Client](https://github.com/kubernetes-client/java) — Kubernetes 官方 Java 客户端。
 - [Fabric8 Kubernetes Client](https://github.com/fabric8io/kubernetes-client) — Kubernetes 的 Java 客户端与测试工具。
+- [Eclipse JKube](https://github.com/eclipse-jkube/jkube) — Maven/Gradle 插件，构建并部署到 Kubernetes。
 - [Spring Cloud Kubernetes](https://spring.io/projects/spring-cloud-kubernetes) — 让 Spring 应用直接使用 ConfigMap 与 Service 做配置和发现。
 - [Helm](https://helm.sh/) — Kubernetes 包管理，把部署模板化。
 - [Kustomize](https://kustomize.io/) — 基于 overlay 复用基础清单，kubectl 已内置。
@@ -569,11 +641,12 @@ LLM 应用与 Agent、模型推理、机器学习与 NLP 的 Java 方案。
 桌面、游戏、IoT 与科学计算等平台方向。
 
 - [OpenJFX](https://openjfx.io/) — JavaFX 的官方站点，桌面 UI 与多媒体。
+- [ControlsFX](https://github.com/controlsfx/controlsfx) — JavaFX 的补充控件与组件。
 - [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/) — Kotlin 跨平台 UI，可共享桌面与移动代码。
 - [FlatLaf](https://www.formdev.com/flatlaf/) — 现代 Swing 外观库，支持浅色/深色主题与高 DPI。
 - [Eclipse SWT](https://www.eclipse.org/swt/) — Eclipse 的桌面控件工具包，使用原生控件。
-- [JNA](https://github.com/java-native-access/jna) — Java 原生互操作库，直接调用 C/C++ 动态库。
 - [LibGDX](https://libgdx.com/) — 跨平台 Java 游戏开发框架。
+- [FXGL](https://github.com/AlmasB/FXGL) — JavaFX 游戏开发框架。
 - [jMonkeyEngine](https://jmonkeyengine.org/) — 纯 Java 的 3D 游戏引擎。
 - [LWJGL](https://www.lwjgl.org/) — OpenGL、Vulkan 等原生图形 API 的 Java 绑定。
 - [Pi4J](https://pi4j.com/) — 树莓派 GPIO 的 Java 封装。
@@ -584,6 +657,8 @@ LLM 应用与 Agent、模型推理、机器学习与 NLP 的 Java 方案。
 - [finmath](https://github.com/finmath/finmath-lib) — 金融数学库，提供定价与风险模型。
 - [Apache Commons Math](https://commons.apache.org/proper/commons-math/) — 数学与统计库，覆盖线性代数、概率与优化。
 - [JGraphT](https://jgrapht.org/) — 图算法与数据结构库，覆盖最短路、流与匹配。
+- [JFreeChart](https://github.com/jfree/jfreechart) — 2D 图表库，支持 Swing、JavaFX 与服务端。
+- [XChart](https://github.com/knowm/XChart) — 轻量绘图库，图表类型丰富。
 - [Scene Builder](https://gluonhq.com/products/scene-builder/) — JavaFX 可视化布局工具，拖拽生成 FXML。
 
 ## 学习与规范

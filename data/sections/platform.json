@@ -9,6 +9,11 @@
       "description": "JavaFX 的官方站点，桌面 UI 与多媒体。"
     },
     {
+      "name": "ControlsFX",
+      "url": "https://github.com/controlsfx/controlsfx",
+      "description": "JavaFX 的补充控件与组件。"
+    },
+    {
       "name": "Compose Multiplatform",
       "url": "https://kotlinlang.org/compose-multiplatform/",
       "description": "Kotlin 跨平台 UI，可共享桌面与移动代码。"
@@ -24,14 +29,14 @@
       "description": "Eclipse 的桌面控件工具包，使用原生控件。"
     },
     {
-      "name": "JNA",
-      "url": "https://github.com/java-native-access/jna",
-      "description": "Java 原生互操作库，直接调用 C/C++ 动态库。"
-    },
-    {
       "name": "LibGDX",
       "url": "https://libgdx.com/",
       "description": "跨平台 Java 游戏开发框架。"
+    },
+    {
+      "name": "FXGL",
+      "url": "https://github.com/AlmasB/FXGL",
+      "description": "JavaFX 游戏开发框架。"
     },
     {
       "name": "jMonkeyEngine",
@@ -82,6 +87,16 @@
       "name": "JGraphT",
       "url": "https://jgrapht.org/",
       "description": "图算法与数据结构库，覆盖最短路、流与匹配。"
+    },
+    {
+      "name": "JFreeChart",
+      "url": "https://github.com/jfree/jfreechart",
+      "description": "2D 图表库，支持 Swing、JavaFX 与服务端。"
+    },
+    {
+      "name": "XChart",
+      "url": "https://github.com/knowm/XChart",
+      "description": "轻量绘图库，图表类型丰富。"
     },
     {
       "name": "Scene Builder",

@@ -1,7 +1,7 @@
 {
   "id": "docs",
   "title": "文档与内容",
-  "description": "PDF、Office、邮件、图片、CSV 与文本抽取等内容处理库。",
+  "description": "PDF、Office、邮件、图片、CSV、爬虫与文本抽取等内容处理库。",
   "items": [
     {
       "name": "Apache PDFBox",
@@ -24,6 +24,16 @@
       "description": "用 HTML/CSS 排版生成 PDF，适合报表与发票。"
     },
     {
+      "name": "flyingsaucer",
+      "url": "https://github.com/flyingsaucerproject/flyingsaucer",
+      "description": "XHTML/CSS 2.1 渲染器，可输出 PDF。"
+    },
+    {
+      "name": "Apache FOP",
+      "url": "https://github.com/apache/xmlgraphics-fop",
+      "description": "用 XSL-FO 生成 PDF。"
+    },
+    {
       "name": "Apache POI",
       "url": "https://poi.apache.org/",
       "description": "读写 Excel、Word、PPT 的事实标准库。"
@@ -32,6 +42,21 @@
       "name": "EasyExcel",
       "url": "https://easyexcel.opensource.alibaba.com/",
       "description": "阿里开源的 Excel 读写库，低内存、注解式；已进入维护模式，仅修复缺陷。"
+    },
+    {
+      "name": "Apache Fesod",
+      "url": "https://github.com/apache/fesod",
+      "description": "低内存读写大 Excel 文件的库。"
+    },
+    {
+      "name": "fastexcel",
+      "url": "https://github.com/dhatim/fastexcel",
+      "description": "高性能读写大 XLSX 工作表的库。"
+    },
+    {
+      "name": "Jxls",
+      "url": "https://github.com/jxlsteam/jxls",
+      "description": "用 Excel 模板生成报表。"
     },
     {
       "name": "poi-tl",
@@ -82,6 +107,11 @@
       "name": "jsoup",
       "url": "https://jsoup.org/",
       "description": "HTML 解析、清洗与抓取。"
+    },
+    {
+      "name": "webmagic",
+      "url": "https://github.com/code4craft/webmagic",
+      "description": "可扩展的 Java 爬虫框架，下载、解析与持久化。"
     },
     {
       "name": "commonmark-java",

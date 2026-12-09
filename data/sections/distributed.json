@@ -109,6 +109,11 @@
       "description": "阿里中间件的一站式微服务方案，串联 Nacos、Sentinel、Seata 等组件。"
     },
     {
+      "name": "Akka",
+      "url": "https://github.com/akka/akka",
+      "description": "Actor 模型工具包，构建并发、分布式与容错应用。"
+    },
+    {
       "name": "Axon",
       "url": "https://axoniq.io/",
       "description": "CQRS 与事件溯源框架，支持分布式命令与事件。"

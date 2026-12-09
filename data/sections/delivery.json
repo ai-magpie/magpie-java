@@ -1,7 +1,7 @@
 {
   "id": "delivery",
   "title": "交付与运维",
-  "description": "镜像构建、Kubernetes 部署、CI/CD、GitOps、IaC 与云厂商 SDK。",
+  "description": "镜像、打包、制品仓库、Kubernetes、CI/CD、IaC 与云厂商 SDK。",
   "items": [
     {
       "name": "Jib",
@@ -12,6 +12,21 @@
       "name": "Cloud Native Buildpacks",
       "url": "https://buildpacks.io/",
       "description": "从源码构建 OCI 镜像，标准化运行环境。"
+    },
+    {
+      "name": "JavaPackager",
+      "url": "https://github.com/javapackager/JavaPackager",
+      "description": "把 Java 应用打包为原生可执行文件与安装包。"
+    },
+    {
+      "name": "IzPack",
+      "url": "https://github.com/izpack/izpack",
+      "description": "跨平台安装包制作工具。"
+    },
+    {
+      "name": "Artipie",
+      "url": "https://github.com/artipie/artipie",
+      "description": "二进制制品管理，支持文件系统与 S3 存储。"
     },
     {
       "name": "Docker",
@@ -27,6 +42,11 @@
       "name": "Fabric8 Kubernetes Client",
       "url": "https://github.com/fabric8io/kubernetes-client",
       "description": "Kubernetes 的 Java 客户端与测试工具。"
+    },
+    {
+      "name": "Eclipse JKube",
+      "url": "https://github.com/eclipse-jkube/jkube",
+      "description": "Maven/Gradle 插件，构建并部署到 Kubernetes。"
     },
     {
       "name": "Spring Cloud Kubernetes",

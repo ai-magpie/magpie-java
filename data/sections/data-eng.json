@@ -24,6 +24,16 @@
       "description": "统一的批流编程模型，可运行在多种执行引擎上。"
     },
     {
+      "name": "Tablesaw",
+      "url": "https://github.com/jtablesaw/tablesaw",
+      "description": "DataFrame 与列式存储，数据转换与统计。"
+    },
+    {
+      "name": "Siddhi",
+      "url": "https://github.com/siddhi-io/siddhi",
+      "description": "云原生流处理与复杂事件处理引擎。"
+    },
+    {
       "name": "Debezium",
       "url": "https://debezium.io/",
       "description": "CDC 平台，把数据库变更实时流进 Kafka。"
@@ -37,6 +47,16 @@
       "name": "Apache SeaTunnel",
       "url": "https://seatunnel.apache.org/",
       "description": "数据集成平台，支持海量数据源与目标端。"
+    },
+    {
+      "name": "OpenRefine",
+      "url": "https://github.com/OpenRefine/OpenRefine",
+      "description": "数据清洗与转换工具，适合脏数据整理。"
+    },
+    {
+      "name": "Embulk",
+      "url": "https://github.com/embulk/embulk",
+      "description": "批量数据加载与传输工具，支持多种源与目标。"
     },
     {
       "name": "DataX",
@@ -74,9 +94,24 @@
       "description": "分布式 SQL 查询引擎，联邦查询多数据源。"
     },
     {
+      "name": "Presto",
+      "url": "https://github.com/prestodb/presto",
+      "description": "分布式 SQL 查询引擎，适合大规模数据源。"
+    },
+    {
       "name": "Apache Iceberg",
       "url": "https://iceberg.apache.org/",
       "description": "开放表格式，多引擎共享同一张表，支持快照与模式演进。"
+    },
+    {
+      "name": "Apache Parquet",
+      "url": "https://github.com/apache/parquet-java",
+      "description": "列式存储格式，分析场景高效压缩与读取。"
+    },
+    {
+      "name": "Apache Orc",
+      "url": "https://github.com/apache/orc",
+      "description": "面向 Hadoop 的列式存储格式。"
     },
     {
       "name": "Apache Hudi",

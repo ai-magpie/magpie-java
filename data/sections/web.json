@@ -1,7 +1,7 @@
 {
   "id": "web",
   "title": "Web 与 API",
-  "description": "HTTP 与网络层：Web 框架、API 契约、模板引擎、校验、HTTP 客户端与网络库。",
+  "description": "HTTP 层：Web 框架、API 契约、模板引擎、校验与 HTTP 客户端。",
   "items": [
     {
       "name": "Spring MVC",
@@ -12,11 +12,6 @@
       "name": "Spring WebFlux",
       "url": "https://docs.spring.io/spring-framework/reference/web/webflux.html",
       "description": "Spring 的响应式 Web 栈，基于 Reactor 与 Netty。"
-    },
-    {
-      "name": "Netty",
-      "url": "https://netty.io/",
-      "description": "异步事件驱动网络框架，HTTP、WebSocket 与 RPC 的底座。"
     },
     {
       "name": "Javalin",

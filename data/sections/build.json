@@ -69,6 +69,26 @@
       "description": "一条命令完成发布：制品、校验和、公告与包管理器。"
     },
     {
+      "name": "Docker Maven Plugin",
+      "url": "https://github.com/fabric8io/docker-maven-plugin",
+      "description": "从 Maven 构建并运行 Docker 镜像。"
+    },
+    {
+      "name": "git-commit-id Maven Plugin",
+      "url": "https://github.com/git-commit-id/git-commit-id-maven-plugin",
+      "description": "把 Git 提交信息注入构建与运行时。"
+    },
+    {
+      "name": "Frontend Maven Plugin",
+      "url": "https://github.com/eirslett/frontend-maven-plugin",
+      "description": "在 Maven 构建中安装并运行 Node.js 前端工具链。"
+    },
+    {
+      "name": "Dependency Analysis Gradle Plugin",
+      "url": "https://github.com/autonomousapps/dependency-analysis-gradle-plugin",
+      "description": "分析 Gradle 依赖与插件，给出精简建议。"
+    },
+    {
       "name": "Spring Initializr",
       "url": "https://start.spring.io/",
       "description": "Spring 项目脚手架，勾选依赖即生成可运行工程。"

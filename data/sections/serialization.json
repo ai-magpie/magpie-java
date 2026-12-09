@@ -34,6 +34,21 @@
       "description": "JSON-B 的参考实现，适配 Jakarta EE 运行时。"
     },
     {
+      "name": "JsonPath",
+      "url": "https://github.com/json-path/JsonPath",
+      "description": "用 XPath 风格语法提取 JSON 数据。"
+    },
+    {
+      "name": "Jolt",
+      "url": "https://github.com/bazaarvoice/jolt",
+      "description": "JSON 到 JSON 的结构转换工具。"
+    },
+    {
+      "name": "DSL-JSON",
+      "url": "https://github.com/ngs-doo/dsl-json",
+      "description": "编译期数据绑定的高性能 JSON 库。"
+    },
+    {
       "name": "SnakeYAML",
       "url": "https://bitbucket.org/snakeyaml/snakeyaml",
       "description": "YAML 解析与生成，Spring Boot 配置解析依赖它。"
@@ -92,6 +107,11 @@
       "name": "FlatBuffers",
       "url": "https://flatbuffers.dev/",
       "description": "零拷贝二进制格式，适合游戏与高性能数据传输。"
+    },
+    {
+      "name": "SBE",
+      "url": "https://github.com/aeron-io/simple-binary-encoding",
+      "description": "简单二进制编码，低延迟消息格式。"
     },
     {
       "name": "Kryo",

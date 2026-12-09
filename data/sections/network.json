@@ -1,0 +1,47 @@
+{
+  "id": "network",
+  "title": "网络与底层",
+  "description": "异步网络、WebSocket、SSH/DNS 与 Native 互操作。",
+  "items": [
+    {
+      "name": "Netty",
+      "url": "https://netty.io/",
+      "description": "异步事件驱动网络框架，HTTP、WebSocket 与 RPC 的底座。"
+    },
+    {
+      "name": "Undertow",
+      "url": "https://github.com/undertow-io/undertow",
+      "description": "基于 NIO 的 Web 服务器，支持阻塞与非阻塞 API。"
+    },
+    {
+      "name": "Java-WebSocket",
+      "url": "https://github.com/TooTallNate/Java-WebSocket",
+      "description": "轻量 WebSocket 客户端与服务端实现。"
+    },
+    {
+      "name": "sshj",
+      "url": "https://github.com/hierynomus/sshj",
+      "description": "用 Java 编程方式使用 SSH、SCP 与 SFTP。"
+    },
+    {
+      "name": "dnsjava",
+      "url": "https://github.com/dnsjava/dnsjava",
+      "description": "DNS 协议的 Java 实现，支持查询与解析。"
+    },
+    {
+      "name": "JNA",
+      "url": "https://github.com/java-native-access/jna",
+      "description": "Java 原生互操作库，直接调用 C/C++ 动态库。"
+    },
+    {
+      "name": "JavaCPP",
+      "url": "https://github.com/bytedeco/javacpp",
+      "description": "高效访问 C++ 原生库，自动生成 JNI 绑定。"
+    },
+    {
+      "name": "JNR",
+      "url": "https://github.com/jnr/jnr-ffi",
+      "description": "无需写 JNI 即可调用原生库，JNA 的高性能替代。"
+    }
+  ]
+}

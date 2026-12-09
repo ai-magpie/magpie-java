@@ -9,9 +9,19 @@
       "description": "字节码级静态分析，查空指针、并发与资源泄漏。"
     },
     {
+      "name": "Infer",
+      "url": "https://github.com/facebook/infer",
+      "description": "Facebook 的静态分析工具，验证代码正确性。"
+    },
+    {
       "name": "PMD",
       "url": "https://pmd.github.io/",
       "description": "源码级规则检查，覆盖坏味道与常见错误。"
+    },
+    {
+      "name": "Spoon",
+      "url": "https://github.com/INRIA/spoon",
+      "description": "分析并转换 Java 源码的库，适合自定义重构。"
     },
     {
       "name": "Checkstyle",
@@ -37,6 +47,11 @@
       "name": "Checker Framework",
       "url": "https://checkerframework.org/",
       "description": "可插拔的类型检查框架，在编译期校验空安全、不可变等约束。"
+    },
+    {
+      "name": "JSpecify",
+      "url": "https://github.com/jspecify/jspecify",
+      "description": "跨 IDE、编译器与静态分析工具的空安全注解标准。"
     },
     {
       "name": "SonarQube",
@@ -67,6 +82,11 @@
       "name": "ArchUnit",
       "url": "https://www.archunit.org/",
       "description": "用测试守护架构约束，防止分层被悄悄破坏。"
+    },
+    {
+      "name": "jMolecules",
+      "url": "https://github.com/xmolecules/jmolecules",
+      "description": "用注解表达 DDD 与架构概念，配合 ArchUnit 校验。"
     },
     {
       "name": "jQAssistant",
