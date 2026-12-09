@@ -1,7 +1,7 @@
 {
   "id": "community",
   "title": "社区与资讯",
-  "description": "社区、资讯、博客与会议，追踪生态动向的固定入口。",
+  "description": "社区、资讯、博客、播客与会议，追踪生态动向的固定入口。",
   "items": [
     {
       "name": "InfoQ Java",
@@ -16,12 +16,32 @@
     {
       "name": "Inside Java",
       "url": "https://inside.java/",
-      "description": "OpenJDK 团队的官方博客与播客。"
+      "description": "Java 平台团队的官方博客与播客，JDK 特性的一手解读。"
+    },
+    {
+      "name": "Spring Blog",
+      "url": "https://spring.io/blog",
+      "description": "Spring 官方博客，版本发布与工程实践的第一来源。"
     },
     {
       "name": "Java Weekly",
       "url": "https://www.baeldung.com/java-weekly",
-      "description": "每周 Java 生态摘要。"
+      "description": "Baeldung 每周整理的 Java 生态摘要。"
+    },
+    {
+      "name": "JVM Weekly",
+      "url": "https://www.jvm-weekly.com/",
+      "description": "每周汇总 JVM 生态的文章、工具与版本动向。"
+    },
+    {
+      "name": "Java Annotated Monthly",
+      "url": "https://blog.jetbrains.com/idea/tag/java-annotated-monthly/",
+      "description": "JetBrains 每月汇编的 Java 文章与生态动态。"
+    },
+    {
+      "name": "Java Specialists",
+      "url": "https://www.javaspecialists.eu/",
+      "description": "Heinz Kabutz 的技术通讯，深挖 JVM 与并发细节。"
     },
     {
       "name": "Aleksey Shipilëv",
@@ -39,6 +59,16 @@
       "description": "JPA 与 Hibernate 性能实践。"
     },
     {
+      "name": "Java Off Heap",
+      "url": "https://www.javaoffheap.com/",
+      "description": "周更的 Java 播客，新闻速览与嘉宾访谈。"
+    },
+    {
+      "name": "Airhacks.fm",
+      "url": "https://airhacks.fm/",
+      "description": "Adam Bien 主持的播客，聊架构与 Java 工程实践。"
+    },
+    {
       "name": "Devoxx",
       "url": "https://devoxx.com/",
       "description": "全球系列社区技术大会，演讲视频在官方频道公开。"
@@ -46,7 +76,17 @@
     {
       "name": "Spring I/O",
       "url": "https://springio.net/",
-      "description": "Spring 社区大会。"
+      "description": "Spring 社区大会，巴塞罗那举办。"
+    },
+    {
+      "name": "JavaOne",
+      "url": "https://www.oracle.com/javaone/",
+      "description": "Oracle 的 Java 旗舰大会，平台路线与 JEP 动向集中发布。"
+    },
+    {
+      "name": "JFokus",
+      "url": "https://www.jfokus.se/",
+      "description": "瑞典最大的开发者大会，以 Java 为主轴。"
     },
     {
       "name": "QCon",
@@ -57,6 +97,11 @@
       "name": "OpenJDK",
       "url": "https://openjdk.org/",
       "description": "JDK 源码、项目主页与社区协作入口。"
+    },
+    {
+      "name": "JCP",
+      "url": "https://www.jcp.org/",
+      "description": "Java 社区进程，JSR 规范制定与投票的官方入口。"
     },
     {
       "name": "Apache Software Foundation",
@@ -81,12 +126,22 @@
     {
       "name": "美团技术团队",
       "url": "https://tech.meituan.com/",
-      "description": "一线互联网公司的工程实践文章。"
+      "description": "美团技术团队的工程实践博客，中间件与高并发内容多。"
     },
     {
       "name": "开源中国",
       "url": "https://www.oschina.net/",
       "description": "中文开源资讯与项目库。"
+    },
+    {
+      "name": "阿里云开发者社区",
+      "url": "https://developer.aliyun.com/",
+      "description": "阿里云开发者社区，Java 与中间件实践文章集中。"
+    },
+    {
+      "name": "有赞技术团队",
+      "url": "https://tech.youzan.com/",
+      "description": "电商场景的 Java 工程实践，交易与中间件文章质量高。"
     }
   ]
 }

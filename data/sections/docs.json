@@ -1,7 +1,7 @@
 {
   "id": "docs",
   "title": "文档与内容",
-  "description": "PDF、Office、邮件、图片与文本抽取等内容处理库。",
+  "description": "PDF、Office、邮件、图片、CSV、爬虫与文本抽取等内容处理库。",
   "items": [
     {
       "name": "Apache PDFBox",
@@ -19,9 +19,24 @@
       "description": "iText 的 LGPL/MPL 分叉，免费可商用。"
     },
     {
+      "name": "openhtmltopdf",
+      "url": "https://github.com/danfickle/openhtmltopdf",
+      "description": "用 HTML/CSS 排版生成 PDF，适合报表与发票。"
+    },
+    {
+      "name": "flyingsaucer",
+      "url": "https://github.com/flyingsaucerproject/flyingsaucer",
+      "description": "XHTML/CSS 2.1 渲染器，可输出 PDF。"
+    },
+    {
+      "name": "Apache FOP",
+      "url": "https://github.com/apache/xmlgraphics-fop",
+      "description": "用 XSL-FO 生成 PDF。"
+    },
+    {
       "name": "Apache POI",
       "url": "https://poi.apache.org/",
-      "description": "读写 Excel、Word、PPT 的 Java 标准库。"
+      "description": "读写 Excel、Word、PPT 的事实标准库。"
     },
     {
       "name": "EasyExcel",
@@ -29,9 +44,34 @@
       "description": "阿里开源的 Excel 读写库，低内存、注解式；已进入维护模式，仅修复缺陷。"
     },
     {
+      "name": "Apache Fesod",
+      "url": "https://github.com/apache/fesod",
+      "description": "低内存读写大 Excel 文件的库。"
+    },
+    {
+      "name": "fastexcel",
+      "url": "https://github.com/dhatim/fastexcel",
+      "description": "高性能读写大 XLSX 工作表的库。"
+    },
+    {
+      "name": "Jxls",
+      "url": "https://github.com/jxlsteam/jxls",
+      "description": "用 Excel 模板生成报表。"
+    },
+    {
+      "name": "poi-tl",
+      "url": "https://github.com/Sayi/poi-tl",
+      "description": "基于 POI 的 Word 模板引擎，用占位符渲染 docx。"
+    },
+    {
       "name": "docx4j",
       "url": "https://github.com/plutext/docx4j",
       "description": "操作 docx 与 OpenXML 的库，适合复杂文档生成。"
+    },
+    {
+      "name": "JODConverter",
+      "url": "https://github.com/jodconverter/jodconverter",
+      "description": "调用 LibreOffice 做 Office 与 PDF 等格式互转。"
     },
     {
       "name": "Jakarta Mail",
@@ -54,14 +94,14 @@
       "description": "链式 API 生成缩略图与水印。"
     },
     {
-      "name": "ZXing",
-      "url": "https://github.com/zxing/zxing",
-      "description": "二维码与条形码的生成与识别。"
-    },
-    {
       "name": "TwelveMonkeys ImageIO",
       "url": "https://github.com/haraldk/TwelveMonkeys",
       "description": "补充 ImageIO 的图片格式支持，如 TIFF 与 WebP。"
+    },
+    {
+      "name": "ZXing",
+      "url": "https://github.com/zxing/zxing",
+      "description": "二维码与条形码的生成与识别。"
     },
     {
       "name": "jsoup",
@@ -69,9 +109,29 @@
       "description": "HTML 解析、清洗与抓取。"
     },
     {
+      "name": "webmagic",
+      "url": "https://github.com/code4craft/webmagic",
+      "description": "可扩展的 Java 爬虫框架，下载、解析与持久化。"
+    },
+    {
+      "name": "commonmark-java",
+      "url": "https://github.com/commonmark/commonmark-java",
+      "description": "CommonMark 规范的 Markdown 解析与渲染。"
+    },
+    {
+      "name": "Apache Commons CSV",
+      "url": "https://commons.apache.org/proper/commons-csv/",
+      "description": "读写 CSV 的轻量库，覆盖引号、分隔符等细节。"
+    },
+    {
       "name": "Apache Tika",
       "url": "https://tika.apache.org/",
       "description": "从各种文档中抽取文本与元数据。"
+    },
+    {
+      "name": "Tess4J",
+      "url": "https://github.com/nguyenq/tess4j",
+      "description": "Tesseract OCR 的 Java 封装，图片文字识别。"
     },
     {
       "name": "ICU4J",

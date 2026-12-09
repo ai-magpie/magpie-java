@@ -9,14 +9,34 @@
       "description": "JavaFX 的官方站点，桌面 UI 与多媒体。"
     },
     {
+      "name": "ControlsFX",
+      "url": "https://github.com/controlsfx/controlsfx",
+      "description": "JavaFX 的补充控件与组件。"
+    },
+    {
       "name": "Compose Multiplatform",
       "url": "https://kotlinlang.org/compose-multiplatform/",
       "description": "Kotlin 跨平台 UI，可共享桌面与移动代码。"
     },
     {
+      "name": "FlatLaf",
+      "url": "https://www.formdev.com/flatlaf/",
+      "description": "现代 Swing 外观库，支持浅色/深色主题与高 DPI。"
+    },
+    {
+      "name": "Eclipse SWT",
+      "url": "https://www.eclipse.org/swt/",
+      "description": "Eclipse 的桌面控件工具包，使用原生控件。"
+    },
+    {
       "name": "LibGDX",
       "url": "https://libgdx.com/",
       "description": "跨平台 Java 游戏开发框架。"
+    },
+    {
+      "name": "FXGL",
+      "url": "https://github.com/AlmasB/FXGL",
+      "description": "JavaFX 游戏开发框架。"
     },
     {
       "name": "jMonkeyEngine",
@@ -39,6 +59,11 @@
       "description": "OPC UA 的 Java 实现，工业 IoT 常用。"
     },
     {
+      "name": "Eclipse Californium",
+      "url": "https://eclipse.dev/californium/",
+      "description": "CoAP 协议的 Java 实现，面向低功耗 IoT 设备。"
+    },
+    {
       "name": "JTS",
       "url": "https://locationtech.github.io/jts/",
       "description": "几何计算库，GIS 场景的基础组件。"
@@ -52,6 +77,26 @@
       "name": "finmath",
       "url": "https://github.com/finmath/finmath-lib",
       "description": "金融数学库，提供定价与风险模型。"
+    },
+    {
+      "name": "Apache Commons Math",
+      "url": "https://commons.apache.org/proper/commons-math/",
+      "description": "数学与统计库，覆盖线性代数、概率与优化。"
+    },
+    {
+      "name": "JGraphT",
+      "url": "https://jgrapht.org/",
+      "description": "图算法与数据结构库，覆盖最短路、流与匹配。"
+    },
+    {
+      "name": "JFreeChart",
+      "url": "https://github.com/jfree/jfreechart",
+      "description": "2D 图表库，支持 Swing、JavaFX 与服务端。"
+    },
+    {
+      "name": "XChart",
+      "url": "https://github.com/knowm/XChart",
+      "description": "轻量绘图库，图表类型丰富。"
     },
     {
       "name": "Scene Builder",

@@ -1,7 +1,7 @@
 {
   "id": "libraries",
   "title": "基础工具库",
-  "description": "与框架无关的通用库：集合、工具、日期、缓存与并发原语。",
+  "description": "与框架无关的通用库：集合、工具、日期、缓存、并发与响应式原语。",
   "items": [
     {
       "name": "Guava",
@@ -11,7 +11,7 @@
     {
       "name": "Eclipse Collections",
       "url": "https://eclipse.dev/collections/",
-      "description": "面向对象与原始类型的高性能集合框架。"
+      "description": "同时支持对象与原始类型的高性能集合框架。"
     },
     {
       "name": "Vavr",
@@ -24,6 +24,16 @@
       "description": "原始类型特化的集合库，大数据场景内存效率高。"
     },
     {
+      "name": "Apache Commons",
+      "url": "https://commons.apache.org/",
+      "description": "Apache 的通用工具库，包括集合、字符串、IO、日期、加密等。"
+    },
+    {
+      "name": "Apache Commons Collections",
+      "url": "https://commons.apache.org/proper/commons-collections/",
+      "description": "Apache 的集合扩展，Bag、MultiValuedMap 等类型齐全；新项目建议使用 4.x。"
+    },
+    {
       "name": "Apache Commons Lang",
       "url": "https://commons.apache.org/proper/commons-lang/",
       "description": "字符串、反射与对象操作的常用补充工具。"
@@ -32,6 +42,11 @@
       "name": "Apache Commons IO",
       "url": "https://commons.apache.org/proper/commons-io/",
       "description": "文件与流操作的实用工具集合。"
+    },
+    {
+      "name": "Apache Commons Text",
+      "url": "https://commons.apache.org/proper/commons-text/",
+      "description": "字符串相似度、转义与变量替换等文本工具。"
     },
     {
       "name": "Hutool",
@@ -47,6 +62,11 @@
       "name": "ThreeTen-Extra",
       "url": "https://www.threeten.org/threeten-extra/",
       "description": "java.time 的扩展，补充区间、季度等缺失类型。"
+    },
+    {
+      "name": "JavaMoney Moneta (JSR 354)",
+      "url": "https://javamoney.github.io/ri.html",
+      "description": "JSR 354 金额与货币 API 的参考实现，处理多币种与精度。"
     },
     {
       "name": "Caffeine",
@@ -72,6 +92,21 @@
       "name": "LMAX Disruptor",
       "url": "https://lmax-exchange.github.io/disruptor/",
       "description": "无锁环形队列，用于高吞吐的线程间消息传递。"
+    },
+    {
+      "name": "Reactor",
+      "url": "https://projectreactor.io/",
+      "description": "JVM 响应式库，Flux 与 Mono 支持背压与组合。"
+    },
+    {
+      "name": "Reactive Streams",
+      "url": "https://github.com/reactive-streams/reactive-streams-jvm",
+      "description": "异步流处理与背压的标准规范，Reactor/RxJava 的底座。"
+    },
+    {
+      "name": "RxJava",
+      "url": "https://github.com/ReactiveX/RxJava",
+      "description": "JVM 上的响应式扩展库，用流式 API 组合异步与事件。"
     },
     {
       "name": "Apache Commons Codec",

@@ -9,6 +9,11 @@
       "description": "JVM 微基准测试框架，帮助正确测量热点代码。"
     },
     {
+      "name": "jHiccup",
+      "url": "https://github.com/giltene/jHiccup",
+      "description": "测量 JVM 停顿与延迟分布，定位尾延迟。"
+    },
+    {
       "name": "Gatling",
       "url": "https://gatling.io/",
       "description": "基于 Scala DSL 的负载测试，报告详细。"
@@ -22,11 +27,6 @@
       "name": "async-profiler",
       "url": "https://github.com/async-profiler/async-profiler",
       "description": "低开销采样剖析器，支持 CPU、分配与锁分析。"
-    },
-    {
-      "name": "JDK Mission Control",
-      "url": "https://www.oracle.com/java/technologies/jdk-mission-control.html",
-      "description": "JFR 的图形分析工具，定位延迟与内存问题。"
     },
     {
       "name": "JProfiler",
@@ -44,6 +44,11 @@
       "description": "JDK 生态的监控与剖析工具，可查看堆、线程与采样结果。"
     },
     {
+      "name": "JDK Mission Control",
+      "url": "https://www.oracle.com/java/technologies/jdk-mission-control.html",
+      "description": "JFR 的图形分析工具，定位延迟与内存问题。"
+    },
+    {
       "name": "Eclipse MAT",
       "url": "https://eclipse.dev/mat/",
       "description": "堆转储分析，定位内存泄漏。"
@@ -52,6 +57,31 @@
       "name": "Arthas",
       "url": "https://arthas.aliyun.com/",
       "description": "线上诊断工具，无需重启即可排查问题。"
+    },
+    {
+      "name": "Byteman",
+      "url": "https://github.com/bytemanproject/byteman",
+      "description": "用规则在运行时修改字节码，做故障注入与诊断。"
+    },
+    {
+      "name": "Eclipse Jifa",
+      "url": "https://eclipse.dev/jifa/",
+      "description": "在线分析堆转储、GC 日志、线程转储与 JFR 文件。"
+    },
+    {
+      "name": "fastThread",
+      "url": "https://fastthread.io",
+      "description": "在线线程转储分析，可视化定位问题。"
+    },
+    {
+      "name": "GCeasy",
+      "url": "https://gceasy.io",
+      "description": "在线 GC 日志分析，识别停顿与吞吐问题。"
+    },
+    {
+      "name": "GCViewer",
+      "url": "https://github.com/chewiebug/GCViewer",
+      "description": "GC 日志可视化分析，支持各代收集器。"
     },
     {
       "name": "JITWatch",

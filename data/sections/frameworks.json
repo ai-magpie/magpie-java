@@ -1,7 +1,7 @@
 {
   "id": "frameworks",
   "title": "应用框架",
-  "description": "一站式应用框架：Spring、Quarkus、Micronaut 与 Jakarta EE。",
+  "description": "一站式应用框架与 IoC 容器：Spring、Quarkus、Micronaut 与 Jakarta EE。",
   "items": [
     {
       "name": "Spring Boot",
@@ -12,6 +12,16 @@
       "name": "Spring Framework",
       "url": "https://spring.io/projects/spring-framework",
       "description": "IoC 容器与 AOP 基础，Spring 全家桶的核心。"
+    },
+    {
+      "name": "Dagger",
+      "url": "https://dagger.dev/",
+      "description": "编译期依赖注入框架，无反射，适合 Android 与服务端。"
+    },
+    {
+      "name": "Guice",
+      "url": "https://github.com/google/guice",
+      "description": "Google 的轻量依赖注入容器，注解驱动、启动快。"
     },
     {
       "name": "Spring Modulith",
@@ -34,9 +44,19 @@
       "description": "Oracle 的云原生框架，提供 SE 与 MP 两种编程模型。"
     },
     {
-      "name": "Vert.x",
+      "name": "Eclipse Vert.x",
       "url": "https://vertx.io/",
       "description": "基于事件循环的响应式工具包，适合高并发 I/O。"
+    },
+    {
+      "name": "Play Framework",
+      "url": "https://www.playframework.com/",
+      "description": "Java 与 Scala 的全栈 Web 框架，异步非阻塞、支持热重载。"
+    },
+    {
+      "name": "Solon",
+      "url": "https://solon.noear.org/",
+      "description": "国产轻量级应用框架，主打启动快与低内存，兼容 Java 8+。"
     },
     {
       "name": "WildFly",
@@ -57,6 +77,11 @@
       "name": "Apache TomEE",
       "url": "https://tomee.apache.org/",
       "description": "构建在 Tomcat 之上的 Jakarta EE 实现，轻量。"
+    },
+    {
+      "name": "Eclipse GlassFish",
+      "url": "https://glassfish.org/",
+      "description": "Jakarta EE 参考实现，适合规范验证与兼容性测试。"
     },
     {
       "name": "Dropwizard",

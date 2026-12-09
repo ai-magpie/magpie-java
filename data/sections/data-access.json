@@ -1,22 +1,52 @@
 {
   "id": "data-access",
   "title": "数据访问",
-  "description": "应用侧持久层：ORM、SQL 映射、迁移、连接池与分片。",
+  "description": "应用侧持久层：ORM、SQL 映射、响应式访问、迁移、连接池与分片。",
   "items": [
     {
       "name": "Hibernate ORM",
       "url": "https://hibernate.org/orm/",
-      "description": "JPA 的参考实现，最主流的 Java ORM。"
+      "description": "最主流的 JPA 实现，功能与生态最完整。"
     },
     {
       "name": "EclipseLink",
       "url": "https://eclipse.dev/eclipselink/",
-      "description": "JPA 参考实现之一，支持 MOXy 等扩展。"
+      "description": "Jakarta Persistence 的参考实现，附带 MOXy（JAXB）等扩展。"
     },
     {
       "name": "Ebean",
       "url": "https://ebean.io/",
-      "description": "更简洁的 ORM，查询 API 与性能表现不错。"
+      "description": "设计更简洁的 ORM，查询 API 直观，性能表现好。"
+    },
+    {
+      "name": "Spring Data JPA",
+      "url": "https://spring.io/projects/spring-data-jpa",
+      "description": "Repository 抽象，减少样板持久层代码。"
+    },
+    {
+      "name": "Micronaut Data",
+      "url": "https://micronaut-projects.github.io/micronaut-data/latest/guide/",
+      "description": "编译期生成 Repository 与查询，启动快、无反射。"
+    },
+    {
+      "name": "Quarkus Panache",
+      "url": "https://quarkus.io/guides/hibernate-orm-panache",
+      "description": "Quarkus 的 Hibernate ORM 增强，简化实体与 Repository 写法。"
+    },
+    {
+      "name": "R2DBC",
+      "url": "https://r2dbc.io/",
+      "description": "响应式关系数据库访问规范，配套驱动与连接池。"
+    },
+    {
+      "name": "Hibernate Reactive",
+      "url": "https://hibernate.org/reactive/",
+      "description": "基于 R2DBC 的响应式 ORM，配合 Vert.x 等运行时使用。"
+    },
+    {
+      "name": "Spring Data Relational",
+      "url": "https://spring.io/projects/spring-data-relational/",
+      "description": "Spring Data 的关系型模块，覆盖 JDBC 与 R2DBC 两种访问方式。"
     },
     {
       "name": "MyBatis",
@@ -34,19 +64,29 @@
       "description": "类型安全的 SQL DSL，把 SQL 当一等公民。"
     },
     {
+      "name": "Querydsl",
+      "url": "https://github.com/querydsl/querydsl",
+      "description": "类型安全的查询 DSL，常与 JPA、SQL 搭配使用。"
+    },
+    {
       "name": "JDBI",
       "url": "https://jdbi.org/",
       "description": "轻量的 SQL 访问库，SQL 与对象映射分离。"
     },
     {
-      "name": "Spring Data JPA",
-      "url": "https://spring.io/projects/spring-data-jpa",
-      "description": "Repository 抽象，减少样板持久层代码。"
+      "name": "Kotlin Exposed",
+      "url": "https://github.com/JetBrains/Exposed",
+      "description": "Kotlin 的 SQL 框架，DSL 与轻量 DAO 两种用法。"
     },
     {
-      "name": "Spring Data Relational",
-      "url": "https://spring.io/projects/spring-data-relational/",
-      "description": "Spring Data 的关系型模块，覆盖 JDBC 与 R2DBC 两种访问方式。"
+      "name": "Hibernate Envers",
+      "url": "https://hibernate.org/orm/envers/",
+      "description": "实体审计扩展，自动记录版本与变更历史。"
+    },
+    {
+      "name": "Hibernate Search",
+      "url": "https://hibernate.org/search/",
+      "description": "把实体变更同步到 Lucene、Elasticsearch 等索引。"
     },
     {
       "name": "Flyway",
@@ -62,6 +102,11 @@
       "name": "HikariCP",
       "url": "https://github.com/brettwooldridge/HikariCP",
       "description": "高性能 JDBC 连接池，Spring Boot 默认选择。"
+    },
+    {
+      "name": "Agroal",
+      "url": "https://agroal.github.io/",
+      "description": "Quarkus 默认的 JDBC 连接池，支持 XA 事务。"
     },
     {
       "name": "Druid",
@@ -82,6 +127,11 @@
       "name": "Atomikos",
       "url": "https://www.atomikos.com/",
       "description": "轻量 JTA 事务管理器，嵌入式使用方便。"
+    },
+    {
+      "name": "Seata",
+      "url": "https://seata.io/",
+      "description": "分布式事务解决方案，支持 XA 与 AT 模式。"
     }
   ]
 }

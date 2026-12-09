@@ -9,9 +9,19 @@
       "description": "Java 测试标准框架，扩展模型现代。"
     },
     {
+      "name": "junit-pioneer",
+      "url": "https://github.com/junit-pioneer/junit-pioneer",
+      "description": "JUnit 5 扩展包，补充参数化、笛卡尔积与环境变量等能力。"
+    },
+    {
       "name": "TestNG",
       "url": "https://testng.org/",
       "description": "受 JUnit 启发的测试框架，适合集成测试。"
+    },
+    {
+      "name": "Spring Boot Test",
+      "url": "https://docs.spring.io/spring-boot/reference/testing/index.html",
+      "description": "Spring Boot 的测试支持：切片测试、MockMvc 与上下文缓存。"
     },
     {
       "name": "AssertJ",
@@ -29,6 +39,16 @@
       "description": "Google 的断言库，API 简洁。"
     },
     {
+      "name": "JSONassert",
+      "url": "https://jsonassert.skyscreamer.org/",
+      "description": "JSON 断言库，支持严格与非严格模式比较。"
+    },
+    {
+      "name": "JsonUnit",
+      "url": "https://github.com/lukas-krecan/JsonUnit",
+      "description": "测试中的 JSON 比较库，支持灵活匹配。"
+    },
+    {
       "name": "Mockito",
       "url": "https://site.mockito.org/",
       "description": "最常用的 Mock 框架。"
@@ -42,6 +62,16 @@
       "name": "MockServer",
       "url": "https://www.mock-server.com/",
       "description": "模拟 HTTP/HTTPS 依赖，支持录制与回放。"
+    },
+    {
+      "name": "Moco",
+      "url": "https://github.com/dreamhead/moco",
+      "description": "简洁的 HTTP stub 与 mock 服务。"
+    },
+    {
+      "name": "GreenMail",
+      "url": "https://greenmail-mail-test.github.io/greenmail/",
+      "description": "测试用邮件服务器，支持 SMTP、IMAP 与 POP3。"
     },
     {
       "name": "Testcontainers",
@@ -69,6 +99,11 @@
       "description": "浏览器自动化，Web 端到端测试标准。"
     },
     {
+      "name": "Selenide",
+      "url": "https://selenide.org/",
+      "description": "基于 Selenium 的流畅 UI 测试封装，自带等待与截图。"
+    },
+    {
       "name": "Playwright",
       "url": "https://playwright.dev/java/",
       "description": "现代浏览器自动化，提供 Java 绑定。"
@@ -77,6 +112,11 @@
       "name": "Cucumber",
       "url": "https://cucumber.io/",
       "description": "BDD 场景测试，业务语言可读。"
+    },
+    {
+      "name": "Serenity BDD",
+      "url": "https://github.com/serenity-bdd/serenity-core",
+      "description": "验收测试与报告库，配合 Cucumber/JUnit 生成可读报告。"
     },
     {
       "name": "Karate",
@@ -97,6 +137,11 @@
       "name": "jqwik",
       "url": "https://jqwik.net/",
       "description": "属性测试框架，用生成的数据找边界。"
+    },
+    {
+      "name": "Awaitility",
+      "url": "https://github.com/awaitility/awaitility",
+      "description": "异步断言与轮询等待，处理最终一致性场景。"
     }
   ]
 }

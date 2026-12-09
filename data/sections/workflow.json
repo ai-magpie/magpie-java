@@ -44,6 +44,16 @@
       "description": "持久化工作流引擎的 Java SDK，用代码编排长流程。"
     },
     {
+      "name": "Conductor OSS",
+      "url": "https://docs.conductor-oss.org/",
+      "description": "Netflix 开源的微服务编排引擎，现由 Conductor OSS 社区维护。"
+    },
+    {
+      "name": "Maestro",
+      "url": "https://github.com/Netflix/maestro",
+      "description": "Netflix 的工作流编排引擎，面向大规模任务调度。"
+    },
+    {
       "name": "Apache KIE Drools",
       "url": "https://kie.apache.org/drools/",
       "description": "规则引擎与复杂事件处理。"
@@ -67,6 +77,11 @@
       "name": "Spring Batch",
       "url": "https://spring.io/projects/spring-batch",
       "description": "批处理框架，提供分片、重试与事务管理。"
+    },
+    {
+      "name": "JBeret",
+      "url": "https://jberet.org/",
+      "description": "Jakarta Batch 的参考实现，支持批处理作业、分区与重启。"
     },
     {
       "name": "JobRunr",

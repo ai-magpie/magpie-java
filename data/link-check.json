@@ -15,6 +15,10 @@
     {
       "host": "hazelcast.com",
       "reason": "反爬限流，浏览器可正常访问"
+    },
+    {
+      "host": "pdai.tech",
+      "reason": "按 UA 拦截脚本请求，浏览器可正常访问"
     }
   ]
 }

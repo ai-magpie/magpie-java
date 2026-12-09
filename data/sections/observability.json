@@ -1,7 +1,7 @@
 {
   "id": "observability",
   "title": "可观测性",
-  "description": "日志、指标、链路追踪与健康检查，线上可观测三件套。",
+  "description": "日志、指标与链路追踪三大支柱，附健康检查与可视化。",
   "items": [
     {
       "name": "SLF4J",
@@ -19,9 +19,24 @@
       "description": "高性能日志实现，支持异步日志。"
     },
     {
+      "name": "tinylog",
+      "url": "https://github.com/tinylog-org/tinylog",
+      "description": "轻量日志框架，静态 Logger API。"
+    },
+    {
+      "name": "Flogger",
+      "url": "https://github.com/google/flogger",
+      "description": "Google 的流式日志 API，功能丰富。"
+    },
+    {
       "name": "logstash-logback-encoder",
       "url": "https://github.com/logfellow/logstash-logback-encoder",
       "description": "输出结构化 JSON 日志，便于采集与检索。"
+    },
+    {
+      "name": "Logbook",
+      "url": "https://github.com/zalando/logbook",
+      "description": "HTTP 请求/响应日志库，可扩展。"
     },
     {
       "name": "Micrometer",
@@ -34,6 +49,16 @@
       "description": "Prometheus 的 Java 埋点库。"
     },
     {
+      "name": "Prometheus",
+      "url": "https://prometheus.io/",
+      "description": "指标采集与存储服务，配合 client_java 抓取埋点。"
+    },
+    {
+      "name": "HertzBeat",
+      "url": "https://github.com/dromara/hertzbeat",
+      "description": "实时监控系统，支持自定义监控与无代理采集。"
+    },
+    {
       "name": "Dropwizard Metrics",
       "url": "https://metrics.dropwizard.io/",
       "description": "老牌指标库，提供计数器、直方图与健康检查。"
@@ -41,17 +66,12 @@
     {
       "name": "OpenTelemetry Java",
       "url": "https://opentelemetry.io/docs/languages/java/",
-      "description": "厂商中立的遥测标准，统一追踪与指标。"
+      "description": "厂商中立的遥测标准，统一追踪、指标与日志。"
     },
     {
       "name": "Micrometer Tracing",
       "url": "https://docs.micrometer.io/tracing/reference/",
       "description": "Spring 生态的追踪门面。"
-    },
-    {
-      "name": "Apache SkyWalking",
-      "url": "https://skywalking.apache.org/",
-      "description": "APM 与分布式追踪平台，Java 探针成熟。"
     },
     {
       "name": "Zipkin",
@@ -64,9 +84,34 @@
       "description": "CNCF 的分布式追踪平台。"
     },
     {
+      "name": "Apache SkyWalking",
+      "url": "https://skywalking.apache.org/",
+      "description": "APM 与分布式追踪平台，Java 探针成熟。"
+    },
+    {
+      "name": "Glowroot",
+      "url": "https://github.com/glowroot/glowroot",
+      "description": "开源 Java APM，轻量易部署。"
+    },
+    {
+      "name": "Pinpoint",
+      "url": "https://pinpoint-apm.github.io/pinpoint/",
+      "description": "APM 与分布式追踪平台，Java 探针无侵入。"
+    },
+    {
+      "name": "Sentry",
+      "url": "https://github.com/getsentry/sentry-java",
+      "description": "错误追踪与性能分析平台，提供 Java SDK。"
+    },
+    {
       "name": "Spring Boot Actuator",
       "url": "https://docs.spring.io/spring-boot/reference/actuator/index.html",
       "description": "健康检查、指标与端点暴露。"
+    },
+    {
+      "name": "Jolokia",
+      "url": "https://jolokia.org/",
+      "description": "把 JMX 暴露为 HTTP 接口，便于远程采集 JVM 指标。"
     },
     {
       "name": "Spring Boot Admin",
